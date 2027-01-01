@@ -1,0 +1,8 @@
+{
+  "updated_at_utc": null,
+  "source": "Yahoo Finance public chart endpoint (unofficial; delay not guaranteed)",
+  "refresh_interval_minutes": 15,
+  "quotes": {},
+  "errors": {},
+  "disclaimer": "Not an authorised exchange feed. Values may be delayed, incomplete or unavailable."
+}
