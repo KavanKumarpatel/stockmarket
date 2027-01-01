@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-01T11:39:25.601617+00:00",
+  "updated_at_utc": "2027-01-01T19:03:10.983682+00:00",
   "source": "Yahoo Finance public chart endpoint (unofficial; delay not guaranteed)",
   "refresh_interval_minutes": 15,
   "quotes": {
