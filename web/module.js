@@ -31,3 +31,34 @@ else{
  document.querySelectorAll("[data-check]").forEach(el=>{const k="smi-check-"+key+"-"+el.dataset.check;el.checked=localStorage.getItem(k)==="1";el.addEventListener("change",()=>localStorage.setItem(k,el.checked?"1":"0"));});
  document.getElementById("save").addEventListener("click",()=>{localStorage.setItem(noteKey,document.getElementById("notes").value);document.getElementById("note-status").textContent="Saved successfully in this browser.";});
 }
+\n
+async function loadMarketSnapshot(){
+ const statusEls=document.querySelectorAll("#market-feed-status");
+ const setAll=(id,value)=>document.querySelectorAll("#"+id).forEach(el=>el.textContent=value);
+ const map=[["NIFTY 50","nifty"],["NIFTY BANK","bank"],["SENSEX","sensex"],["INDIA VIX","vix"],["S&P 500","sp"]];
+ try{
+  const response=await fetch("./data/market.json?ts="+Date.now(),{cache:"no-store"});
+  if(!response.ok) throw new Error("Snapshot HTTP "+response.status);
+  const data=await response.json();
+  let ok=0, stale=0;
+  for(const [name,id] of map){
+   const q=(data.quotes||{})[name];
+   if(!q||q.price===undefined||q.price===null){setAll("q-"+id,"—");setAll("s-"+id,"Unavailable");continue;}
+   setAll("q-"+id,Number(q.price).toLocaleString("en-IN",{maximumFractionDigits:2}));
+   const change=q.change_percent===null||q.change_percent===undefined?"":(q.change_percent>0?"+":"")+q.change_percent.toFixed(2)+"%";
+   const when=q.market_timestamp?new Date(q.market_timestamp).toLocaleString("en-IN",{dateStyle:"short",timeStyle:"short"}):"time unavailable";
+   const label=(q.status==="ok"?"Source update":"STALE · last value")+" · "+when+(change?" · "+change:"");
+   setAll("s-"+id,label);
+   if(q.status==="ok")ok++;else stale++;
+  }
+  const updated=data.updated_at_utc?new Date(data.updated_at_utc).toLocaleString("en-IN"):"unknown";
+  statusEls.forEach(el=>el.textContent=ok?"SOURCE UPDATED · "+updated:"NO FRESH QUOTES");
+  const banner=document.getElementById("feed-banner-title"),copy=document.getElementById("feed-banner-copy");
+  if(banner){banner.textContent=ok?"Public market snapshot loaded":"Market source unavailable";copy.textContent="Source: "+data.source+". Snapshot generated "+updated+". Values may be delayed; stale values are marked. This is not an authorised exchange real-time feed.";}
+ }catch(err){
+  statusEls.forEach(el=>el.textContent="DATA FETCH FAILED");
+  const banner=document.getElementById("feed-banner-title"),copy=document.getElementById("feed-banner-copy");
+  if(banner){banner.textContent="Market snapshot unavailable";copy.textContent="The JSON snapshot could not be loaded. Check that the scheduled GitHub Action has completed successfully.";}
+ }
+}
+loadMarketSnapshot();
