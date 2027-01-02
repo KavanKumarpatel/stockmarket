@@ -308,7 +308,7 @@ def cover_slide(docs: list[dict], title: str, subtitle: str) -> str:
     </section>
     """
 
-def overview_slide(docs: list[dict]) -> str:
+def overview_slides(docs: list[dict]) -> list[str]:
     items = []
     number = 0
     for doc in docs:
@@ -319,16 +319,19 @@ def overview_slide(docs: list[dict]) -> str:
                 f'<b>{esc(section.get("title", ""))}</b>'
                 f'<small>{esc(category_label(section))} · {esc(section.get("priority", "IMPORTANT"))} · {doc["_date"].strftime("%d-%m-%Y")}</small></div>'
             )
-    return f"""
-    <section class="slide">
-      {header(docs[0]["_date"].strftime("%d-%m-%Y") if len(docs)==1 else "7-DAY REVISION PACK", "STUDY ROADMAP")}
-      <h1>આજના અભ્યાસમાં શું છે?</h1>
-      <p class="muted">પહેલા મુખ્ય મુદ્દાઓ વાંચો, ત્યારબાદ દરેક વિષયના તથ્યો અને MCQથી રિવિઝન કરો.</p>
-      <div class="overview-grid">{''.join(items)}</div>
-    </section>
-    """
+    pages = []
+    for page_no, start in enumerate(range(0, len(items), 10), 1):
+        pages.append(f"""
+        <section class="slide">
+          {header("STUDY ROADMAP", f"TOPIC INDEX · PAGE {page_no}")}
+          <h1>અભ્યાસના વિષયો</h1>
+          <p class="muted">દરેક મુદ્દાને અલગ slideમાં સમજણ, મુખ્ય તથ્યો અને રિવિઝન સાથે રજૂ કર્યો છે.</p>
+          <div class="overview-grid">{''.join(items[start:start+10])}</div>
+        </section>
+        """)
+    return pages
 
-def revision_slide(docs: list[dict]) -> str:
+def revision_slides(docs: list[dict]) -> list[str]:
     items = []
     for doc in docs:
         day = doc["_date"].strftime("%d-%m-%Y")
@@ -339,16 +342,19 @@ def revision_slide(docs: list[dict]) -> str:
                 f'<div class="revision-item"><b>{esc(section.get("title", ""))}</b>'
                 f'<span>{esc(day)} · {esc(recall)}</span></div>'
             )
-    return f"""
-    <section class="slide">
-      {header("QUICK RECALL", "LAST-MINUTE REVISION")}
-      <h1>ઝડપી પુનરાવર્તન</h1>
-      <p class="muted">દરેક વિષયનો મુખ્ય મુદ્દો એક નજરે યાદ કરો.</p>
-      <div class="revision-grid">{''.join(items)}</div>
-    </section>
-    """
+    pages = []
+    for page_no, start in enumerate(range(0, len(items), 10), 1):
+        pages.append(f"""
+        <section class="slide">
+          {header("QUICK RECALL", f"LAST-MINUTE REVISION · {page_no}")}
+          <h1>ઝડપી પુનરાવર્તન</h1>
+          <p class="muted">દરેક વિષયનો મુખ્ય મુદ્દો એક નજરે યાદ કરો.</p>
+          <div class="revision-grid">{''.join(items[start:start+10])}</div>
+        </section>
+        """)
+    return pages
 
-def sources_slide(docs: list[dict]) -> str:
+def source_slides(docs: list[dict]) -> list[str]:
     entries = []
     seen = set()
     for doc in docs:
@@ -363,18 +369,24 @@ def sources_slide(docs: list[dict]) -> str:
                     f'<a href="{esc(url)}">{esc(url)}</a>'
                     f'<small>{esc(source.get("published_at") or "પ્રકાશન તારીખ નોંધાયેલ નથી")}</small></div>'
                 )
-    return f"""
-    <section class="slide">
-      {header("SOURCE CHECK", "PRIMARY SOURCES & ATTRIBUTION")}
-      <h1>મૂળ સ્રોતો અને વધુ વાંચન</h1>
-      <p class="muted">મહત્વપૂર્ણ તથ્યો માટે સત્તાવાર જાહેરાત / મૂળ રિલીઝને પ્રાથમિકતા આપો.</p>
-      <div class="source-list">{''.join(entries)}</div>
-      <p class="disclaimer">આ અભ્યાસ સામગ્રી છે; સરકારી જાહેરાત કે કાનૂની સલાહ નથી. પરીક્ષા સંબંધિત અંતિમ માહિતી માટે GSSSB / OJAS ની સત્તાવાર સૂચનાઓ તપાસો. તસવીરોનો શ્રેય સંબંધિત પ્રકાશક / સંસ્થાને આપેલો છે.</p>
-    </section>
-    """
+    pages = []
+    chunks = [entries[start:start+10] for start in range(0, len(entries), 10)] or [[]]
+    for page_no, chunk in enumerate(chunks, 1):
+        disclaimer = '<p class="disclaimer">આ અભ્યાસ સામગ્રી છે; સરકારી જાહેરાત કે કાનૂની સલાહ નથી. પરીક્ષા સંબંધિત અંતિમ માહિતી માટે GSSSB / OJAS ની સત્તાવાર સૂચનાઓ તપાસો. તસવીરોનો શ્રેય સંબંધિત પ્રકાશક / સંસ્થાને આપેલો છે.</p>' if page_no == len(chunks) else ""
+        pages.append(f"""
+        <section class="slide">
+          {header("SOURCE CHECK", f"PRIMARY SOURCES & ATTRIBUTION · {page_no}")}
+          <h1>મૂળ સ્રોતો અને વધુ વાંચન</h1>
+          <p class="muted">મહત્વપૂર્ણ તથ્યો માટે સત્તાવાર જાહેરાત / મૂળ રિલીઝને પ્રાથમિકતા આપો.</p>
+          <div class="source-list">{''.join(chunk)}</div>
+          {disclaimer}
+        </section>
+        """)
+    return pages
 
-def document_html(docs: list[dict], title: str, subtitle: str) -> str:
-    slides = [cover_slide(docs, title, subtitle), overview_slide(docs)]
+def document_html(docs: list[dict], title: str, subtitle: str) -> tuple[str, int]:
+    slides = [cover_slide(docs, title, subtitle)]
+    slides.extend(overview_slides(docs))
     for doc in docs:
         sections = doc.get("sections", [])
         for index, section in enumerate(sections, 1):
@@ -383,17 +395,18 @@ def document_html(docs: list[dict], title: str, subtitle: str) -> str:
         if mcqs:
             for index, item in enumerate(mcqs, 1):
                 slides.append(mcq_slide(item, index, doc, len(mcqs)))
-    slides.append(revision_slide(docs))
-    slides.append(sources_slide(docs))
-    return f'<!doctype html><html lang="gu"><head><meta charset="utf-8"><style>{CSS}</style></head><body>{"".join(slides)}</body></html>'
+    slides.extend(revision_slides(docs))
+    slides.extend(source_slides(docs))
+    markup = f'<!doctype html><html lang="gu"><head><meta charset="utf-8"><style>{CSS}</style></head><body>{"".join(slides)}</body></html>'
+    return markup, len(slides)
 
 def write_pdf(docs: list[dict], title: str, subtitle: str, output: Path) -> int:
     output.parent.mkdir(parents=True, exist_ok=True)
-    markup = document_html(docs, title, subtitle)
+    markup, slide_count = document_html(docs, title, subtitle)
     HTML(string=markup, base_url=str(ROOT)).write_pdf(str(output))
-    slide_count = 2 + sum(len(d.get("sections", [])) + len(d.get("mcqs", [])) for d in docs) + 2
     print(f"Created slide-style PDF: {output.relative_to(ROOT)} ({slide_count} slides)")
     return slide_count
+
 
 def write_json(path: Path, data: dict) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
