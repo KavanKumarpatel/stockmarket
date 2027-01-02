@@ -231,6 +231,12 @@
       if (!source) return '<div class="archive-pending">આ સંસ્થાનો જાહેર feed હજી ઉપલબ્ધ નથી.</div>';
       const videos = Array.isArray(source.videos) ? source.videos : [];
       const posts = Array.isArray(source.posts) ? source.posts : [];
+      const documents = Array.isArray(source.documents) ? source.documents : [];
+      const documentCards = documents.slice(0,24).map(doc => {
+        const href = doc.url && doc.url.startsWith("https://") ? doc.url : doc.telegram_post;
+        const label = doc.is_pdf ? "Institute PDF ↗" : "Shared file ↗";
+        return '<article class="institute-post-card"><b>' + safeText(doc.file_name || "Institute shared file") + '</b><small>' + safeText((doc.published_at || "").replace("T"," ").slice(0,16)) + '</small><div class="institute-post-links"><a href="' + safeText(href || "#") + '" target="_blank" rel="noopener">' + label + '</a>' + (doc.telegram_post && href !== doc.telegram_post ? '<a href="' + safeText(doc.telegram_post) + '" target="_blank" rel="noopener">Telegram post ↗</a>' : '') + '</div></article>';
+      }).join("");
       const videoCards = videos.slice(0,12).map(video => {
         const thumb = typeof video.thumbnail === "string" && video.thumbnail.startsWith("https://i.ytimg.com/") ? video.thumbnail : "";
         return `<article class="institute-video-card">
@@ -243,9 +249,10 @@
         const videoIds = post.video_ids || [];
         return `<article class="institute-post-card"><small>${safeText((post.published_at || "").replace("T"," ").slice(0,16))}</small><p>${safeText(post.title || "")}</p><div class="institute-post-links">${post.telegram_post ? `<a href="${safeText(post.telegram_post)}" target="_blank" rel="noopener">Telegram post ↗</a>` : ""}${videoIds.map(id => `<a href="https://www.youtube.com/watch?v=${safeText(id)}" target="_blank" rel="noopener">Video ↗</a>`).join("")}${pdfs.map((url,i) => `<a href="${safeText(url)}" target="_blank" rel="noopener">Source PDF ${i+1} ↗</a>`).join("")}</div></article>`;
       }).join("");
-      return `<div class="institute-source-head"><div><h3>${safeText(labels[source.id] || source.name)}</h3><p>${videos.length} video records · ${posts.length} Telegram posts · ${source.counts?.pdf_links || 0} PDF links</p></div><div class="institute-source-links"><a href="${safeText(source.channel || "#")}" target="_blank" rel="noopener">YouTube channel ↗</a><a href="https://t.me/${safeText(source.telegram || "")}" target="_blank" rel="noopener">Telegram ↗</a>${source.daily_digest_pdf ? `<a href="${safeText(source.daily_digest_pdf)}" download>Daily source PDF ↓</a>` : ""}</div></div>
+      return `<div class="institute-source-head"><div><h3>${safeText(labels[source.id] || source.name)}</h3><p>${videos.length} video records · ${posts.length} Telegram posts · ${source.counts?.pdf_links || 0} PDF links</p></div><div class="institute-source-links"><a href="${safeText(source.channel || "#")}" target="_blank" rel="noopener">YouTube channel ↗</a><a href="https://t.me/${safeText(source.telegram || "")}" target="_blank" rel="noopener">Telegram ↗</a></div></div>
         <h4 class="institute-subhead">Latest video lectures</h4><div class="institute-video-grid">${videoCards || '<div class="archive-pending">YouTube RSSમાં તાજેતરના video records મળ્યા નથી.</div>'}</div>
-        <h4 class="institute-subhead">Daily PDF / Telegram updates</h4><div class="institute-post-grid">${postCards || '<div class="archive-pending">જાહેર Telegram feedમાં હાલ કોઈ matching current-affairs post મળ્યો નથી.</div>'}</div>`;
+        <h4 class="institute-subhead">Institute-shared PDFs / files</h4><div class="institute-post-grid">${documentCards || '<div class="archive-pending">હાલના જાહેર feedમાં કોઈ institute-shared PDF attachment શોધી શકાઈ નથી.</div>'}</div>
+        <h4 class="institute-subhead">Telegram lecture announcements</h4><div class="institute-post-grid">${postCards || '<div class="archive-pending">જાહેર Telegram feedમાં હાલ કોઈ matching current-affairs post મળ્યો નથી.</div>'}</div>`;
     };
     const show = (id) => {
       const source = sources.find(item => item.id === id);
