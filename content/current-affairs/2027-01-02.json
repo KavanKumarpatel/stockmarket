@@ -3,7 +3,7 @@
   "language": "gu",
   "status": "approved",
   "title": "દૈનિક વર્તમાન પ્રવાહ — 2 જાન્યુઆરી 2027",
-  "editorial_note": "Expanded Gujarati CCE study edition: 13 topics across Gujarat, Polity, Governance, Environment, Economy/Carbon Market, Science, Defence, Schemes, Infrastructure and Civil Aviation. Each topic includes in-depth context, CCE linkage, static links, key facts, prelims traps and mains angle. Facts are linked to primary government/official sources; publication dates and event dates are separately recorded. MCQs include answer explanations.",
+  "editorial_note": "Expanded Gujarati CCE study edition: 13 topics across Gujarat, Polity, Governance, Environment, Economy/Carbon Market, Science, Defence, Schemes, Infrastructure and Civil Aviation. Each topic includes in-depth context, CCE linkage, static links, key facts, prelims traps and mains angle. Facts are linked to primary government/official sources; publication dates and event dates are separately recorded. MCQs include answer explanations. Additional defence coverage includes the 29 December 2026 Pinaka LRGR advanced flight-test and the launch of the first two Coast Guard Fast Patrol Vessels, with launch/test status clearly distinguished from induction or commissioning.",
   "sections": [
     {
       "category": "Gujarat",
@@ -583,6 +583,96 @@
           "label": "વિશેષ નિયમો હેઠળ શક્ય"
         }
       ]
+    },
+    {
+      "category": "Defence",
+      "priority": "VERY HIGH",
+      "title": "DRDOનું Pinaka Long Range Guided Rocket (LRGR)નું advanced flight-test સફળ",
+      "summary": "DRDOએ 29 ડિસેમ્બર 2026ના રોજ ઓડિશાના Chandipur સ્થિત Integrated Test Range (ITR) પરથી Pinaka Long Range Guided Rocket (LRGR)ના advanced versionનું સફળ flight-test કર્યું. PIB મુજબ આ પરીક્ષણ ઇચ્છિત મહત્તમ રેન્જ માટે હતું અને rocketએ તમામ in-flight manoeuvres પૂર્ણ કરીને નિર્ધારિત trajectory અનુસરી targetને ચોકસાઈથી ભેદ્યું.",
+      "in_depth": "Pinaka ભારતીય સેનાની Multiple Launch Rocket System (MLRS) શ્રેણી છે. Long Range Guided Rocketનું લક્ષ્ય પરંપરાગત rocket artilleryની પહોંચ અને ચોકસાઈ વધારવાનું છે. 29 ડિસેમ્બર 2026નું પરીક્ષણ advanced versionનું હતું અને તે Chandipurના Integrated Test Range ખાતે થયું. PIBએ પરીક્ષણને desired maximum range સુધીનું ગણાવ્યું છે, પરંતુ આ releaseમાં મહત્તમ અંતરની ચોક્કસ સંખ્યા આપેલી નથી. તેથી અગાઉના LRGR-120ના 120 km અથવા જુલાઈ 2026ના minimum-range testના આંકડા સાથે આ પરીક્ષણને ભેળવવું નહીં. આ પરીક્ષણ સ્વદેશી guidance/control technologies અને એક જ in-service launcher પરથી અલગ રેન્જવાળા Pinaka variants છોડવાની ક્ષમતા દર્શાવે છે.",
+      "why_it_matters": "સંરક્ષણ આધુનિકીકરણ, DRDO, ભારતીય સેનાની તોપખાના ક્ષમતા, indigenous technology અને Atmanirbhar Bharat સાથે સીધો સંબંધ.",
+      "static_link": "DRDO · Ministry of Defence · Integrated Test Range Chandipur · Pinaka MLRS · Indigenous Defence R&D",
+      "exam_focus": "પરીક્ષણની તારીખ અને સ્થળ, LRGRનું પૂરું નામ, DRDOની ભૂમિકા તથા launcherની multi-variant ક્ષમતા.",
+      "prelims_traps": "29 ડિસેમ્બર 2026નો advanced version test ચોક્કસ 120 kmનો હતો એવું આ PIB release કહેતો નથી. Test successનો અર્થ system operational/inducted થઈ ગયું એવો નથી.",
+      "mains_angle": "સ્વદેશી guided rocket developmentથી deterrence, precision strike capability, આયાત નિર્ભરતા ઘટાડવી અને સંરક્ષણ R&D-ઉદ્યોગ સહકારને પ્રોત્સાહન.",
+      "key_facts": [
+        "Flight-test: 29 ડિસેમ્બર 2026.",
+        "સ્થળ: Integrated Test Range (ITR), Chandipur, Odisha.",
+        "સંસ્થા: Defence Research and Development Organisation (DRDO).",
+        "પ્રણાલી: Pinaka Long Range Guided Rocket (LRGR)નું advanced version.",
+        "ચોક્કસ મહત્તમ rangeનો આ releaseમાં આંકડો આપેલો નથી.",
+        "In-service launcher પરથી જુદી જુદી રેન્જના Pinaka variants launch કરવાની ક્ષમતા દર્શાવી."
+      ],
+      "event_date": "2026-12-29",
+      "sources": [
+        {
+          "title": "PIB — DRDO successfully flight-tests advanced version of Pinaka Long Range Guided Rocket",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356769&lang=1&reg=3",
+          "published_at": "2026-12-29"
+        },
+        {
+          "title": "PIB — Pinaka Long Range Guided Rocket first flight test (historical context)",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2209588&lang=2&reg=3",
+          "published_at": "2025-12-29"
+        }
+      ],
+      "visual_stats": [
+        {
+          "value": "29 Dec 2026",
+          "label": "Advanced version flight-test"
+        },
+        {
+          "value": "ITR Chandipur",
+          "label": "પરીક્ષણ સ્થળ"
+        },
+        {
+          "value": "DRDO",
+          "label": "વિકાસકર્તા સંસ્થા"
+        }
+      ]
+    },
+    {
+      "category": "Defence",
+      "priority": "VERY HIGH",
+      "title": "Indian Coast Guardનાં ‘PARAKRAM’ અને ‘PRASHAST’ Fast Patrol Vesselsનું MDL ખાતે launch",
+      "summary": "Mazagon Dock Shipbuilders Limited (MDL), Mumbai ખાતે 29 ડિસેમ્બર 2026ના રોજ Indian Coast Guard માટે બાંધવામાં આવતા 14 Fast Patrol Vesselsમાંથી પ્રથમ બે જહાજો ‘Parakram’ અને ‘Prashast’નું ceremonial launch થયું. આ જહાજોમાં indigenous AI-based Predictive Maintenance System સામેલ છે.",
+      "in_depth": "આ બે જહાજો Indian Coast Guard માટે MDL દ્વારા સ્વદેશી રીતે design અને build કરવામાં આવી રહ્યાં છે. Fast Patrol Vesselsનું કામ દરિયાકાંઠાની પેટ્રોલિંગ, fisheries protection, surveillance of island territories, offshore assetsની સુરક્ષા, anti-smuggling, anti-piracy અને search-and-rescue કામગીરીમાં મદદરૂપ થવાનું છે. આ પ્રોજેક્ટમાં ખાસ ટેક્નોલોજી તરીકે indigenous AI-based Predictive Maintenance System સામેલ છે, જે મશીનરીની સ્થિતિનું વિશ્લેષણ કરીને maintenance scheduleને વધુ સારી રીતે ગોઠવવામાં મદદ કરે છે. PIBએ આને Indian Coast Guardના પ્રથમ Fast Patrol Vessels તરીકે દર્શાવ્યા છે જેમાં આ AI આધારિત સિસ્ટમ હશે. 'Launched' એટલે જહાજ પાણીમાં ઉતારવાનું સમારોહ; તે commissioning અથવા operational induction સમાન નથી.",
+      "why_it_matters": "ભારતની દરિયાઈ સુરક્ષા, Indian Coast Guard, સ્વદેશી shipbuilding, MDL, AI અને Blue Economyના સુરક્ષા પાસાં સાથે સંબંધિત.",
+      "static_link": "Indian Coast Guard · Mazagon Dock Shipbuilders Limited · Exclusive Economic Zone · Coastal Security · AI Predictive Maintenance",
+      "exam_focus": "જહાજોના નામ, MDLનું શહેર, કુલ પ્રોજેક્ટ 14 FPVs, પ્રથમ બે જહાજોની launch તારીખ અને AI predictive maintenance.",
+      "prelims_traps": "Parakram અને Prashastનું launch થયું છે; commissioning થયું હોવાનો અર્થ નથી. આ Indian Navy નહીં, Indian Coast Guard માટેનાં જહાજો છે.",
+      "mains_angle": "ભારતની maritime domain awareness, coastal security, સ્વદેશી shipbuilding ecosystem, MSME participation અને AI આધારિત lifecycle maintenance.",
+      "key_facts": [
+        "Launch date: 29 ડિસેમ્બર 2026.",
+        "સ્થળ: Mazagon Dock Shipbuilders Limited (MDL), Mumbai.",
+        "બાંધવામાં આવતા કુલ જહાજો: 14 Fast Patrol Vessels.",
+        "પ્રથમ બે જહાજો: PARAKRAM અને PRASHAST.",
+        "ગ્રાહક સંસ્થા: Indian Coast Guard.",
+        "વિશેષતા: indigenous AI-based Predictive Maintenance System.",
+        "કાર્યો: coastal patrol, surveillance, fisheries protection, anti-smuggling, anti-piracy અને search & rescue."
+      ],
+      "event_date": "2026-12-29",
+      "sources": [
+        {
+          "title": "PIB — ICG Ships PARAKRAM & PRASHAST launched at MDL, Mumbai",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356832&lang=1&reg=3",
+          "published_at": "2026-12-29"
+        }
+      ],
+      "visual_stats": [
+        {
+          "value": "14",
+          "label": "કુલ Fast Patrol Vessels"
+        },
+        {
+          "value": "2",
+          "label": "પ્રથમ launch થયેલા જહાજો"
+        },
+        {
+          "value": "AI",
+          "label": "Predictive Maintenance"
+        }
+      ]
     }
   ],
   "mcqs": [
@@ -952,6 +1042,66 @@
       "answer": "A",
       "explanation": "PIBના સ્પષ્ટીકરણમાં High-Speed Railનું ઉદાહરણ આપવામાં આવ્યું છે; Maglev અને Hyperloop જેવી તકનીકો ભવિષ્યમાં આવરી શકાય તેવી છે.",
       "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358034&lang=2&reg=48",
+      "source_label": "મૂળ સત્તાવાર સ્રોત"
+    },
+    {
+      "id": "2027-01-02-mcq-26",
+      "topic": "Defence • Pinaka LRGR",
+      "question": "29 ડિસેમ્બર 2026ના રોજ Pinaka LRGRના advanced versionનું flight-test કયા સ્થળે થયું?",
+      "options": {
+        "A": "Pokhran",
+        "B": "ITR Chandipur",
+        "C": "Sriharikota",
+        "D": "Wheeler Island"
+      },
+      "answer": "B",
+      "explanation": "PIB મુજબ પરીક્ષણ ઓડિશાના Chandipur સ્થિત Integrated Test Range ખાતે થયું.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356769&lang=1&reg=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત"
+    },
+    {
+      "id": "2027-01-02-mcq-27",
+      "topic": "Defence • Pinaka LRGR",
+      "question": "29 ડિસેમ્બર 2026ના advanced Pinaka LRGR test અંગે કયું નિવેદન યોગ્ય છે?",
+      "options": {
+        "A": "PIBએ ચોક્કસ 120 km range જાહેર કરી",
+        "B": "આ પરીક્ષણ desired maximum range માટે હતું, પણ releaseમાં ચોક્કસ આંકડો નથી",
+        "C": "તેનું પરીક્ષણ Sriharikotaથી થયું",
+        "D": "તે Indian Navy માટેનું missile છે"
+      },
+      "answer": "B",
+      "explanation": "PIB release desired maximum rangeનું પરીક્ષણ કહે છે, પરંતુ આ advanced test માટે ચોક્કસ rangeનો આંકડો આપતી નથી.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356769&lang=1&reg=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત"
+    },
+    {
+      "id": "2027-01-02-mcq-28",
+      "topic": "Defence • Coast Guard Ships",
+      "question": "29 ડિસેમ્બર 2026ના રોજ MDL ખાતે કયા બે Indian Coast Guard Fast Patrol Vessels launch થયા?",
+      "options": {
+        "A": "Vikrant અને Viraat",
+        "B": "Parakram અને Prashast",
+        "C": "Sudarshan અને Samudra",
+        "D": "Arjun અને Abhimanyu"
+      },
+      "answer": "B",
+      "explanation": "પ્રથમ બે Fast Patrol Vesselsના નામ Parakram અને Prashast છે.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356832&lang=1&reg=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત"
+    },
+    {
+      "id": "2027-01-02-mcq-29",
+      "topic": "Defence • Coast Guard Ships",
+      "question": "Parakram અને Prashast જહાજોમાં કઈ સ્વદેશી વિશેષ ટેક્નોલોજી સામેલ છે?",
+      "options": {
+        "A": "Quantum radar",
+        "B": "AI-based Predictive Maintenance System",
+        "C": "Nuclear propulsion",
+        "D": "Hydrogen fuel cell"
+      },
+      "answer": "B",
+      "explanation": "આ બંને પ્રથમ Indian Coast Guard Fast Patrol Vessels છે જેમાં indigenous AI-based Predictive Maintenance System હશે.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356832&lang=1&reg=3",
       "source_label": "મૂળ સત્તાવાર સ્રોત"
     }
   ],
