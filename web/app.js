@@ -33,7 +33,7 @@
   let articles = [];
   let activeCategory = "all";
   const categoryGujarati = {
-    Gujarat: "ગુજરાત", National: "રાષ્ટ્રીય", International: "આંતરરાષ્ટ્રીય",
+    Gujarat: "ગુજરાત", National: "રાષ્ટ્રીય", International: "આંતરરાષ્ટ્રીય", Defence: "સંરક્ષણ",
     Economy: "અર્થતંત્ર", Science: "વિજ્ઞાન અને ટેકનોલોજી",
     Environment: "પર્યાવરણ", Schemes: "સરકારી યોજનાઓ",
     Sports: "રમતગમત", Awards: "પુરસ્કાર", Misc: "અન્ય"
@@ -55,7 +55,7 @@
         <div class="article-card-top"><span class="category-tag">${safeText(categoryGujarati[item.category] || item.category || "વર્તમાન પ્રવાહ")}</span><span class="priority-tag">${safeText(item.priority || "IMPORTANT")}</span></div>
         <h3>${safeText(item.title)}</h3>
         <p>${safeText(item.summary)}</p>
-        <div class="article-card-footer"><span>${safeText(item.date || "")}</span>${item.url ? `<a href="${safeText(item.url)}" target="_blank" rel="noopener">વધુ વાંચો ↗</a>` : "<span>સ્રોત નોંધ સાથે ઉપલબ્ધ</span>"}</div>
+        <div class="article-card-footer"><span>અહેવાલ: ${safeText(item.date || "—")} · ઘટના: ${safeText(item.event_date || "સ્પષ્ટ નથી")} · સ્રોત પ્રકાશન: ${safeText(item.published_at || "—")}</span>${item.url ? `<a href="${safeText(item.url)}" target="_blank" rel="noopener">વધુ વાંચો ↗</a>` : "<span>સ્રોત નોંધ સાથે ઉપલબ્ધ</span>"}</div>
       </article>`).join("");
   }
 
