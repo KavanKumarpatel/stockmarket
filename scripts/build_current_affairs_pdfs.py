@@ -160,8 +160,8 @@ def extract_visual_stats(facts: list[str]) -> list[tuple[str, str]]:
     """Conservative fallback: extract only values with meaningful units, not dates or IDs."""
     items = []
     pattern = re.compile(
-        r"(₹\\s?[\\d,.]+(?:\\s?(?:કરોડ|લાખ|અરબ|પ્રતિ લિટર))?|"
-        r"\\d[\\d,]*(?:\\.\\d+)?\\s?(?:થી વધુ|કરોડ|લાખ|લિટર|અધ્યાય|અનુસૂચિઓ?|"
+        r"(₹\s?[\d,.]+(?:\s?(?:કરોડ|લાખ|અરબ|પ્રતિ લિટર))?|"
+        r"\d[\d,]*(?:\.\d+)?\s?(?:થી વધુ|કરોડ|લાખ|લિટર|અધ્યાય|અનુસૂચિઓ?|"
         r"અદાલતો|પ્રશ્નો|ગુણ|મિનિટ|મો|મી|વર્ષ|ઉદ્યોગો|ટેકનોલોજી ટ્રાન્સફર))"
     )
     for fact in facts:
