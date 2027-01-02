@@ -1,0 +1,35 @@
+{
+  "updated_at": null,
+  "timezone": "Asia/Kolkata",
+  "method": "Public YouTube RSS + public Telegram channel posts; metadata only",
+  "notice": "Video thumbnails are previews, not screenshots of lecture slides. Original lecture videos and institute PDFs remain on their source platforms.",
+  "sources": [
+    {
+      "id": "dhyey",
+      "name": "Dhyey Live",
+      "channel": "https://www.youtube.com/@DhyeyGPSC",
+      "telegram": "https://t.me/Dhyey_GPSC",
+      "videos": [],
+      "posts": [],
+      "status": "awaiting_first_collection"
+    },
+    {
+      "id": "websankul",
+      "name": "WebSankul",
+      "channel": "https://www.youtube.com/@WebSankulAcademy",
+      "telegram": "https://t.me/GPSC_Online_app",
+      "videos": [],
+      "posts": [],
+      "status": "awaiting_first_collection"
+    },
+    {
+      "id": "ice",
+      "name": "ICE Rajkot",
+      "channel": "https://www.youtube.com/channel/LtvQf_DYDj8AE0aET3EOHA",
+      "telegram": "https://t.me/icerajkotofficial",
+      "videos": [],
+      "posts": [],
+      "status": "awaiting_first_collection"
+    }
+  ]
+}
