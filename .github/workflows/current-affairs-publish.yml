@@ -44,7 +44,7 @@ jobs:
         run: python scripts/build_current_affairs_pdfs.py --edition auto
       - name: Commit generated source inbox and approved publications
         run: |
-          git add content/source-inbox content/current-affairs web/data/daily-index.json web/data/mcq-bank.json web/data/pdf-index.json web/downloads
+          git add -A
           if git diff --cached --quiet; then
             echo "No source or publication changes."
             exit 0
