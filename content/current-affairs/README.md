@@ -37,3 +37,9 @@ Minimum structure:
 ```
 
 The PDF builder only publishes files with `"status": "approved"`. This is deliberate: the scheduled job must not publish unreviewed facts or automatically invented MCQs. Every factual item should have a source URL. Prefer official Gujarat Government, PIB, ministry, RBI, ISRO, Election Commission and other primary sources.
+
+
+Date handling:
+- `date` is the issue/review date.
+- Each section's `event_date` records when the event happened or took effect. Use null or an explicit unknown note when the source does not specify it.
+- Each source's `published_at` records when that source was published. Never treat a report's publication date as the event date.
