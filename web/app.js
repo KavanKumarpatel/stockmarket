@@ -1,0 +1,147 @@
+(() => {
+  const DATA_BASE = "./data/";
+  const $ = (selector, root = document) => root.querySelector(selector);
+  const safeText = (value) => String(value ?? "").replace(/[&<>"']/g, (char) => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+  })[char]);
+
+  async function loadJson(path, fallback) {
+    try {
+      const response = await fetch(DATA_BASE + path, { cache: "no-store" });
+      if (!response.ok) throw new Error("HTTP " + response.status);
+      return await response.json();
+    } catch (error) {
+      console.warn("Could not load " + path, error);
+      return fallback;
+    }
+  }
+
+  const today = new Date();
+  $("#today-date").textContent = today.toLocaleDateString("en-IN", { day: "2-digit", month: "short", year: "numeric" }).toUpperCase();
+
+  const menuToggle = $("#menu-toggle");
+  const nav = $("#main-nav");
+  menuToggle?.addEventListener("click", () => {
+    const open = nav.classList.toggle("open");
+    menuToggle.setAttribute("aria-expanded", String(open));
+  });
+  nav?.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+    nav.classList.remove("open");
+    menuToggle?.setAttribute("aria-expanded", "false");
+  }));
+
+  let articles = [];
+  let activeCategory = "all";
+  const categoryGujarati = {
+    Gujarat: "ગુજરાત", National: "રાષ્ટ્રીય", International: "આંતરરાષ્ટ્રીય",
+    Economy: "અર્થતંત્ર", Science: "વિજ્ઞાન અને ટેકનોલોજી",
+    Environment: "પર્યાવરણ", Schemes: "સરકારી યોજનાઓ",
+    Sports: "રમતગમત", Awards: "પુરસ્કાર", Misc: "અન્ય"
+  };
+
+  function renderArticles() {
+    const grid = $("#article-grid");
+    const filtered = activeCategory === "all" ? articles : articles.filter(item => item.category === activeCategory);
+    $("#daily-count").textContent = filtered.length + " લેખ";
+    if (!filtered.length) {
+      grid.innerHTML = '<div class="empty-panel"><div class="empty-symbol">✦</div><b>' +
+        (articles.length ? "આ વિષય માટે નોંધ ઉપલબ્ધ નથી" : "દૈનિક નોંધ તૈયાર થઈ રહી છે") +
+        '</b><p>ચકાસેલા સ્રોતો અને મંજૂર કરેલી નોંધો અહીં દેખાશે. ખાલી જગ્યા ભરવા માટે અચકાસેલી માહિતી ઉમેરવામાં આવતી નથી.</p></div>';
+      return;
+    }
+    grid.innerHTML = filtered.map(item => `
+      <article class="article-card">
+        <div class="article-card-top"><span class="category-tag">${safeText(categoryGujarati[item.category] || item.category || "વર્તમાન પ્રવાહ")}</span><span class="priority-tag">${safeText(item.priority || "IMPORTANT")}</span></div>
+        <h3>${safeText(item.title)}</h3>
+        <p>${safeText(item.summary)}</p>
+        <div class="article-card-footer"><span>${safeText(item.date || "")}</span>${item.url ? `<a href="${safeText(item.url)}" target="_blank" rel="noopener">વધુ વાંચો ↗</a>` : "<span>સ્રોત નોંધ સાથે ઉપલબ્ધ</span>"}</div>
+      </article>`).join("");
+  }
+
+  $("#category-filters")?.addEventListener("click", event => {
+    const button = event.target.closest("button[data-category]");
+    if (!button) return;
+    activeCategory = button.dataset.category;
+    $("#category-filters").querySelectorAll("button").forEach(item => item.classList.toggle("active", item === button));
+    renderArticles();
+  });
+
+  async function initArticles() {
+    const data = await loadJson("daily-index.json", { items: [] });
+    articles = Array.isArray(data.items) ? data.items : [];
+    renderArticles();
+  }
+
+  async function initPdfs() {
+    const data = await loadJson("pdf-index.json", { weekly: [] });
+    const files = Array.isArray(data.weekly) ? data.weekly : [];
+    const grid = $("#weekly-grid");
+    if (!files.length) return;
+    grid.innerHTML = files.map(file => `
+      <article class="weekly-card"><span class="pdf-icon">PDF</span><div><b>${safeText(file.title || "સાપ્તાહિક રિવિઝન")}</b><small>${safeText(file.period || "")} · ${safeText(file.mcq_count || 0)} MCQs</small><a href="${safeText(file.url)}" target="_blank" rel="noopener">PDF જુઓ / ડાઉનલોડ કરો ↓</a></div></article>`).join("");
+  }
+
+  let quizItems = [];
+  let quizIndex = 0;
+  let selected = null;
+  let submitted = false;
+
+  function renderQuiz() {
+    const item = quizItems[quizIndex];
+    if (!item) return;
+    $("#quiz-progress").textContent = "પ્રશ્ન " + (quizIndex + 1);
+    $("#quiz-counter").textContent = String(quizIndex + 1).padStart(2, "0") + " / " + String(quizItems.length).padStart(2, "0");
+    $("#quiz-topic").textContent = safeText(item.topic || "CURRENT AFFAIRS");
+    $("#quiz-question").textContent = item.question;
+    $("#quiz-source-label").textContent = item.source_label || "મૂળ સ્રોત સાથે";
+    $("#quiz-options").innerHTML = Object.entries(item.options || {}).map(([key, value]) =>
+      `<button class="quiz-option" data-option="${safeText(key)}"><span>${safeText(key)}</span> ${safeText(value)}</button>`).join("");
+    $("#quiz-feedback").textContent = "";
+    $("#quiz-submit").textContent = "જવાબ ચકાસો";
+    $("#quiz-submit").disabled = true;
+    selected = null;
+    submitted = false;
+  }
+
+  $("#quiz-options")?.addEventListener("click", event => {
+    const button = event.target.closest("button[data-option]");
+    if (!button || submitted) return;
+    selected = button.dataset.option;
+    $("#quiz-options").querySelectorAll(".quiz-option").forEach(option => option.classList.toggle("selected", option === button));
+    $("#quiz-submit").disabled = false;
+  });
+
+  $("#quiz-submit")?.addEventListener("click", () => {
+    const item = quizItems[quizIndex];
+    if (!item) return;
+    if (!submitted) {
+      if (!selected) return;
+      submitted = true;
+      const correct = selected === item.answer;
+      $("#quiz-options").querySelectorAll(".quiz-option").forEach(option => {
+        if (option.dataset.option === item.answer) option.classList.add("correct");
+        else if (option.dataset.option === selected) option.classList.add("incorrect");
+      });
+      $("#quiz-feedback").textContent = (correct ? "સાચો જવાબ! " : "સાચો જવાબ: " + item.answer + ". ") + (item.explanation || "");
+      $("#quiz-submit").textContent = quizIndex < quizItems.length - 1 ? "આગળનો પ્રશ્ન →" : "ફરીથી પ્રેક્ટિસ કરો ↻";
+    } else {
+      quizIndex = quizIndex < quizItems.length - 1 ? quizIndex + 1 : 0;
+      renderQuiz();
+    }
+  });
+
+  async function initQuiz() {
+    const data = await loadJson("mcq-bank.json", { items: [] });
+    quizItems = Array.isArray(data.items) ? data.items : [];
+    if (!quizItems.length) {
+      $("#quiz-options").innerHTML = '<div class="empty-panel"><b>MCQ સેટ તૈયાર થઈ રહ્યો છે</b></div>';
+      $("#quiz-submit").hidden = true;
+      return;
+    }
+    renderQuiz();
+  }
+
+  initArticles();
+  initPdfs();
+  initQuiz();
+})();
