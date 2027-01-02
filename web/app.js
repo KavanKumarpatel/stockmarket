@@ -49,14 +49,31 @@
         '</b><p>ચકાસેલા સ્રોતો અને મંજૂર કરેલી નોંધો અહીં દેખાશે. ખાલી જગ્યા ભરવા માટે અચકાસેલી માહિતી ઉમેરવામાં આવતી નથી.</p></div>';
       return;
     }
-    grid.innerHTML = filtered.map(item => `
+    grid.innerHTML = filtered.map(item => {
+      const facts = Array.isArray(item.key_facts) ? item.key_facts : [];
+      const sources = Array.isArray(item.sources) ? item.sources : [];
+      const sourceLinks = sources.filter(source => typeof source.url === "string" && source.url.startsWith("https://")).map(source =>
+        `<li><a href="${safeText(source.url)}" target="_blank" rel="noopener">${safeText(source.title || "મૂળ સ્રોત")}</a>${source.published_at ? ` <small>· પ્રકાશન: ${safeText(source.published_at)}</small>` : ""}</li>`
+      ).join("");
+      const detailSections = [
+        item.in_depth ? `<section><h4>પૃષ્ઠભૂમિ અને ઊંડી સમજણ</h4><p>${safeText(item.in_depth)}</p></section>` : "",
+        item.exam_focus ? `<section><h4>CCE પરીક્ષા ફોકસ</h4><p>${safeText(item.exam_focus)}</p></section>` : "",
+        item.prelims_traps ? `<section><h4>Prelimsમાં ધ્યાન રાખવું</h4><p>${safeText(item.prelims_traps)}</p></section>` : "",
+        item.mains_angle ? `<section><h4>Mainsમાં કેવી રીતે ઉપયોગી?</h4><p>${safeText(item.mains_angle)}</p></section>` : "",
+        item.static_link ? `<section><h4>Static GK સાથે જોડાણ</h4><p>${safeText(item.static_link)}</p></section>` : "",
+        facts.length ? `<section><h4>ઝડપી યાદ રાખવાના તથ્યો</h4><ul>${facts.map(fact => `<li>${safeText(fact)}</li>`).join("")}</ul></section>` : "",
+        sourceLinks ? `<section><h4>મૂળ સ્રોતો અને વધુ વાંચન</h4><ul class="article-source-list">${sourceLinks}</ul></section>` : ""
+      ].filter(Boolean).join("");
+      return `
       <article class="article-card">
         ${typeof item.image_url === "string" && item.image_url.startsWith("https://") ? `<figure class="article-figure"><img class="article-image" src="${safeText(item.image_url)}" alt="${safeText(item.title)}" loading="lazy"><figcaption>${safeText(item.image_caption || ("Image credit: " + (item.image_credit || "source")))}</figcaption></figure>` : ""}
         <div class="article-card-top"><span class="category-tag">${safeText(categoryGujarati[item.category] || item.category || "વર્તમાન પ્રવાહ")}</span><span class="priority-tag">${safeText(item.priority || "IMPORTANT")}</span></div>
         <h3>${safeText(item.title)}</h3>
         <p>${safeText(item.summary)}</p>
-        <div class="article-card-footer"><span>અહેવાલ: ${safeText(item.date || "—")} · ઘટના: ${safeText(item.event_date || "સ્પષ્ટ નથી")} · સ્રોત પ્રકાશન: ${safeText(item.published_at || "—")}</span>${item.url ? `<a href="${safeText(item.url)}" target="_blank" rel="noopener">વધુ વાંચો ↗</a>` : "<span>સ્રોત નોંધ સાથે ઉપલબ્ધ</span>"}</div>
-      </article>`).join("");
+        <div class="article-card-footer"><span>અહેવાલ: ${safeText(item.date || "—")} · ઘટના: ${safeText(item.event_date || "સ્પષ્ટ નથી")} · સ્રોત પ્રકાશન: ${safeText(item.published_at || "—")}</span>${item.url ? `<a href="${safeText(item.url)}" target="_blank" rel="noopener">મૂળ સમાચાર ↗</a>` : "<span>સ્રોત નોંધ સાથે ઉપલબ્ધ</span>"}</div>
+        ${detailSections ? `<details class="article-details"><summary>વિગતવાર અભ્યાસ, તથ્યો અને CCE તૈયારી</summary><div class="article-details-body">${detailSections}</div></details>` : ""}
+      </article>`;
+    }).join("");
   }
 
   $("#category-filters")?.addEventListener("click", event => {
