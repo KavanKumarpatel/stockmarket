@@ -76,7 +76,7 @@ body { font-size: 9.2pt; line-height: 1.48; }
 .overview-item small { color: #7e8b9c; font-size: 7.5pt; }
 .num { display: inline-block; color: #fff; background: #14233d; border-radius: 6px; padding: 3px 7px; font-family: "Inter", sans-serif; font-size: 8pt; font-weight: 800; margin-right: 7px; }
 .topic-title { max-width: 11.6in; }
-.topic-layout { display: flex; height: 5.55in; }
+.topic-layout { display: flex; height: 5.0in; }
 .topic-copy { flex: 1 1 58%; min-width: 0; padding-right: 0.28in; }
 .topic-visual { flex: 0 0 39%; background: #f3f6f9; border: 1px solid #e2e8ef; border-radius: 12px; padding: 0.15in; display: flex; flex-direction: column; overflow: hidden; }
 .pills { display: flex; gap: 0.08in; flex-wrap: wrap; margin-bottom: 0.11in; }
