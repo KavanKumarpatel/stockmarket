@@ -82,6 +82,8 @@ body { font-size: 9.2pt; line-height: 1.48; }
 .pills { display: flex; gap: 0.08in; flex-wrap: wrap; margin-bottom: 0.11in; }
 .pill { background: #fff0e9; color: #b94f2e; border-radius: 20px; padding: 3px 8px; font-size: 7pt; font-weight: 700; }
 .summary { font-size: 10pt; line-height: 1.62; margin: 0 0 0.12in; }
+.analysis { background: #f4f7fb; border-left: 3px solid #4f81ad; padding: 0.09in 0.12in; margin: 0.08in 0 0.1in; color: #40556b; font-size: 7.7pt; line-height: 1.38; }
+.static-link { color: #64748b; font-size: 7.1pt; margin-top: 0.06in; }
 .why { border-left: 3px solid #ed7950; background: #fff5ef; padding: 0.1in 0.13in; margin: 0.1in 0 0.12in; color: #6b4b40; font-size: 8.2pt; }
 .facts-title { color: #14233d; font-size: 9pt; font-weight: 800; margin: 0.1in 0 0.05in; }
 .facts { margin: 0; padding-left: 0.2in; columns: 2; column-gap: 0.22in; font-size: 8pt; line-height: 1.42; }
@@ -135,10 +137,9 @@ def load_json(path: Path) -> dict:
     return data
 
 def approved_documents() -> list[dict]:
-    docs = []
-    if not CONTENT_DIR.exists():
-        return docs
-    for path in sorted(CONTENT_DIR.iterdir()):
+    """Load approved daily files and approved ISO-week packs."""
+    docs: list[dict] = []
+    for path in sorted(CONTENT_DIR.iterdir()) if CONTENT_DIR.exists() else []:
         if not DATE_PATTERN.match(path.name):
             continue
         data = load_json(path)
@@ -146,11 +147,35 @@ def approved_documents() -> list[dict]:
             continue
         doc_date = date.fromisoformat(data.get("date", path.stem))
         data["_path"] = path
+        data["_kind"] = "daily"
         data["_date"] = doc_date
+        data["_period_start"] = doc_date
+        data["_period_end"] = doc_date
         data.setdefault("sections", [])
         data.setdefault("mcqs", [])
         docs.append(data)
-    return docs
+
+    weekly_dir = CONTENT_DIR / "weekly"
+    if weekly_dir.exists():
+        for path in sorted(weekly_dir.glob("????-W??.json")):
+            data = load_json(path)
+            if data.get("status") != "approved":
+                continue
+            start = date.fromisoformat(data["period_start"])
+            end = date.fromisoformat(data["period_end"])
+            if end < start:
+                raise ValueError(f"Invalid weekly date range in {path}")
+            data["_path"] = path
+            data["_kind"] = "weekly"
+            data["_date"] = start
+            data["_period_start"] = start
+            data["_period_end"] = end
+            data["_week_id"] = data.get("week_id", path.stem)
+            data.setdefault("sections", [])
+            data.setdefault("mcqs", [])
+            docs.append(data)
+    return sorted(docs, key=lambda item: (item["_period_start"], item["_kind"]))
+
 
 def format_published(sources: list[dict]) -> str:
     values = [str(s.get("published_at"))[:10] for s in sources if s.get("published_at")]
@@ -246,8 +271,12 @@ def header(date_label: str, kicker: str) -> str:
     """
 
 def topic_slide(section: dict, doc: dict, index: int, total: int) -> str:
-    date_label = doc["_date"].strftime("%d-%m-%Y")
-    facts = [str(x) for x in section.get("key_facts", [])[:8]]
+    event_raw = section.get("event_date")
+    try:
+        date_label = date.fromisoformat(str(event_raw)[:10]).strftime("%d-%m-%Y") if event_raw else doc["_date"].strftime("%d-%m-%Y")
+    except ValueError:
+        date_label = doc["_date"].strftime("%d-%m-%Y")
+    facts = [str(x) for x in section.get("key_facts", [])[:7]]
     facts_html = "".join(f"<li>{esc(fact)}</li>" for fact in facts)
     sources = section.get("sources", [])
     event_date = section.get("event_date") or "સ્રોતમાં સ્પષ્ટ નથી"
@@ -260,9 +289,11 @@ def topic_slide(section: dict, doc: dict, index: int, total: int) -> str:
         <div class="topic-copy">
           <div class="pills"><span class="pill">{esc(category_label(section))}</span><span class="pill">{esc(section.get("priority", "IMPORTANT"))}</span><span class="pill">GSSSB CCE FOCUS</span></div>
           <p class="summary">{esc(section.get("summary", ""))}</p>
-          {f'<div class="why"><b>પરીક્ષાલક્ષી મહત્વ:</b> {esc(section.get("why_it_matters", ""))}</div>' if section.get("why_it_matters") else ""}
+          {f'<div class="analysis"><b>પૃષ્ઠભૂમિ અને સમજણ:</b> {esc(section.get("in_depth", ""))}</div>' if section.get("in_depth") else ""}
+          {f'<div class="why"><b>CCE સાથે જોડાણ:</b> {esc(section.get("why_it_matters", ""))}</div>' if section.get("why_it_matters") else ""}
           <div class="facts-title">યાદ રાખવાના મહત્વના તથ્યો</div>
           <ul class="facts">{facts_html}</ul>
+          {f'<div class="static-link"><b>સ્થિર વિષય સાથે કડી:</b> {esc(section.get("static_link", ""))}</div>' if section.get("static_link") else ""}
           <div class="event-meta">
             <div class="meta-box"><b>ઘટના / અમલ તારીખ</b>{esc(event_date)}</div>
             <div class="meta-box"><b>સ્રોત પ્રકાશન તારીખ</b>{esc(published)}</div>
@@ -300,8 +331,8 @@ def mcq_slide(item: dict, index: int, doc: dict, total: int) -> str:
     """
 
 def cover_slide(docs: list[dict], title: str, subtitle: str) -> str:
-    start = docs[0]["_date"]
-    end = docs[-1]["_date"]
+    start = docs[0].get("_period_start", docs[0]["_date"])
+    end = docs[-1].get("_period_end", docs[-1]["_date"])
     sections = sum(len(d.get("sections", [])) for d in docs)
     mcqs = sum(len(d.get("mcqs", [])) for d in docs)
     return f"""
@@ -311,7 +342,7 @@ def cover_slide(docs: list[dict], title: str, subtitle: str) -> str:
       <h1>{esc(title)}</h1>
       <p class="cover-sub">{esc(subtitle)}</p>
       <div class="cover-meta">
-        <div class="cover-metric"><b>{len(docs):02d}</b><span>દિવસ</span></div>
+        <div class="cover-metric"><b>{sum((d.get("_period_end", d["_date"]) - d.get("_period_start", d["_date"])).days + 1 for d in docs):02d}</b><span>કવર થયેલા દિવસ</span></div>
         <div class="cover-metric"><b>{sections:02d}</b><span>વિષય / સમાચાર</span></div>
         <div class="cover-metric"><b>{mcqs:02d}</b><span>સમજૂતી સાથે MCQ</span></div>
       </div>
@@ -348,6 +379,10 @@ def revision_slides(docs: list[dict]) -> list[str]:
     for doc in docs:
         day = doc["_date"].strftime("%d-%m-%Y")
         for section in doc.get("sections", []):
+            try:
+                day = date.fromisoformat(str(section.get("event_date"))[:10]).strftime("%d-%m-%Y") if section.get("event_date") else doc["_date"].strftime("%d-%m-%Y")
+            except ValueError:
+                day = doc["_date"].strftime("%d-%m-%Y")
             facts = section.get("key_facts", [])
             recall = str(facts[0]) if facts else str(section.get("summary", ""))[:100]
             items.append(
@@ -428,31 +463,35 @@ def update_site_indexes(docs: list[dict]) -> None:
     latest = sorted(docs, key=lambda item: item["_date"], reverse=True)
     article_items = []
     mcq_items = []
-    for doc in latest[:30]:
+    for doc in latest[:80]:
         date_label = doc["_date"].strftime("%d-%m-%Y")
         for i, section in enumerate(doc.get("sections", [])):
             sources = section.get("sources", [])
-            first_source = next((s.get("url") for s in sources if safe_url(s.get("url"))), "")
+            first_source = next((source.get("url") for source in sources if safe_url(source.get("url"))), "")
+            article_date = section.get("event_date") or date_label
             article_items.append({
                 "date": date_label, "category": section.get("category", "Misc"),
                 "priority": section.get("priority", "IMPORTANT"), "title": section.get("title", ""),
-                "summary": section.get("summary", ""), "url": first_source, "image_url": safe_url(section.get("image_url")) or None,
+                "summary": section.get("summary", ""), "in_depth": section.get("in_depth", ""),
+                "why_it_matters": section.get("why_it_matters", ""), "static_link": section.get("static_link", ""),
+                "url": first_source, "image_url": safe_url(section.get("image_url")) or None,
                 "image_caption": section.get("image_caption"), "image_credit": section.get("image_credit"),
-                "event_date": section.get("event_date"),
+                "event_date": article_date,
                 "published_at": next((source.get("published_at") for source in sources if source.get("published_at")), None),
-                "id": f"{doc['_date'].isoformat()}-{i+1}"
+                "id": f"{doc['_date'].isoformat()}-{doc.get('_week_id', doc.get('_kind', 'daily'))}-{i+1}"
             })
         for i, item in enumerate(doc.get("mcqs", [])):
             validate_mcq(item, doc["_date"], i + 1)
             mcq_items.append({
-                "id": item.get("id") or f"{doc['_date'].isoformat()}-mcq-{i+1}",
+                "id": item.get("id") or f"{doc['_date'].isoformat()}-{doc.get('_week_id', 'daily')}-mcq-{i+1}",
                 "topic": item.get("topic") or f"{section_category(doc)} · {date_label}",
                 "question": item.get("question", ""),
                 "options": item.get("options", {}),
                 "answer": item.get("answer", ""),
                 "explanation": item.get("explanation", ""),
                 "source_url": item.get("source_url", ""),
-                "source_label": item.get("source_label", "મૂળ સ્રોત સાથે")
+                "source_label": item.get("source_label", "મૂળ સ્રોત સાથે"),
+                "event_date": item.get("event_date")
             })
     write_json(WEB_DATA / "daily-index.json", {"updated_at": datetime.now(TIMEZONE).isoformat(), "items": article_items})
     mcq_bank_path = WEB_DATA / "mcq-bank.json"
@@ -461,80 +500,158 @@ def update_site_indexes(docs: list[dict]) -> None:
     elif not mcq_bank_path.exists():
         write_json(mcq_bank_path, {"updated_at": datetime.now(TIMEZONE).date().isoformat(), "items": []})
 
+
 def section_category(doc: dict) -> str:
     categories = [s.get("category") for s in doc.get("sections", []) if s.get("category")]
     return CATEGORY_LABELS.get(categories[0], categories[0]) if categories else "વર્તમાન પ્રવાહ"
 
-def update_pdf_index(today: date, daily_path: Path | None, daily_slides: int, weekly_path: Path | None,
-                     weekly_slides: int, docs: list[dict]) -> None:
+def update_pdf_index(today: date, daily_records: list[dict], weekly_records: list[dict],
+                     monthly_records: list[dict]) -> None:
     index_path = WEB_DATA / "pdf-index.json"
-    existing = load_json(index_path) if index_path.exists() else {"daily": [], "weekly": []}
-    daily = existing.get("daily", [])
-    weekly = existing.get("weekly", [])
-    if daily_path:
-        daily.insert(0, {
-            "title": f"દૈનિક કરંટ અફેર્સ — {today.strftime('%d-%m-%Y')}",
-            "period": today.strftime("%d-%m-%Y"),
-            "mcq_count": next((len(doc.get("mcqs", [])) for doc in docs if doc["_date"] == today), 0),
-            "topic_count": next((len(doc.get("sections", [])) for doc in docs if doc["_date"] == today), 0),
-            "slide_count": daily_slides, "format": "16:9 SLIDE PDF",
-            "url": "./downloads/" + daily_path.name
-        })
-    if weekly_path:
-        weekly.insert(0, {
-            "title": f"સાપ્તાહિક રિવિઝન — {today.strftime('%d-%m-%Y')}",
-            "period": f"{(today - timedelta(days=6)).strftime('%d-%m')} થી {today.strftime('%d-%m-%Y')}",
-            "mcq_count": sum(len(doc.get("mcqs", [])) for doc in docs if today - timedelta(days=6) <= doc["_date"] <= today),
-            "topic_count": sum(len(doc.get("sections", [])) for doc in docs if today - timedelta(days=6) <= doc["_date"] <= today),
-            "slide_count": weekly_slides, "format": "16:9 SLIDE PDF",
-            "url": "./downloads/" + weekly_path.name
-        })
-    def unique(items: list[dict]) -> list[dict]:
-        seen, out = set(), []
-        for item in items:
-            if item.get("url") not in seen:
-                seen.add(item.get("url"))
-                out.append(item)
-        return out[:90]
-    write_json(index_path, {"updated_at": datetime.now(TIMEZONE).isoformat(), "daily": unique(daily), "weekly": unique(weekly)})
+    existing = load_json(index_path) if index_path.exists() else {"daily": [], "weekly": [], "monthly": []}
+
+    def merge(old: list[dict], new: list[dict], limit: int = 180) -> list[dict]:
+        combined = {item.get("url"): item for item in old if item.get("url")}
+        for item in new:
+            if item.get("url"):
+                combined[item["url"]] = item
+        return sorted(combined.values(), key=lambda item: item.get("sort_key", item.get("period_start", item.get("period", ""))), reverse=True)[:limit]
+
+    write_json(index_path, {
+        "updated_at": datetime.now(TIMEZONE).isoformat(),
+        "daily": merge(existing.get("daily", []), daily_records, 90),
+        "weekly": merge(existing.get("weekly", []), weekly_records, 180),
+        "monthly": merge(existing.get("monthly", []), monthly_records, 24)
+    })
+
+def iso_month_range(year: int, month: int) -> tuple[date, date]:
+    start = date(year, month, 1)
+    end = (date(year + 1, 1, 1) - timedelta(days=1)) if month == 12 else (date(year, month + 1, 1) - timedelta(days=1))
+    return start, end
+
+def make_monthly_issue(weekly_docs: list[dict], year: int, month: int) -> dict | None:
+    start, end = iso_month_range(year, month)
+    covered: set[date] = set()
+    for doc in weekly_docs:
+        left = max(start, doc["_period_start"])
+        right = min(end, doc["_period_end"])
+        if left <= right:
+            covered.update(left + timedelta(days=offset) for offset in range((right - left).days + 1))
+    if len(covered) != (end - start).days + 1:
+        return None
+
+    sections: list[dict] = []
+    mcqs: list[dict] = []
+    for doc in weekly_docs:
+        for section in doc.get("sections", []):
+            try:
+                event_day = date.fromisoformat(str(section.get("event_date", ""))[:10])
+            except ValueError:
+                continue
+            if start <= event_day <= end:
+                sections.append(section)
+        for item in doc.get("mcqs", []):
+            try:
+                event_day = date.fromisoformat(str(item.get("event_date", ""))[:10])
+            except ValueError:
+                continue
+            if start <= event_day <= end:
+                mcqs.append(item)
+    if not sections:
+        return None
+    return {
+        "date": start.isoformat(), "period_type": "monthly",
+        "title": f"{start.strftime('%B %Y')} Current Affairs",
+        "_kind": "monthly", "_date": start, "_period_start": start, "_period_end": end,
+        "_month_id": start.strftime("%Y-%m"), "sections": sections, "mcqs": mcqs
+    }
+
+def build_record(path: Path, edition: str, title: str, period: str, docs: list[dict],
+                 slide_count: int, **metadata) -> dict:
+    return {
+        "title": title, "period": period, "slide_count": slide_count,
+        "topic_count": sum(len(doc.get("sections", [])) for doc in docs),
+        "mcq_count": sum(len(doc.get("mcqs", [])) for doc in docs),
+        "format": "16:9 SLIDE PDF", "edition": edition,
+        "url": "./downloads/" + path.name, **metadata,
+        "sort_key": metadata.get("period_start", metadata.get("month_id", metadata.get("year", "")))
+    }
+
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--edition", choices=("auto", "daily", "weekly", "both"), default="auto")
-    parser.add_argument("--date", help="Issue date YYYY-MM-DD (Asia/Kolkata)")
+    parser.add_argument("--edition", choices=("auto", "daily", "weekly", "monthly", "both", "all"), default="auto")
+    parser.add_argument("--date", help="Daily issue date YYYY-MM-DD (Asia/Kolkata)")
     args = parser.parse_args()
     today = date.fromisoformat(args.date) if args.date else datetime.now(TIMEZONE).date()
-    docs = approved_documents()
-    update_site_indexes(docs)
+    all_docs = approved_documents()
+    daily_docs = [doc for doc in all_docs if doc["_kind"] == "daily"]
+    weekly_docs = sorted((doc for doc in all_docs if doc["_kind"] == "weekly"), key=lambda item: item["_period_start"])
+    update_site_indexes(all_docs)
 
-    today_doc = next((doc for doc in docs if doc["_date"] == today), None)
-    daily_path = None
-    weekly_path = None
-    daily_slides = 0
-    weekly_slides = 0
+    do_daily = args.edition in ("auto", "daily", "both", "all")
+    do_weekly = args.edition in ("auto", "weekly", "both", "all")
+    do_monthly = args.edition in ("auto", "monthly", "both", "all")
+    daily_records: list[dict] = []
+    weekly_records: list[dict] = []
+    monthly_records: list[dict] = []
 
-    do_daily = args.edition in ("auto", "daily", "both")
-    do_weekly = args.edition in ("weekly", "both") or (args.edition == "auto" and today.weekday() == 6)
-
-    if do_daily and today_doc:
-        daily_path = DOWNLOADS / f"daily-current-affairs-{today.isoformat()}.pdf"
-        daily_slides = write_pdf([today_doc], "દૈનિક વર્તમાન પ્રવાહ", "GSSSB CCE માટે ફોટો, ઇન્ફોગ્રાફિક, મુદ્દાસર નોંધ અને MCQ સમજણ", daily_path)
-    elif do_daily:
-        print(f"No approved daily content for {today.isoformat()}; daily PDF skipped.")
+    if do_daily:
+        today_doc = next((doc for doc in daily_docs if doc["_date"] == today), None)
+        if today_doc:
+            path = DOWNLOADS / f"daily-current-affairs-{today.isoformat()}.pdf"
+            slides = write_pdf([today_doc], "દૈનિક વર્તમાન પ્રવાહ", "GSSSB CCE માટે ફોટો, ઇન્ફોગ્રાફિક, મુદ્દાસર નોંધ અને MCQ સમજણ", path)
+            daily_records.append(build_record(
+                path, "daily", f"દૈનિક કરંટ અફેર્સ — {today.strftime('%d-%m-%Y')}",
+                today.strftime("%d-%m-%Y"), [today_doc], slides,
+                period_start=today.isoformat(), period_end=today.isoformat(), year=today.year, month=today.month
+            ))
+        else:
+            print(f"No approved daily content for {today.isoformat()}; daily PDF skipped.")
 
     if do_weekly:
-        start_date = today - timedelta(days=6)
-        weekly_docs = [doc for doc in docs if start_date <= doc["_date"] <= today]
-        covered_dates = {doc["_date"] for doc in weekly_docs}
-        required_dates = {start_date + timedelta(days=offset) for offset in range(7)}
-        if required_dates.issubset(covered_dates):
-            weekly_path = DOWNLOADS / f"weekly-current-affairs-{today.isoformat()}.pdf"
-            weekly_slides = write_pdf(weekly_docs, "સાપ્તાહિક વર્તમાન પ્રવાહ", "સંપૂર્ણ 7 દિવસની slide-wise નોંધો, ફોટો / ઇન્ફોગ્રાફિક અને રિવિઝન MCQs", weekly_path)
-        else:
-            print(f"Weekly PDF waiting for a complete 7-day set: {len(covered_dates)}/7 approved days available.")
+        for doc in weekly_docs:
+            week_id = doc.get("_week_id", doc.get("week_id", doc["_path"].stem))
+            start = doc["_period_start"]
+            end = doc["_period_end"]
+            period = f"{start.strftime('%d-%m-%Y')} થી {end.strftime('%d-%m-%Y')}"
+            path = DOWNLOADS / f"weekly-current-affairs-{week_id}.pdf"
+            slides = write_pdf([doc], f"{week_id} · સાપ્તાહિક વર્તમાન પ્રવાહ", "GSSSB CCE માટે અઠવાડિયાની વિગતવાર slide-wise નોંધ, visuals અને MCQ", path)
+            weekly_records.append(build_record(
+                path, "weekly", f"{week_id} · {period}", period, [doc], slides,
+                year=start.year, month=start.month, month_id=start.strftime("%Y-%m"),
+                week_id=week_id, period_start=start.isoformat(), period_end=end.isoformat()
+            ))
 
-    update_pdf_index(today, daily_path, daily_slides, weekly_path, weekly_slides, docs)
-    print(f"Approved content days available: {len(docs)}")
+    if do_monthly and weekly_docs:
+        months = sorted({
+            (doc["_period_start"].year, doc["_period_start"].month) for doc in weekly_docs
+        } | {
+            (doc["_period_end"].year, doc["_period_end"].month) for doc in weekly_docs
+        })
+        for year, month in months:
+            issue = make_monthly_issue(weekly_docs, year, month)
+            if not issue:
+                print(f"Monthly PDF waiting for complete approved daily coverage: {year}-{month:02d}.")
+                continue
+            month_docs = [issue]
+            month_start, month_end = issue["_period_start"], issue["_period_end"]
+            month_label = month_start.strftime("%B %Y")
+            path = DOWNLOADS / f"monthly-current-affairs-{year}-{month:02d}.pdf"
+            slides = write_pdf(month_docs, f"{month_label} · માસિક વર્તમાન પ્રવાહ",
+                "મહિનાની સંપૂર્ણ verified weekly coverageમાંથી તૈયાર કરેલી વિષયવાર compilation, quick revision અને MCQ set", path)
+            monthly_records.append(build_record(
+                path, "monthly", f"{month_label} · માસિક રિવિઝન",
+                f"{month_start.strftime('%d-%m-%Y')} થી {month_end.strftime('%d-%m-%Y')}",
+                month_docs, slides, year=year, month=month, month_id=month_start.strftime("%Y-%m"),
+                period_start=month_start.isoformat(), period_end=month_end.isoformat()
+            ))
+
+    update_pdf_index(today, daily_records, weekly_records, monthly_records)
+    print(f"Approved daily documents: {len(daily_docs)}")
+    print(f"Approved weekly packs: {len(weekly_docs)}")
+    print(f"Complete monthly compilations built: {len(monthly_records)}")
+
 
 if __name__ == "__main__":
     main()
