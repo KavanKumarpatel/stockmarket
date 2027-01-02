@@ -210,7 +210,11 @@ def update_site_indexes(docs: list[dict]) -> None:
                 "source_label": item.get("source_label", "મૂળ સ્રોત સાથે")
             })
     write_json(WEB_DATA / "daily-index.json", {"updated_at": datetime.now(TIMEZONE).isoformat(), "items": article_items})
-    write_json(WEB_DATA / "mcq-bank.json", {"updated_at": datetime.now(TIMEZONE).date().isoformat(), "items": mcq_items})
+    mcq_bank_path = WEB_DATA / "mcq-bank.json"
+    if mcq_items:
+        write_json(mcq_bank_path, {"updated_at": datetime.now(TIMEZONE).date().isoformat(), "items": mcq_items})
+    elif not mcq_bank_path.exists():
+        write_json(mcq_bank_path, {"updated_at": datetime.now(TIMEZONE).date().isoformat(), "items": []})
 
 def section_category(doc: dict) -> str:
     categories = [s.get("category") for s in doc.get("sections", []) if s.get("category")]
@@ -224,14 +228,14 @@ def update_pdf_index(today: date, daily_path: Path | None, weekly_path: Path | N
     if daily_path:
         daily.insert(0, {
             "title": f"દૈનિક વર્તમાન પ્રવાહ — {today.strftime('%d-%m-%Y')}",
-            "period": today.strftime("%d-%m-%Y"), "mcq_count": len(docs[-1].get("mcqs", [])),
+            "period": today.strftime("%d-%m-%Y"), "mcq_count": next((len(doc.get("mcqs", [])) for doc in docs if doc["_date"] == today), 0),
             "url": "./downloads/" + daily_path.name
         })
     if weekly_path:
         weekly.insert(0, {
             "title": f"સાપ્તાહિક રિવિઝન — {today.strftime('%d-%m-%Y')}",
             "period": f"{(today - timedelta(days=6)).strftime('%d-%m')} થી {today.strftime('%d-%m-%Y')}",
-            "mcq_count": sum(len(doc.get("mcqs", [])) for doc in docs),
+            "mcq_count": sum(len(doc.get("mcqs", [])) for doc in docs if today - timedelta(days=6) <= doc["_date"] <= today),
             "url": "./downloads/" + weekly_path.name
         })
     def unique(items: list[dict]) -> list[dict]:
