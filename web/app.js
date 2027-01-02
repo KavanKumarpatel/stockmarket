@@ -221,7 +221,44 @@
     renderQuiz();
   }
 
+  async function initInstituteMonitor() {
+    const data = await loadJson("source-monitor.json", { sources: [], updated_at: null });
+    const sources = Array.isArray(data.sources) ? data.sources : [];
+    const labels = {dhyey:"Dhyey Live",websankul:"WebSankul",ice:"ICE Rajkot"};
+    const host = $("#institute-source-panels");
+    if (!host) return;
+    const renderSource = (source) => {
+      if (!source) return '<div class="archive-pending">આ સંસ્થાનો જાહેર feed હજી ઉપલબ્ધ નથી.</div>';
+      const videos = Array.isArray(source.videos) ? source.videos : [];
+      const posts = Array.isArray(source.posts) ? source.posts : [];
+      const videoCards = videos.slice(0,12).map(video => {
+        const thumb = typeof video.thumbnail === "string" && video.thumbnail.startsWith("https://i.ytimg.com/") ? video.thumbnail : "";
+        return `<article class="institute-video-card">
+          <a class="institute-thumb" href="${safeText(video.video_url)}" target="_blank" rel="noopener">${thumb ? `<img src="${safeText(thumb)}" alt="YouTube video preview" loading="lazy">` : '<span class="thumb-placeholder">VIDEO</span>'}<span class="play-mark">▶</span></a>
+          <div class="institute-video-copy"><b>${safeText(video.title || "Current Affairs lecture")}</b><small>${safeText((video.published_at || "").replace("T"," ").slice(0,16))}</small><a href="${safeText(video.video_url)}" target="_blank" rel="noopener">YouTube પર જુઓ ↗</a></div>
+        </article>`;
+      }).join("");
+      const postCards = posts.slice(0,16).map(post => {
+        const pdfs = (post.pdf_urls || []).filter(url => typeof url === "string" && url.startsWith("https://"));
+        const videoIds = post.video_ids || [];
+        return `<article class="institute-post-card"><small>${safeText((post.published_at || "").replace("T"," ").slice(0,16))}</small><p>${safeText(post.title || "")}</p><div class="institute-post-links">${post.telegram_post ? `<a href="${safeText(post.telegram_post)}" target="_blank" rel="noopener">Telegram post ↗</a>` : ""}${videoIds.map(id => `<a href="https://www.youtube.com/watch?v=${safeText(id)}" target="_blank" rel="noopener">Video ↗</a>`).join("")}${pdfs.map((url,i) => `<a href="${safeText(url)}" target="_blank" rel="noopener">Source PDF ${i+1} ↗</a>`).join("")}</div></article>`;
+      }).join("");
+      return `<div class="institute-source-head"><div><h3>${safeText(labels[source.id] || source.name)}</h3><p>${videos.length} video records · ${posts.length} Telegram posts · ${source.counts?.pdf_links || 0} PDF links</p></div><div class="institute-source-links"><a href="${safeText(source.channel || "#")}" target="_blank" rel="noopener">YouTube channel ↗</a><a href="https://t.me/${safeText(source.telegram || "")}" target="_blank" rel="noopener">Telegram ↗</a></div></div>
+        <h4 class="institute-subhead">Latest video lectures</h4><div class="institute-video-grid">${videoCards || '<div class="archive-pending">YouTube RSSમાં તાજેતરના video records મળ્યા નથી.</div>'}</div>
+        <h4 class="institute-subhead">Daily PDF / Telegram updates</h4><div class="institute-post-grid">${postCards || '<div class="archive-pending">જાહેર Telegram feedમાં હાલ કોઈ matching current-affairs post મળ્યો નથી.</div>'}</div>`;
+    };
+    const show = (id) => {
+      const source = sources.find(item => item.id === id);
+      host.innerHTML = renderSource(source);
+      document.querySelectorAll("[data-source-tab]").forEach(button => button.classList.toggle("active",button.dataset.sourceTab===id));
+    };
+    document.querySelectorAll("[data-source-tab]").forEach(button => button.addEventListener("click",()=>show(button.dataset.sourceTab)));
+    if (data.updated_at) $("#source-updated").textContent = "Updated " + data.updated_at.slice(0,16).replace("T"," ");
+    show("dhyey");
+  }
+
   initArticles();
   initPdfs();
   initQuiz();
+  initInstituteMonitor();
 })();
