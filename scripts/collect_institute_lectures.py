@@ -79,7 +79,7 @@ def main():
    for vid in post.get("video_ids",[]):
     videos.setdefault(vid,{"title":post["title"],"video_id":vid,"video_url":f"https://www.youtube.com/watch?v={vid}","published_at":post.get("published_at",""),"thumbnail":f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg","kind":"youtube+telegram"})
   result["sources"].append({**src,"videos":list(videos.values())[:30],"posts":tg[:30],"status":"ok" if yt or tg else "feed_unavailable","counts":{"videos":len(videos),"posts":len(tg),"pdf_links":sum(len(x.get("pdf_urls",[])) for x in tg)}})
- OUT.parent.mkdir(parents=True,exist_ok=True); OUT.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+ OUT.parent.mkdir(parents=True,exist_ok=True); OUT.write_text(json.dumps(result,ensure_ascii=False,indent=2)+chr(10),encoding="utf-8")
  print("Wrote source monitor:",OUT)
  for s in result["sources"]: print(s["name"],s["counts"],s["status"])
 if __name__=="__main__": main()
