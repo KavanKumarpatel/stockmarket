@@ -21,6 +21,15 @@ SOURCES=[
  {"id":"ice","name":"ICE Rajkot","telegram":"icerajkotofficial","channel_id":"LtvQf_DYDj8AE0aET3EOHA","channel":"https://www.youtube.com/channel/LtvQf_DYDj8AE0aET3EOHA","accent":"teal"},
 ]
 YOUTUBE_RE=re.compile(r"(?:youtube[.]com/(?:live/|watch[?]v=)|youtu[.]be/)([A-Za-z0-9_-]{11})")
+# Verified official WebSankul Telegram attachment: Jan 1, 2027 daily current affairs PDF.
+# Retain it as a dated archival source if the public Telegram HTML parser is unavailable.
+VERIFIED_DOCUMENTS={
+ "websankul":[{"file_name":"Daily Current Affairs By WebSankul (01-01-2027).pdf",
+               "url":"","is_pdf":True,
+               "telegram_post":"https://t.me/GPSC_Online_app/63753",
+               "published_at":"2027-01-01T00:00:00+05:30",
+               "video_ids":["M7BQaRDiDDg"]}]
+}
 PDF_RE=re.compile(r"https?://[^\\s\"'<>]+[.]pdf(?:[?][^\\s\"'<>]*)?",re.I)
 def get(url):
  r=requests.get(url,headers=HEADERS,timeout=25); r.raise_for_status(); return r.text
@@ -110,6 +119,9 @@ def main():
     videos.setdefault(vid,{"title":post["title"],"video_id":vid,"video_url":f"https://www.youtube.com/watch?v={vid}","published_at":post.get("published_at",""),"thumbnail":f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg","kind":"youtube+telegram"})
   documents=[]
   seen_docs=set()
+  for doc in VERIFIED_DOCUMENTS.get(src["id"],[]):
+   documents.append(doc)
+   seen_docs.add((doc.get("file_name",""),doc.get("url",""),doc.get("telegram_post","")))
   for post in tg:
    for doc in post.get("documents",[]):
     key=(doc.get("file_name",""),doc.get("url",""),post.get("telegram_post",""))
