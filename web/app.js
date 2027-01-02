@@ -235,7 +235,8 @@
       const documentCards = documents.slice(0,24).map(doc => {
         const href = doc.url && doc.url.startsWith("https://") ? doc.url : doc.telegram_post;
         const label = doc.is_pdf ? "Institute PDF ↗" : "Shared file ↗";
-        return '<article class="institute-post-card"><b>' + safeText(doc.file_name || "Institute shared file") + '</b><small>' + safeText((doc.published_at || "").replace("T"," ").slice(0,16)) + '</small><div class="institute-post-links"><a href="' + safeText(href || "#") + '" target="_blank" rel="noopener">' + label + '</a>' + (doc.telegram_post && href !== doc.telegram_post ? '<a href="' + safeText(doc.telegram_post) + '" target="_blank" rel="noopener">Telegram post ↗</a>' : '') + '</div></article>';
+        const linkedVideos = (doc.video_ids || []).map(id => '<a href="https://www.youtube.com/watch?v=' + safeText(id) + '" target="_blank" rel="noopener">Related lecture ↗</a>').join("");
+        return '<article class="institute-post-card"><b>' + safeText(doc.file_name || "Institute shared file") + '</b><small>' + safeText((doc.published_at || "").replace("T"," ").slice(0,16)) + '</small><div class="institute-post-links"><a href="' + safeText(href || "#") + '" target="_blank" rel="noopener">' + label + '</a>' + linkedVideos + (doc.telegram_post && href !== doc.telegram_post ? '<a href="' + safeText(doc.telegram_post) + '" target="_blank" rel="noopener">Telegram post ↗</a>' : '') + '</div></article>';
       }).join("");
       const videoCards = videos.slice(0,12).map(video => {
         const thumb = typeof video.thumbnail === "string" && video.thumbnail.startsWith("https://i.ytimg.com/") ? video.thumbnail : "";
