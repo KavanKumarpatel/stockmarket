@@ -1,34 +1,10 @@
-name: Refresh market snapshot
+name: Legacy stock market snapshot (manual only)
 on:
-  push:
-    branches: [main]
-    paths:
-      - "scripts/fetch_market_data.py"
-      - ".github/workflows/market-data.yml"
-  schedule:
-    - cron: "*/15 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
-concurrency:
-  group: market-data-refresh
-  cancel-in-progress: true
 jobs:
   refresh:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-      - name: Fetch public market snapshot
-        run: python scripts/fetch_market_data.py
-      - name: Commit updated market data
-        run: |
-          if git diff --quiet -- web/data/market.json; then
-            echo "Market snapshot has no changes."
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add web/data/market.json
-          git commit -m "Refresh market data snapshot"
-          git push
+      - run: echo "Legacy stock-market refresh is disabled for the CCE project branch."
