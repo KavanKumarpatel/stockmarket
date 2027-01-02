@@ -315,7 +315,10 @@ def mcq_slide(item: dict, index: int, doc: dict, total: int) -> str:
     answer_text = item["options"][answer]
     source = safe_url(item.get("source_url"))
     source_html = f'<div class="photo-caption">મૂળ સ્રોત: <a href="{esc(source)}">{esc(item.get("source_label") or source)}</a></div>' if source else ""
-    date_label = doc["_date"].strftime("%d-%m-%Y")
+    try:
+        date_label = date.fromisoformat(str(item.get("event_date", ""))[:10]).strftime("%d-%m-%Y") if item.get("event_date") else doc["_date"].strftime("%d-%m-%Y")
+    except ValueError:
+        date_label = doc["_date"].strftime("%d-%m-%Y")
     return f"""
     <section class="slide">
       {header(date_label, f"MCQ PRACTICE {index:02d} / {total:02d}")}
@@ -360,7 +363,7 @@ def overview_slides(docs: list[dict]) -> list[str]:
             items.append(
                 f'<div class="overview-item"><span class="num">{number:02d}</span>'
                 f'<b>{esc(section.get("title", ""))}</b>'
-                f'<small>{esc(category_label(section))} · {esc(section.get("priority", "IMPORTANT"))} · {doc["_date"].strftime("%d-%m-%Y")}</small></div>'
+                f'<small>{esc(category_label(section))} · {esc(section.get("priority", "IMPORTANT"))} · {esc(str(section.get("event_date") or doc["_date"].strftime("%d-%m-%Y"))[:10])}</small></div>'
             )
     pages = []
     for page_no, start in enumerate(range(0, len(items), 10), 1):
