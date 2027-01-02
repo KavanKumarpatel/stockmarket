@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Build Gujarati daily and weekly current-affairs PDFs from approved JSON content.
+"""Build Gujarati 16:9 slide-style daily and weekly current-affairs PDFs.
 
-The script intentionally refuses to publish draft entries. It does not invent
-news or create unsourced MCQs; editorial content must be reviewed first.
+Only approved source-backed content is published. Each slide keeps event date and
+source publication date separate. Photos are used only when an editor supplies a
+source image; otherwise the slide uses a data-derived infographic panel.
 """
 from __future__ import annotations
 
@@ -27,43 +28,104 @@ CATEGORY_LABELS = {
     "Gujarat": "ગુજરાત", "National": "રાષ્ટ્રીય", "International": "આંતરરાષ્ટ્રીય",
     "Economy": "અર્થતંત્ર", "Science": "વિજ્ઞાન અને ટેકનોલોજી",
     "Environment": "પર્યાવરણ", "Schemes": "સરકારી યોજનાઓ",
-    "Sports": "રમતગમત", "Awards": "પુરસ્કાર", "Misc": "અન્ય",
+    "Sports": "રમતગમત", "Awards": "પુરસ્કાર", "Defence": "સંરક્ષણ",
+    "Misc": "અન્ય",
 }
 
 CSS = """
-@page { size: A4; margin: 15mm 14mm 18mm;
-  @bottom-left { content: "CCE CURRENT AFFAIRS  •  GSSSB EXAM PREPARATION"; color: #7a8795; font-size: 8pt; }
-  @bottom-right { content: "Page " counter(page) " of " counter(pages); color: #7a8795; font-size: 8pt; }
+@page {
+  size: 13.333in 7.5in;
+  margin: 0;
+  @bottom-left { content: "CCE+  |  GSSSB CCE DAILY LEARNING"; color: #8693a5; font-size: 7pt; margin-left: 0.55in; margin-bottom: 0.18in; }
+  @bottom-right { content: counter(page) " / " counter(pages); color: #8693a5; font-size: 7pt; margin-right: 0.55in; margin-bottom: 0.18in; }
 }
 * { box-sizing: border-box; }
-body { font-family: "Noto Sans Gujarati", "Nirmala UI", sans-serif; color: #26354a; font-size: 10pt; line-height: 1.65; }
-.cover { background: #14233d; color: #fff; padding: 22mm 15mm 18mm; border-radius: 5mm; margin-bottom: 9mm; }
-.brand { color: #ffd071; font-size: 9pt; font-weight: 700; letter-spacing: 1.2px; }
-.cover h1 { font-size: 25pt; line-height: 1.35; margin: 10mm 0 3mm; }
-.cover p { color: #d3deeb; font-size: 10pt; margin: 0; }
-.meta { display: flex; gap: 8mm; margin-top: 11mm; color: #d5dfeb; font-size: 9pt; }
-.kicker { color: #e7653b; font-size: 8pt; font-weight: 700; letter-spacing: 1px; margin-bottom: 2mm; }
-.section { margin: 0 0 8mm; page-break-inside: avoid; }
-.section h2 { font-size: 15pt; color: #14233d; margin: 1mm 0 2mm; }
-.section h3 { font-size: 11pt; color: #14233d; margin: 0 0 2mm; }
-.tag { display: inline-block; background: #fff0e9; color: #c64e2c; padding: 1mm 2mm; border-radius: 2mm; font-size: 7pt; font-weight: 700; margin-right: 2mm; }
-.summary { margin: 0 0 2mm; }
-.why { background: #f0f5fa; padding: 3mm 4mm; border-left: 3px solid #e7653b; margin: 3mm 0; }
-ul { margin: 2mm 0 3mm; padding-left: 6mm; }
-li { margin: 1mm 0; }
-.source { color: #64748b; font-size: 8pt; overflow-wrap: anywhere; }
-.source a { color: #246b9d; text-decoration: none; }
-.image { display: block; max-width: 100%; max-height: 55mm; object-fit: contain; margin: 3mm auto; }
-.mcq { border: 1px solid #dfe6ec; border-radius: 3mm; padding: 4mm; margin: 0 0 4mm; page-break-inside: avoid; }
-.qtitle { color: #14233d; font-weight: 700; margin: 0 0 2mm; }
-.options { display: grid; grid-template-columns: 1fr 1fr; gap: 1mm 5mm; margin: 2mm 0; }
-.answer { background: #edf7f3; color: #176a55; padding: 2mm 3mm; margin-top: 2mm; border-radius: 2mm; }
-.small { color: #7e8b9a; font-size: 8pt; }
-hr { border: 0; border-top: 1px solid #e6ebef; margin: 5mm 0; }
-.page-break { page-break-before: always; }
+html, body { margin: 0; padding: 0; font-family: "Noto Sans Gujarati", "Nirmala UI", sans-serif; color: #24334a; }
+body { font-size: 9.2pt; line-height: 1.48; }
+.slide {
+  width: 13.333in; height: 7.5in; padding: 0.48in 0.62in 0.52in;
+  page-break-after: always; position: relative; overflow: hidden;
+  background: #ffffff;
+}
+.slide:before { content: ""; position: absolute; left: 0; top: 0; width: 0.11in; height: 100%; background: #ee754c; }
+.slide-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e7ebf0; padding-bottom: 0.12in; margin-bottom: 0.18in; }
+.brand { color: #14233d; font-family: "Inter", sans-serif; font-size: 8pt; font-weight: 800; letter-spacing: 1.2px; }
+.brand span { color: #ec754a; }
+.kicker { color: #e16b42; font-family: "Inter", sans-serif; font-size: 7pt; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; }
+.slide-date { color: #7f8b9b; font-family: "Inter", sans-serif; font-size: 7.5pt; }
+.slide h1 { color: #14233d; font-size: 24pt; line-height: 1.28; margin: 0 0 0.12in; }
+.slide h2 { color: #14233d; font-size: 18pt; line-height: 1.3; margin: 0 0 0.14in; }
+.slide h3 { color: #14233d; font-size: 11pt; margin: 0 0 0.08in; }
+.muted { color: #718096; }
+.cover { background: #14233d; color: #fff; padding: 0.75in 0.82in; }
+.cover:before { display: none; }
+.cover:after { content: ""; position: absolute; width: 4.2in; height: 4.2in; border: 1px solid #ffffff20; border-radius: 50%; right: -0.8in; top: 1.2in; box-shadow: 0 0 0 0.55in #ffffff08, 0 0 0 1.1in #ffffff06; }
+.cover-brand { font-family: "Inter", sans-serif; color: #ffd28d; font-size: 10pt; font-weight: 800; letter-spacing: 2px; }
+.cover h1 { color: #fff; font-size: 34pt; max-width: 8.4in; margin: 0.8in 0 0.18in; line-height: 1.24; }
+.cover-sub { color: #d5dfeb; font-size: 14pt; max-width: 7.5in; line-height: 1.6; }
+.cover-line { width: 0.65in; height: 4px; background: #f07a4d; margin: 0.34in 0; }
+.cover-meta { display: flex; gap: 0.35in; margin-top: 0.45in; }
+.cover-metric { min-width: 1.55in; border-left: 2px solid #f07a4d; padding-left: 0.14in; }
+.cover-metric b { display: block; font-family: "Inter", sans-serif; font-size: 22pt; color: #fff; }
+.cover-metric span { color: #c4cfdd; font-size: 8pt; }
+.cover-foot { position: absolute; left: 0.82in; bottom: 0.52in; color: #9eacbd; font-size: 7.5pt; }
+.cover-mark { position: absolute; right: 0.9in; bottom: 0.65in; font-family: "Inter", sans-serif; font-size: 52pt; font-weight: 800; color: #ffffff12; }
+.overview-grid { display: flex; flex-wrap: wrap; margin: 0 -0.07in; }
+.overview-item { width: 48%; margin: 0 1% 0.12in; border: 1px solid #e5eaf0; border-radius: 10px; padding: 0.12in 0.15in; background: #fff; }
+.overview-item b { display: block; color: #192b46; font-size: 10pt; margin: 0.04in 0; }
+.overview-item small { color: #7e8b9c; font-size: 7.5pt; }
+.num { display: inline-block; color: #fff; background: #14233d; border-radius: 6px; padding: 3px 7px; font-family: "Inter", sans-serif; font-size: 8pt; font-weight: 800; margin-right: 7px; }
+.topic-title { max-width: 11.6in; }
+.topic-layout { display: flex; height: 5.0in; }
+.topic-copy { flex: 1 1 58%; min-width: 0; padding-right: 0.28in; }
+.topic-visual { flex: 0 0 39%; background: #f3f6f9; border: 1px solid #e2e8ef; border-radius: 12px; padding: 0.15in; display: flex; flex-direction: column; overflow: hidden; }
+.pills { display: flex; gap: 0.08in; flex-wrap: wrap; margin-bottom: 0.11in; }
+.pill { background: #fff0e9; color: #b94f2e; border-radius: 20px; padding: 3px 8px; font-size: 7pt; font-weight: 700; }
+.summary { font-size: 10pt; line-height: 1.62; margin: 0 0 0.12in; }
+.why { border-left: 3px solid #ed7950; background: #fff5ef; padding: 0.1in 0.13in; margin: 0.1in 0 0.12in; color: #6b4b40; font-size: 8.2pt; }
+.facts-title { color: #14233d; font-size: 9pt; font-weight: 800; margin: 0.1in 0 0.05in; }
+.facts { margin: 0; padding-left: 0.2in; columns: 2; column-gap: 0.22in; font-size: 8pt; line-height: 1.42; }
+.facts li { break-inside: avoid; margin: 0 0 0.045in; padding-left: 0.02in; }
+.event-meta { display: flex; gap: 0.12in; margin-top: 0.12in; }
+.meta-box { background: #f3f6f9; border-radius: 6px; padding: 0.07in 0.1in; flex: 1; font-size: 7.3pt; color: #69798c; }
+.meta-box b { display: block; color: #24334a; font-size: 7.8pt; }
+.photo { width: 100%; height: 2.85in; object-fit: cover; border-radius: 8px; background: #e5ebf1; }
+.photo-caption { color: #778699; font-size: 6.7pt; margin-top: 0.05in; line-height: 1.3; }
+.visual-title { font-size: 8pt; color: #758398; font-family: "Inter", sans-serif; font-weight: 800; letter-spacing: 0.8px; margin: 0.06in 0 0.12in; }
+.visual-big { background: #14233d; color: #fff; border-radius: 10px; padding: 0.2in; margin: 0.05in 0 0.12in; min-height: 1.25in; }
+.visual-big b { display: block; font-family: "Inter", sans-serif; font-size: 28pt; line-height: 1.1; color: #ffd28d; }
+.visual-big span { display: block; color: #d9e1eb; font-size: 8pt; margin-top: 0.06in; }
+.visual-stats { display: flex; flex-wrap: wrap; gap: 0.07in; }
+.visual-stat { flex: 1 1 42%; background: #fff; border: 1px solid #e2e8ee; border-radius: 8px; padding: 0.09in; min-height: 0.65in; }
+.visual-stat b { display: block; color: #e16b42; font-family: "Inter", sans-serif; font-size: 14pt; line-height: 1.2; }
+.visual-stat span { display: block; color: #64748b; font-size: 7pt; }
+.visual-bottom { margin-top: auto; background: #eaf0f6; border-radius: 7px; padding: 0.09in; color: #465a70; font-size: 7.5pt; }
+.exam-tag { color: #ed754b; font-family: "Inter", sans-serif; font-size: 7pt; font-weight: 800; letter-spacing: 1px; margin-bottom: 0.06in; }
+.mcq-card { background: #f6f8fa; border: 1px solid #e3e9ef; border-radius: 12px; padding: 0.22in; }
+.mcq-q { color: #14233d; font-size: 17pt; line-height: 1.45; font-weight: 800; margin: 0 0 0.22in; }
+.option-grid { display: flex; flex-wrap: wrap; }
+.option { width: 48%; margin: 0 1% 0.1in; border: 1px solid #e1e7ed; background: #fff; border-radius: 8px; padding: 0.13in; min-height: 0.55in; color: #42536a; font-size: 10pt; }
+.option b { display: inline-block; color: #ed754b; margin-right: 8px; font-family: "Inter", sans-serif; }
+.answer-box { margin-top: 0.1in; border-left: 4px solid #2b9b79; border-radius: 7px; background: #eaf7f2; padding: 0.14in 0.18in; color: #235f4e; font-size: 9pt; }
+.answer-box b { color: #17664f; }
+.revision-grid { display: flex; flex-wrap: wrap; }
+.revision-item { width: 48%; margin: 0 1% 0.12in; background: #f5f7fa; border-radius: 8px; padding: 0.12in 0.15in; }
+.revision-item b { display: block; font-size: 9pt; color: #172944; margin-bottom: 0.04in; }
+.revision-item span { color: #65768a; font-size: 7.5pt; }
+.source-list { display: flex; flex-wrap: wrap; }
+.source-entry { width: 48%; margin: 0 1% 0.08in; padding: 0.08in 0.1in; border: 1px solid #e7ebf0; border-radius: 7px; }
+.source-entry b { display: block; color: #273a52; font-size: 7.7pt; }
+.source-entry a { display: block; color: #2b6c9e; font-size: 6.7pt; text-decoration: none; overflow-wrap: anywhere; }
+.source-entry small { color: #8995a4; font-size: 6.5pt; }
+.disclaimer { margin-top: 0.12in; color: #8692a1; font-size: 7pt; }
+.footer-note { position: absolute; bottom: 0.42in; right: 0.62in; color: #9aa5b2; font-size: 6.5pt; }
 """
 def esc(value: object) -> str:
     return html.escape(str(value if value is not None else ""), quote=True)
+
+def safe_url(value: object) -> str:
+    url = str(value or "").strip()
+    return url if url.startswith("https://") else ""
 
 def load_json(path: Path) -> dict:
     with path.open("r", encoding="utf-8") as handle:
@@ -90,93 +152,261 @@ def approved_documents() -> list[dict]:
         docs.append(data)
     return docs
 
+def format_published(sources: list[dict]) -> str:
+    values = [str(s.get("published_at"))[:10] for s in sources if s.get("published_at")]
+    return ", ".join(dict.fromkeys(values)) if values else "સ્રોત તારીખ ઉપલબ્ધ નથી"
+
+def extract_visual_stats(facts: list[str]) -> list[tuple[str, str]]:
+    items = []
+    for fact in facts:
+        fact = str(fact)
+        match = re.search(r"(₹\s?[\d,.]+(?:\s?(?:કરોડ|લાખ|અરબ))?|\d[\d,]*(?:\.\d+)?\s?(?:લાખ|કરોડ|લિટર|અધ્યાય|અનુસૂચિ|અદાલતો|પ્રશ્નો|ગુણ|મિનિટ|મો|મી|વર્ષ)?)", fact)
+        if match:
+            value = match.group(1).strip()
+            label = fact.replace(value, "", 1).strip(" :—-")
+            items.append((value, label[:64] or fact[:64]))
+        if len(items) >= 3:
+            break
+    if not items:
+        items = [("KEY FACT", str(fact)[:64]) for fact in facts[:3]]
+    return items
+
+def category_label(section: dict) -> str:
+    value = section.get("category", "Misc")
+    return CATEGORY_LABELS.get(value, value)
+
+def visual_panel(section: dict) -> str:
+    facts = section.get("key_facts", [])
+    stats = extract_visual_stats(facts)
+    stats_html = "".join(
+        f'<div class="visual-stat"><b>{esc(value)}</b><span>{esc(label)}</span></div>'
+        for value, label in stats
+    )
+    image_url = safe_url(section.get("image_url"))
+    if image_url:
+        caption = section.get("image_caption") or "વિષય સંબંધિત સંદર્ભ તસવીર"
+        credit = section.get("image_credit") or "મૂળ સ્રોત"
+        photo = (
+            f'<img class="photo" src="{esc(image_url)}" alt="{esc(section.get("title", ""))}">'
+            f'<div class="photo-caption">{esc(caption)} · ચિત્ર શ્રેય: {esc(credit)}</div>'
+        )
+    else:
+        photo = (
+            f'<div class="visual-big"><b>{esc(stats[0][0] if stats else "CCE+")}</b>'
+            f'<span>{esc(stats[0][1] if stats else "મુખ્ય પરીક્ષાલક્ષી તથ્ય")}</span></div>'
+        )
+    return f"""
+      <aside class="topic-visual">
+        <div class="visual-title">VISUAL REVISION · ઝડપી યાદ</div>
+        {photo}
+        <div class="visual-stats">{stats_html}</div>
+        <div class="visual-bottom"><b>EXAM NOTE</b><br>મુખ્ય આંકડા, સંસ્થા અને કાનૂની/યોજનાકીય નામ યાદ રાખો.</div>
+      </aside>
+    """
+
+def source_links(sources: list[dict]) -> str:
+    parts = []
+    for source in sources[:3]:
+        url = safe_url(source.get("url"))
+        if not url:
+            continue
+        label = source.get("title") or url
+        parts.append(f'<a href="{esc(url)}">{esc(label)}</a>')
+    return "".join(parts)
+
 def validate_mcq(item: dict, source_date: date, number: int) -> dict:
     options = item.get("options")
     answer = str(item.get("answer", "")).upper()
     if not isinstance(options, dict) or answer not in options:
         raise ValueError(f"Invalid MCQ #{number} in {source_date}: answer must match an option key")
-    if not item.get("question"):
-        raise ValueError(f"MCQ #{number} in {source_date} has no question")
+    if not item.get("question") or len(options) < 2:
+        raise ValueError(f"MCQ #{number} in {source_date} needs a question and at least two options")
+    if not item.get("explanation"):
+        raise ValueError(f"MCQ #{number} in {source_date} must include an explanation")
     return item
 
-def section_html(section: dict) -> str:
-    category = CATEGORY_LABELS.get(section.get("category"), section.get("category", "વર્તમાન પ્રવાહ"))
-    facts = "".join(f"<li>{esc(fact)}</li>" for fact in section.get("key_facts", []))
-    image_url = section.get("image_url")
-    image_html = ""
-    if isinstance(image_url, str) and image_url.startswith("https://"):
-        image_html = f'<img class="image" src="{esc(image_url)}" alt="{esc(section.get("title", ""))}">'
-    sources = section.get("sources", [])
-    source_html = "".join(
-        f'<div class="source">સ્રોત: <a href="{esc(source.get("url", ""))}">{esc(source.get("title") or source.get("url", ""))}</a>'
-        f' {esc(source.get("published_at", ""))}</div>'
-        for source in sources if source.get("url", "").startswith("https://")
-    )
+def header(date_label: str, kicker: str) -> str:
     return f"""
-    <article class="section">
-      <span class="tag">{esc(category)}</span><span class="tag">{esc(section.get("priority", "IMPORTANT"))}</span>
-      <h2>{esc(section.get("title", "વિષય"))}</h2>
-      <p class="summary">{esc(section.get("summary", ""))}</p>
-      {image_html}
-      {f'<div class="why"><b>પરીક્ષાલક્ષી મહત્વ:</b> {esc(section.get("why_it_matters", ""))}</div>' if section.get("why_it_matters") else ""}
-      {f'<h3>મહત્વના તથ્યો</h3><ul>{facts}</ul>' if facts else ""}
-      {source_html}
-    </article><hr>
+      <div class="slide-head">
+        <div><div class="brand">CCE<span>+</span> &nbsp; CURRENT AFFAIRS</div><div class="kicker">{esc(kicker)}</div></div>
+        <div class="slide-date">{esc(date_label)}</div>
+      </div>
     """
 
-def mcq_html(item: dict, index: int, source_date: date) -> str:
-    validate_mcq(item, source_date, index)
+def topic_slide(section: dict, doc: dict, index: int, total: int) -> str:
+    date_label = doc["_date"].strftime("%d-%m-%Y")
+    facts = [str(x) for x in section.get("key_facts", [])[:8]]
+    facts_html = "".join(f"<li>{esc(fact)}</li>" for fact in facts)
+    sources = section.get("sources", [])
+    event_date = section.get("event_date") or "સ્રોતમાં સ્પષ્ટ નથી"
+    published = format_published(sources)
+    return f"""
+    <section class="slide">
+      {header(date_label, f"TOPIC {index:02d} / {total:02d} · {category_label(section)}")}
+      <h2 class="topic-title">{esc(section.get("title", "વર્તમાન પ્રવાહ"))}</h2>
+      <div class="topic-layout">
+        <div class="topic-copy">
+          <div class="pills"><span class="pill">{esc(category_label(section))}</span><span class="pill">{esc(section.get("priority", "IMPORTANT"))}</span><span class="pill">GSSSB CCE FOCUS</span></div>
+          <p class="summary">{esc(section.get("summary", ""))}</p>
+          {f'<div class="why"><b>પરીક્ષાલક્ષી મહત્વ:</b> {esc(section.get("why_it_matters", ""))}</div>' if section.get("why_it_matters") else ""}
+          <div class="facts-title">યાદ રાખવાના મહત્વના તથ્યો</div>
+          <ul class="facts">{facts_html}</ul>
+          <div class="event-meta">
+            <div class="meta-box"><b>ઘટના / અમલ તારીખ</b>{esc(event_date)}</div>
+            <div class="meta-box"><b>સ્રોત પ્રકાશન તારીખ</b>{esc(published)}</div>
+          </div>
+        </div>
+        {visual_panel(section)}
+      </div>
+      <div class="footer-note">{source_links(sources)}</div>
+    </section>
+    """
+
+def mcq_slide(item: dict, index: int, doc: dict, total: int) -> str:
+    validate_mcq(item, doc["_date"], index)
     options = "".join(
-        f"<div><b>{esc(key)}.</b> {esc(value)}</div>"
+        f'<div class="option"><b>{esc(key)}.</b>{esc(value)}</div>'
         for key, value in item["options"].items()
     )
     answer = str(item["answer"]).upper()
     answer_text = item["options"][answer]
-    source = item.get("source_url")
-    source_html = f'<div class="source">સ્રોત: <a href="{esc(source)}">{esc(source)}</a></div>' if isinstance(source, str) and source.startswith("https://") else ""
+    source = safe_url(item.get("source_url"))
+    source_html = f'<div class="photo-caption">મૂળ સ્રોત: <a href="{esc(source)}">{esc(item.get("source_label") or source)}</a></div>' if source else ""
+    date_label = doc["_date"].strftime("%d-%m-%Y")
     return f"""
-    <article class="mcq">
-      <p class="qtitle">{index}. {esc(item.get("question", ""))}</p>
-      <div class="options">{options}</div>
-      <div class="answer"><b>સાચો જવાબ: {answer}. {esc(answer_text)}</b><br>{esc(item.get("explanation", ""))}</div>
-      {source_html}
-    </article>
+    <section class="slide">
+      {header(date_label, f"MCQ PRACTICE {index:02d} / {total:02d}")}
+      <div class="exam-tag">{esc(item.get("topic") or "CURRENT AFFAIRS")} · GSSSB CCE</div>
+      <div class="mcq-card">
+        <p class="mcq-q">{index}. {esc(item.get("question", ""))}</p>
+        <div class="option-grid">{options}</div>
+        <div class="answer-box"><b>સાચો જવાબ: {answer}. {esc(answer_text)}</b><br>{esc(item.get("explanation", ""))}</div>
+        {source_html}
+      </div>
+      <div class="footer-note">પ્રશ્નને ફરી વાંચો અને જવાબ પાછળનું તથ્ય યાદ રાખો.</div>
+    </section>
     """
 
-def document_html(docs: list[dict], title: str, subtitle: str) -> str:
-    section_blocks = []
-    mcq_blocks = []
-    for doc in docs:
-        date_label = doc["_date"].strftime("%d-%m-%Y")
-        section_blocks.append(f'<div class="kicker">{esc(date_label)} · DAILY BRIEF</div>')
-        for section in doc.get("sections", []):
-            section_blocks.append(section_html(section))
-        if doc.get("mcqs"):
-            mcq_blocks.append(f'<div class="kicker">{esc(date_label)} · DAILY MCQ</div>')
-            for index, item in enumerate(doc["mcqs"], 1):
-                mcq_blocks.append(mcq_html(item, index, doc["_date"]))
-    if not section_blocks:
-        section_blocks.append('<p>આ આવૃત્તિ માટે મંજૂર કરેલી નોંધ ઉપલબ્ધ નથી.</p>')
-    if not mcq_blocks:
-        mcq_blocks.append('<p>આ આવૃત્તિ માટે મંજૂર કરેલા MCQs ઉપલબ્ધ નથી.</p>')
-    start = docs[0]["_date"].strftime("%d %b %Y")
-    end = docs[-1]["_date"].strftime("%d %b %Y")
-    return f"""<!doctype html><html lang="gu"><head><meta charset="utf-8"><style>{CSS}</style></head><body>
-      <header class="cover">
-        <div class="brand">CCE CURRENT AFFAIRS · GUJARAT EXAM PREPARATION</div>
-        <h1>{esc(title)}</h1><p>{esc(subtitle)}</p>
-        <div class="meta"><span>{esc(start)} — {esc(end)}</span><span>{len(docs)} દિવસ</span><span>{sum(len(d.get("mcqs", [])) for d in docs)} MCQs</span></div>
-      </header>
-      <h2>વર્તમાન પ્રવાહની નોંધો</h2>{''.join(section_blocks)}
-      <div class="page-break"></div><div class="kicker">PRACTICE & REVISION</div><h2>પરીક્ષાલક્ષી MCQs</h2>{''.join(mcq_blocks)}
-      <hr><p class="small">આ શૈક્ષણિક અભ્યાસ સામગ્રી છે. દરેક મુદ્દા સાથે આપેલો મૂળ સ્રોત તપાસવો. GSSSB / OJAS ની નવીનતમ સૂચના અંતિમ ગણવી.</p>
-    </body></html>"""
+def cover_slide(docs: list[dict], title: str, subtitle: str) -> str:
+    start = docs[0]["_date"]
+    end = docs[-1]["_date"]
+    sections = sum(len(d.get("sections", [])) for d in docs)
+    mcqs = sum(len(d.get("mcqs", [])) for d in docs)
+    return f"""
+    <section class="slide cover">
+      <div class="cover-brand">CCE+ &nbsp; GUJARAT EXAM PREPARATION</div>
+      <div class="cover-line"></div>
+      <h1>{esc(title)}</h1>
+      <p class="cover-sub">{esc(subtitle)}</p>
+      <div class="cover-meta">
+        <div class="cover-metric"><b>{len(docs):02d}</b><span>દિવસ</span></div>
+        <div class="cover-metric"><b>{sections:02d}</b><span>વિષય / સમાચાર</span></div>
+        <div class="cover-metric"><b>{mcqs:02d}</b><span>સમજૂતી સાથે MCQ</span></div>
+      </div>
+      <div class="cover-foot">{start.strftime("%d %b %Y")} {("— " + end.strftime("%d %b %Y")) if end != start else ""} · ગુજરાતી માધ્યમ · સ્ત્રોત આધારિત અભ્યાસ</div>
+      <div class="cover-mark">CCE+</div>
+    </section>
+    """
 
-def write_pdf(docs: list[dict], title: str, subtitle: str, output: Path) -> None:
+def overview_slides(docs: list[dict]) -> list[str]:
+    items = []
+    number = 0
+    for doc in docs:
+        for section in doc.get("sections", []):
+            number += 1
+            items.append(
+                f'<div class="overview-item"><span class="num">{number:02d}</span>'
+                f'<b>{esc(section.get("title", ""))}</b>'
+                f'<small>{esc(category_label(section))} · {esc(section.get("priority", "IMPORTANT"))} · {doc["_date"].strftime("%d-%m-%Y")}</small></div>'
+            )
+    pages = []
+    for page_no, start in enumerate(range(0, len(items), 10), 1):
+        pages.append(f"""
+        <section class="slide">
+          {header("STUDY ROADMAP", f"TOPIC INDEX · PAGE {page_no}")}
+          <h1>અભ્યાસના વિષયો</h1>
+          <p class="muted">દરેક મુદ્દાને અલગ slideમાં સમજણ, મુખ્ય તથ્યો અને રિવિઝન સાથે રજૂ કર્યો છે.</p>
+          <div class="overview-grid">{''.join(items[start:start+10])}</div>
+        </section>
+        """)
+    return pages
+
+def revision_slides(docs: list[dict]) -> list[str]:
+    items = []
+    for doc in docs:
+        day = doc["_date"].strftime("%d-%m-%Y")
+        for section in doc.get("sections", []):
+            facts = section.get("key_facts", [])
+            recall = str(facts[0]) if facts else str(section.get("summary", ""))[:100]
+            items.append(
+                f'<div class="revision-item"><b>{esc(section.get("title", ""))}</b>'
+                f'<span>{esc(day)} · {esc(recall)}</span></div>'
+            )
+    pages = []
+    for page_no, start in enumerate(range(0, len(items), 10), 1):
+        pages.append(f"""
+        <section class="slide">
+          {header("QUICK RECALL", f"LAST-MINUTE REVISION · {page_no}")}
+          <h1>ઝડપી પુનરાવર્તન</h1>
+          <p class="muted">દરેક વિષયનો મુખ્ય મુદ્દો એક નજરે યાદ કરો.</p>
+          <div class="revision-grid">{''.join(items[start:start+10])}</div>
+        </section>
+        """)
+    return pages
+
+def source_slides(docs: list[dict]) -> list[str]:
+    entries = []
+    seen = set()
+    for doc in docs:
+        for section in doc.get("sections", []):
+            for source in section.get("sources", []):
+                url = safe_url(source.get("url"))
+                if not url or url in seen:
+                    continue
+                seen.add(url)
+                entries.append(
+                    f'<div class="source-entry"><b>{esc(source.get("title") or "મૂળ સ્રોત")}</b>'
+                    f'<a href="{esc(url)}">{esc(url)}</a>'
+                    f'<small>{esc(source.get("published_at") or "પ્રકાશન તારીખ નોંધાયેલ નથી")}</small></div>'
+                )
+    pages = []
+    chunks = [entries[start:start+10] for start in range(0, len(entries), 10)] or [[]]
+    for page_no, chunk in enumerate(chunks, 1):
+        disclaimer = '<p class="disclaimer">આ અભ્યાસ સામગ્રી છે; સરકારી જાહેરાત કે કાનૂની સલાહ નથી. પરીક્ષા સંબંધિત અંતિમ માહિતી માટે GSSSB / OJAS ની સત્તાવાર સૂચનાઓ તપાસો. તસવીરોનો શ્રેય સંબંધિત પ્રકાશક / સંસ્થાને આપેલો છે.</p>' if page_no == len(chunks) else ""
+        pages.append(f"""
+        <section class="slide">
+          {header("SOURCE CHECK", f"PRIMARY SOURCES & ATTRIBUTION · {page_no}")}
+          <h1>મૂળ સ્રોતો અને વધુ વાંચન</h1>
+          <p class="muted">મહત્વપૂર્ણ તથ્યો માટે સત્તાવાર જાહેરાત / મૂળ રિલીઝને પ્રાથમિકતા આપો.</p>
+          <div class="source-list">{''.join(chunk)}</div>
+          {disclaimer}
+        </section>
+        """)
+    return pages
+
+def document_html(docs: list[dict], title: str, subtitle: str) -> tuple[str, int]:
+    slides = [cover_slide(docs, title, subtitle)]
+    slides.extend(overview_slides(docs))
+    for doc in docs:
+        sections = doc.get("sections", [])
+        for index, section in enumerate(sections, 1):
+            slides.append(topic_slide(section, doc, index, len(sections)))
+        mcqs = doc.get("mcqs", [])
+        if mcqs:
+            for index, item in enumerate(mcqs, 1):
+                slides.append(mcq_slide(item, index, doc, len(mcqs)))
+    slides.extend(revision_slides(docs))
+    slides.extend(source_slides(docs))
+    markup = f'<!doctype html><html lang="gu"><head><meta charset="utf-8"><style>{CSS}</style></head><body>{"".join(slides)}</body></html>'
+    return markup, len(slides)
+
+def write_pdf(docs: list[dict], title: str, subtitle: str, output: Path) -> int:
     output.parent.mkdir(parents=True, exist_ok=True)
-    markup = document_html(docs, title, subtitle)
+    markup, slide_count = document_html(docs, title, subtitle)
     HTML(string=markup, base_url=str(ROOT)).write_pdf(str(output))
-    print(f"Created PDF: {output.relative_to(ROOT)}")
+    print(f"Created slide-style PDF: {output.relative_to(ROOT)} ({slide_count} slides)")
+    return slide_count
+
 
 def write_json(path: Path, data: dict) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -190,11 +420,12 @@ def update_site_indexes(docs: list[dict]) -> None:
         date_label = doc["_date"].strftime("%d-%m-%Y")
         for i, section in enumerate(doc.get("sections", [])):
             sources = section.get("sources", [])
-            first_source = next((s.get("url") for s in sources if str(s.get("url", "")).startswith("https://")), "")
+            first_source = next((s.get("url") for s in sources if safe_url(s.get("url"))), "")
             article_items.append({
                 "date": date_label, "category": section.get("category", "Misc"),
                 "priority": section.get("priority", "IMPORTANT"), "title": section.get("title", ""),
-                "summary": section.get("summary", ""), "url": first_source, "image_url": section.get("image_url"),
+                "summary": section.get("summary", ""), "url": first_source, "image_url": safe_url(section.get("image_url")) or None,
+                "image_caption": section.get("image_caption"), "image_credit": section.get("image_credit"),
                 "event_date": section.get("event_date"),
                 "published_at": next((source.get("published_at") for source in sources if source.get("published_at")), None),
                 "id": f"{doc['_date'].isoformat()}-{i+1}"
@@ -222,15 +453,19 @@ def section_category(doc: dict) -> str:
     categories = [s.get("category") for s in doc.get("sections", []) if s.get("category")]
     return CATEGORY_LABELS.get(categories[0], categories[0]) if categories else "વર્તમાન પ્રવાહ"
 
-def update_pdf_index(today: date, daily_path: Path | None, weekly_path: Path | None, docs: list[dict]) -> None:
+def update_pdf_index(today: date, daily_path: Path | None, daily_slides: int, weekly_path: Path | None,
+                     weekly_slides: int, docs: list[dict]) -> None:
     index_path = WEB_DATA / "pdf-index.json"
     existing = load_json(index_path) if index_path.exists() else {"daily": [], "weekly": []}
     daily = existing.get("daily", [])
     weekly = existing.get("weekly", [])
     if daily_path:
         daily.insert(0, {
-            "title": f"દૈનિક વર્તમાન પ્રવાહ — {today.strftime('%d-%m-%Y')}",
-            "period": today.strftime("%d-%m-%Y"), "mcq_count": next((len(doc.get("mcqs", [])) for doc in docs if doc["_date"] == today), 0),
+            "title": f"દૈનિક કરંટ અફેર્સ — {today.strftime('%d-%m-%Y')}",
+            "period": today.strftime("%d-%m-%Y"),
+            "mcq_count": next((len(doc.get("mcqs", [])) for doc in docs if doc["_date"] == today), 0),
+            "topic_count": next((len(doc.get("sections", [])) for doc in docs if doc["_date"] == today), 0),
+            "slide_count": daily_slides, "format": "16:9 SLIDE PDF",
             "url": "./downloads/" + daily_path.name
         })
     if weekly_path:
@@ -238,6 +473,8 @@ def update_pdf_index(today: date, daily_path: Path | None, weekly_path: Path | N
             "title": f"સાપ્તાહિક રિવિઝન — {today.strftime('%d-%m-%Y')}",
             "period": f"{(today - timedelta(days=6)).strftime('%d-%m')} થી {today.strftime('%d-%m-%Y')}",
             "mcq_count": sum(len(doc.get("mcqs", [])) for doc in docs if today - timedelta(days=6) <= doc["_date"] <= today),
+            "topic_count": sum(len(doc.get("sections", [])) for doc in docs if today - timedelta(days=6) <= doc["_date"] <= today),
+            "slide_count": weekly_slides, "format": "16:9 SLIDE PDF",
             "url": "./downloads/" + weekly_path.name
         })
     def unique(items: list[dict]) -> list[dict]:
@@ -246,7 +483,7 @@ def update_pdf_index(today: date, daily_path: Path | None, weekly_path: Path | N
             if item.get("url") not in seen:
                 seen.add(item.get("url"))
                 out.append(item)
-        return out[:60]
+        return out[:90]
     write_json(index_path, {"updated_at": datetime.now(TIMEZONE).isoformat(), "daily": unique(daily), "weekly": unique(weekly)})
 
 def main() -> None:
@@ -261,13 +498,15 @@ def main() -> None:
     today_doc = next((doc for doc in docs if doc["_date"] == today), None)
     daily_path = None
     weekly_path = None
+    daily_slides = 0
+    weekly_slides = 0
 
     do_daily = args.edition in ("auto", "daily", "both")
     do_weekly = args.edition in ("weekly", "both") or (args.edition == "auto" and today.weekday() == 6)
 
     if do_daily and today_doc:
         daily_path = DOWNLOADS / f"daily-current-affairs-{today.isoformat()}.pdf"
-        write_pdf([today_doc], f"દૈનિક વર્તમાન પ્રવાહ", "GSSSB CCE માટે પસંદ કરેલી દૈનિક નોંધ અને MCQ પ્રેક્ટિસ", daily_path)
+        daily_slides = write_pdf([today_doc], "દૈનિક વર્તમાન પ્રવાહ", "GSSSB CCE માટે ફોટો, ઇન્ફોગ્રાફિક, મુદ્દાસર નોંધ અને MCQ સમજણ", daily_path)
     elif do_daily:
         print(f"No approved daily content for {today.isoformat()}; daily PDF skipped.")
 
@@ -276,11 +515,11 @@ def main() -> None:
         weekly_docs = [doc for doc in docs if start_date <= doc["_date"] <= today]
         if weekly_docs:
             weekly_path = DOWNLOADS / f"weekly-current-affairs-{today.isoformat()}.pdf"
-            write_pdf(weekly_docs, "સાપ્તાહિક વર્તમાન પ્રવાહ", "છેલ્લા 7 દિવસની સંકલિત નોંધો અને પુનરાવર્તન MCQs", weekly_path)
+            weekly_slides = write_pdf(weekly_docs, "સાપ્તાહિક વર્તમાન પ્રવાહ", "છેલ્લા 7 દિવસની slide-wise નોંધો, ફોટો / ઇન્ફોગ્રાફિક અને રિવિઝન MCQs", weekly_path)
         else:
             print("No approved content in the last 7 days; weekly PDF skipped.")
 
-    update_pdf_index(today, daily_path, weekly_path, docs)
+    update_pdf_index(today, daily_path, daily_slides, weekly_path, weekly_slides, docs)
     print(f"Approved content days available: {len(docs)}")
 
 if __name__ == "__main__":

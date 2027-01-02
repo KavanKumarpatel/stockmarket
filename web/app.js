@@ -51,7 +51,7 @@
     }
     grid.innerHTML = filtered.map(item => `
       <article class="article-card">
-        ${typeof item.image_url === "string" && item.image_url.startsWith("https://") ? `<img class="article-image" src="${safeText(item.image_url)}" alt="${safeText(item.title)}" loading="lazy">` : ""}
+        ${typeof item.image_url === "string" && item.image_url.startsWith("https://") ? `<figure class="article-figure"><img class="article-image" src="${safeText(item.image_url)}" alt="${safeText(item.title)}" loading="lazy"><figcaption>${safeText(item.image_caption || ("Image credit: " + (item.image_credit || "source")))}</figcaption></figure>` : ""}
         <div class="article-card-top"><span class="category-tag">${safeText(categoryGujarati[item.category] || item.category || "વર્તમાન પ્રવાહ")}</span><span class="priority-tag">${safeText(item.priority || "IMPORTANT")}</span></div>
         <h3>${safeText(item.title)}</h3>
         <p>${safeText(item.summary)}</p>
@@ -81,7 +81,7 @@
     const grid = $("#weekly-grid");
     if (!files.length) return;
     grid.innerHTML = files.map(file => `
-      <article class="weekly-card"><span class="pdf-icon">${file.edition === "DAILY" ? "DAY" : "7D"}</span><div><b>${safeText(file.title || (file.edition === "DAILY" ? "દૈનિક વર્તમાન પ્રવાહ" : "સાપ્તાહિક રિવિઝન"))}</b><small>${safeText(file.period || "")} · ${safeText(file.mcq_count || 0)} MCQs · ${file.edition === "DAILY" ? "દૈનિક" : "સાપ્તાહિક"}</small><a href="${safeText(file.url)}" target="_blank" rel="noopener">PDF જુઓ / ડાઉનલોડ કરો ↓</a></div></article>`).join("");
+      <article class="weekly-card"><span class="pdf-icon">${file.edition === "DAILY" ? "DAY" : "7D"}</span><div><b>${safeText(file.title || (file.edition === "DAILY" ? "દૈનિક વર્તમાન પ્રવાહ" : "સાપ્તાહિક રિવિઝન"))}</b><small>${safeText(file.period || "")} · ${safeText(file.topic_count || 0)} વિષય · ${safeText(file.mcq_count || 0)} MCQs · ${safeText(file.slide_count || 0)} Slides</small><a href="${safeText(file.url)}" download type="application/pdf">PDF સીધું ડાઉનલોડ કરો ↓</a></div></article>`).join("");
   }
 
   let quizItems = [];
