@@ -74,12 +74,14 @@
   }
 
   async function initPdfs() {
-    const data = await loadJson("pdf-index.json", { weekly: [] });
-    const files = Array.isArray(data.weekly) ? data.weekly : [];
+    const data = await loadJson("pdf-index.json", { daily: [], weekly: [] });
+    const daily = Array.isArray(data.daily) ? data.daily.map(item => ({ ...item, edition: "DAILY" })) : [];
+    const weekly = Array.isArray(data.weekly) ? data.weekly.map(item => ({ ...item, edition: "WEEKLY" })) : [];
+    const files = [...daily, ...weekly];
     const grid = $("#weekly-grid");
     if (!files.length) return;
     grid.innerHTML = files.map(file => `
-      <article class="weekly-card"><span class="pdf-icon">PDF</span><div><b>${safeText(file.title || "સાપ્તાહિક રિવિઝન")}</b><small>${safeText(file.period || "")} · ${safeText(file.mcq_count || 0)} MCQs</small><a href="${safeText(file.url)}" target="_blank" rel="noopener">PDF જુઓ / ડાઉનલોડ કરો ↓</a></div></article>`).join("");
+      <article class="weekly-card"><span class="pdf-icon">${file.edition === "DAILY" ? "DAY" : "7D"}</span><div><b>${safeText(file.title || (file.edition === "DAILY" ? "દૈનિક વર્તમાન પ્રવાહ" : "સાપ્તાહિક રિવિઝન"))}</b><small>${safeText(file.period || "")} · ${safeText(file.mcq_count || 0)} MCQs · ${file.edition === "DAILY" ? "દૈનિક" : "સાપ્તાહિક"}</small><a href="${safeText(file.url)}" target="_blank" rel="noopener">PDF જુઓ / ડાઉનલોડ કરો ↓</a></div></article>`).join("");
   }
 
   let quizItems = [];
