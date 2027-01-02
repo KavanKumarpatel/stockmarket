@@ -44,41 +44,70 @@ def telegram_entries(src):
   soup=BeautifulSoup(get(url),"html.parser"); items=[]
   for node in soup.select(".tgme_widget_message_wrap"):
    text=node.select_one(".tgme_widget_message_text")
-   if not text: continue
-   body=" ".join(text.stripped_strings)
+   body=" ".join(text.stripped_strings) if text else ""
+   msg=node.get("data-post","")
+   post_url=f"https://t.me/{msg}" if msg else url
    links=[]
    for a in node.select("a[href]"):
     href=a.get("href","")
-    if href.startswith("https://") and ("youtube.com/" in href or "youtu.be/" in href or ".pdf" in href.lower()):
+    if href.startswith("https://"):
      links.append(href)
    video_ids=[]
    for link in links:
     m=YOUTUBE_RE.search(link)
     if m and m.group(1) not in video_ids: video_ids.append(m.group(1))
+   pdfs=[]
+   for link in links:
+    if ".pdf" in link.lower() and link not in pdfs: pdfs.append(link)
+   documents=[]
+   # Telegram document links may use CDN URLs without a .pdf suffix.
+   # Detect PDF attachments from the displayed filename as well.
+   for wrap in node.select(".tgme_widget_message_document_wrap"):
+    title_node=wrap.select_one(".tgme_widget_message_document_title")
+    file_name=" ".join(title_node.stripped_strings) if title_node else ""
+    file_link=wrap.select_one("a[href]")
+    file_url=file_link.get("href","") if file_link else ""
+    is_pdf=file_name.lower().endswith(".pdf") or ".pdf" in file_url.lower()
+    if file_name or file_url:
+     documents.append({"file_name":file_name or ("PDF attachment" if is_pdf else "Shared document"),
+                       "url":file_url if file_url.startswith("https://") else "",
+                       "is_pdf":is_pdf})
+     if is_pdf and file_url.startswith("https://") and file_url not in pdfs:
+      pdfs.append(file_url)
+   for link in PDF_RE.findall(body):
+    if link not in pdfs: pdfs.append(link)
    date_node=node.select_one("time[datetime]")
    published=date_node.get("datetime","") if date_node else ""
-   msg=node.get("data-post","")
-   pdfs=[u for u in links if ".pdf" in u.lower()]
-   # Telegram file widgets can expose a download URL in the message subtree.
-   for a in node.select("a.tgme_widget_message_document_wrap[href], a.tgme_widget_message_video_player[href]"):
-    h=a.get("href","")
-    if h and h not in pdfs and ".pdf" in h.lower(): pdfs.append(h)
-   relevant=("current affairs" in body.lower() or "करंट अफेअर्स" in body.lower() or "current affair" in body.lower() or "કરંટ અફેર્સ" in body or "daily current" in body.lower() or "current affairs" in body.lower())
-   if not relevant and not video_ids and not pdfs: continue
-   items.append({"title":body[:280],"published_at":published,"telegram_post":f"https://t.me/{msg}" if msg else url,"video_ids":video_ids,"pdf_urls":pdfs,"kind":"telegram"})
+   relevant=("current affairs" in body.lower() or "करंट अफेअर्स" in body.lower() or
+             "current affair" in body.lower() or "કરંટ અફેર્સ" in body or
+             "daily current" in body.lower())
+   if not relevant and not video_ids and not pdfs and not documents: continue
+   items.append({"title":body[:280] or (documents[0]["file_name"] if documents else "Institute shared update"),
+                 "published_at":published,"telegram_post":post_url,
+                 "video_ids":video_ids,"pdf_urls":pdfs,"documents":documents,"kind":"telegram"})
   return items
  except Exception:
   return []
 def main():
  now=datetime.now(timezone.utc).isoformat()
- result={"updated_at":now,"timezone":"Asia/Kolkata","method":"Public YouTube RSS + public Telegram channel posts; metadata only","notice":"Video thumbnails are previews, not screenshots of lecture slides. Original lecture videos and institute PDFs remain on their source platforms.","sources":[]}
+ result={"updated_at":now,"timezone":"Asia/Kolkata","method":"Public YouTube RSS + public Telegram posts and document cards; no video downloads or frame capture","notice":"YouTube entries are source links only. Institute-shared PDF attachments are linked to their original Telegram post or exposed source URL; these are not recreated lecture screenshots.","sources":[]}
  for src in SOURCES:
   yt=yt_entries(src); tg=telegram_entries(src)
   videos={x["video_id"]:x for x in yt}
   for post in tg:
    for vid in post.get("video_ids",[]):
     videos.setdefault(vid,{"title":post["title"],"video_id":vid,"video_url":f"https://www.youtube.com/watch?v={vid}","published_at":post.get("published_at",""),"thumbnail":f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg","kind":"youtube+telegram"})
-  result["sources"].append({**src,"videos":list(videos.values())[:30],"posts":tg[:30],"status":"ok" if yt or tg else "feed_unavailable","counts":{"videos":len(videos),"posts":len(tg),"pdf_links":sum(len(x.get("pdf_urls",[])) for x in tg)}})
+  documents=[]
+  seen_docs=set()
+  for post in tg:
+   for doc in post.get("documents",[]):
+    key=(doc.get("file_name",""),doc.get("url",""),post.get("telegram_post",""))
+    if key in seen_docs: continue
+    seen_docs.add(key)
+    documents.append({**doc,"telegram_post":post.get("telegram_post",""),
+                      "published_at":post.get("published_at",""),
+                      "video_ids":post.get("video_ids",[])})
+  result["sources"].append({**src,"videos":list(videos.values())[:30],"posts":tg[:30],"documents":documents[:50],"status":"ok" if yt or tg else "feed_unavailable","counts":{"videos":len(videos),"posts":len(tg),"documents":len(documents),"pdf_links":sum(len(x.get("pdf_urls",[])) for x in tg)}})
  OUT.parent.mkdir(parents=True,exist_ok=True); OUT.write_text(json.dumps(result,ensure_ascii=False,indent=2)+chr(10),encoding="utf-8")
  print("Wrote source monitor:",OUT)
  for s in result["sources"]: print(s["name"],s["counts"],s["status"])
