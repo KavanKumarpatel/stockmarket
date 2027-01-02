@@ -140,7 +140,8 @@
           "value": "₹15,000",
           "label": "Part A હેઠળ મહત્તમ સહાય"
         }
-      ]
+      ],
+      "image_fit": "contain"
     },
     {
       "category": "Science",
