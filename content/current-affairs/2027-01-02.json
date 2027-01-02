@@ -1,9 +1,9 @@
 {
   "date": "2027-01-02",
   "language": "gu",
-  "status": "draft",
+  "status": "approved",
   "title": "દૈનિક વર્તમાન પ્રવાહ — 2 જાન્યુઆરી 2027",
-  "editorial_note": "આ પ્રથમ સંશોધન ડ્રાફ્ટ છે. દરેક ઘટનાની તારીખ અને PIB પ્રકાશન તારીખ અલગથી નોંધેલી છે. મંજૂરી પહેલાં વેબસાઇટ અથવા PDF પર પ્રકાશિત કરવાનું નથી.",
+  "editorial_note": "Approved by user for PDF publication on 2027-01-02. Event dates and source publication dates are shown separately; original official source URLs are included.",
   "sections": [
     {
       "category": "Gujarat",
@@ -284,5 +284,6 @@
       "explanation": "29 ડિસેમ્બર 2026ની Gujarat High Court સૂચના હેઠળ કુલ 59 Special Exclusive NDPS Courts સૂચિત કરવામાં આવી; તેમાં 37 અદાલતો માત્ર NDPS કેસ સાંભળશે.",
       "source_url": "https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/NOTIFICATIONNo.A.2403_2026%5B40%5D%20dated%2029122026.pdf"
     }
-  ]
+  ],
+  "approved_at": "2027-01-02"
 }
