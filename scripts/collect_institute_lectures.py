@@ -20,8 +20,8 @@ SOURCES=[
  {"id":"websankul","name":"WebSankul","telegram":"GPSC_Online_app","channel_id":"UCwwqtIwgYqtv_RUl8DKW6vg","channel":"https://www.youtube.com/@WebSankulAcademy","accent":"blue"},
  {"id":"ice","name":"ICE Rajkot","telegram":"icerajkotofficial","channel_id":"LtvQf_DYDj8AE0aET3EOHA","channel":"https://www.youtube.com/channel/LtvQf_DYDj8AE0aET3EOHA","accent":"teal"},
 ]
-YOUTUBE_RE=re.compile(r"(?:youtube\\.com/(?:live/|watch\\?v=)|youtu\\.be/)([A-Za-z0-9_-]{11})")
-PDF_RE=re.compile(r"https?://[^\\s\"'<>]+\\.pdf(?:\\?[^\\s\"'<>]*)?",re.I)
+YOUTUBE_RE=re.compile(r"(?:youtube[.]com/(?:live/|watch[?]v=)|youtu[.]be/)([A-Za-z0-9_-]{11})")
+PDF_RE=re.compile(r"https?://[^\\s\"'<>]+[.]pdf(?:[?][^\\s\"'<>]*)?",re.I)
 def get(url):
  r=requests.get(url,headers=HEADERS,timeout=25); r.raise_for_status(); return r.text
 def yt_entries(src):
