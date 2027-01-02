@@ -16,7 +16,7 @@
         "સંબંધિત શહેર: અમદાવાદ, ગુજરાત.",
         "PIB અહેવાલમાં તેમના યોગદાનને ઉદ્યોગસાહસિકતા અને મૂલ્યનિષ્ઠ વ્યવસાય સાથે જોડવામાં આવ્યું છે."
       ],
-      "event_date": "મૃત્યુની ચોક્કસ તારીખ PIBના આ અહેવાલમાં આપવામાં આવી નથી.",
+      "event_date": null,
       "sources": [
         {
           "title": "PIB — PM condoles the demise of noted Gujarat industrialist Shri Anilbhai Bakari",
@@ -37,7 +37,7 @@
         "20,000થી વધુ મહિલાઓ નિમણૂક પત્ર મેળવનારાઓમાં સામેલ હતી.",
         "PM-VBRY હેઠળ આશરે ₹3,900 કરોડના પ્રોત્સાહનો; PIB પૂર્વ-કાર્યક્રમ નોંધ મુજબ આશરે 16.6 લાખ પ્રથમ વખતના કર્મચારીઓ અને એક લાખથી વધુ નોકરીદાતાઓને લાભ."
       ],
-      "event_date": "2 જાન્યુઆરી 2027.",
+      "event_date": "2027-01-02",
       "sources": [
         {
           "title": "PIB — 21st Rozgar Mela and PM-VBRY advance release",
@@ -75,7 +75,8 @@
           "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2274328&lang=2&reg=48",
           "published_at": "2026-07-01"
         }
-      ]
+      ],
+      "event_date": "સતત અમલીકરણ: 1 ઑગસ્ટ 2025થી 31 જુલાઈ 2027 સુધી રોજગાર માટે લાગુ"
     },
     {
       "category": "Science",
@@ -97,7 +98,9 @@
           "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358239&lang=2&reg=48",
           "published_at": "2027-01-01T17:27:00+05:30"
         }
-      ]
+      ],
+      "image_url": "https://static.pib.gov.in/WriteReadData/userfiles/image/2027/jan/WhatsAppImage2027-01-01at5.17.57PM_20270101173014_cb0b57.jpeg",
+      "event_date": "2027-01-01"
     },
     {
       "category": "Defence",
@@ -122,7 +125,8 @@
           "url": "https://www.drdo.gov.in/drdo/organisation/about-drdo",
           "published_at": null
         }
-      ]
+      ],
+      "event_date": "2027-01-01"
     },
     {
       "category": "Science",
@@ -144,7 +148,9 @@
           "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358469&reg=48&lang=2",
           "published_at": "2027-01-02T14:16:00+05:30"
         }
-      ]
+      ],
+      "image_url": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/nov/image003_20261104181320_2d157b.jpg",
+      "event_date": "2026-12 (ધોરણ પ્રકાશિત); PIB અહેવાલ 2 જાન્યુઆરી 2027"
     },
     {
       "category": "National",
@@ -165,7 +171,8 @@
           "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2332687&lang=2&reg=48",
           "published_at": "2026-11-04T18:11:00+05:30"
         }
-      ]
+      ],
+      "event_date": "2027-01-01"
     }
   ],
   "mcqs": [
