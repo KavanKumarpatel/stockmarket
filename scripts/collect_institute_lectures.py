@@ -45,7 +45,8 @@ def telegram_entries(src):
   for node in soup.select(".tgme_widget_message_wrap"):
    text=node.select_one(".tgme_widget_message_text")
    body=" ".join(text.stripped_strings) if text else ""
-   msg=node.get("data-post","")
+   msg_node=node.select_one(".tgme_widget_message[data-post]")
+   msg=msg_node.get("data-post","") if msg_node else node.get("data-post","")
    post_url=f"https://t.me/{msg}" if msg else url
    links=[]
    for a in node.select("a[href]"):
@@ -74,6 +75,13 @@ def telegram_entries(src):
                        "is_pdf":is_pdf})
      if is_pdf and file_url.startswith("https://") and file_url not in pdfs:
       pdfs.append(file_url)
+   for a in node.select("a[href]"):
+    label=" ".join(a.stripped_strings)
+    href=a.get("href","")
+    if ".pdf" in label.lower() and href.startswith("https://"):
+     if href not in pdfs: pdfs.append(href)
+     if not any(d.get("url")==href for d in documents):
+      documents.append({"file_name":label,"url":href,"is_pdf":True})
    for link in PDF_RE.findall(body):
     if link not in pdfs: pdfs.append(link)
    date_node=node.select_one("time[datetime]")
@@ -86,7 +94,8 @@ def telegram_entries(src):
                  "published_at":published,"telegram_post":post_url,
                  "video_ids":video_ids,"pdf_urls":pdfs,"documents":documents,"kind":"telegram"})
   return items
- except Exception:
+ except Exception as exc:
+  print("Telegram feed error for",src.get("name"),repr(exc))
   return []
 def main():
  now=datetime.now(timezone.utc).isoformat()
