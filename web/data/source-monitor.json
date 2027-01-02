@@ -1,5 +1,5 @@
 {
-  "updated_at": null,
+  "updated_at": "2027-01-02T11:13:38.340057+00:00",
   "timezone": "Asia/Kolkata",
   "method": "Public YouTube RSS + public Telegram channel posts; metadata only",
   "notice": "Video thumbnails are previews, not screenshots of lecture slides. Original lecture videos and institute PDFs remain on their source platforms.",
@@ -7,29 +7,411 @@
     {
       "id": "dhyey",
       "name": "Dhyey Live",
+      "telegram": "Dhyey_GPSC",
+      "channel_id": "UCIxIJ6Rzp48DUOsOMBpjRiA",
       "channel": "https://www.youtube.com/@DhyeyGPSC",
-      "telegram": "https://t.me/Dhyey_GPSC",
-      "videos": [],
-      "posts": [],
-      "status": "awaiting_first_collection"
+      "accent": "orange",
+      "videos": [
+        {
+          "title": "જાહેર વહીવટ અને નીતિશાસ્ત્ર | મેગા  લેકચર | CCE GROUP B MAINS  |  DHYEY LIVE",
+          "video_id": "ERnKL_H6UsY",
+          "video_url": "https://www.youtube.com/watch?v=ERnKL_H6UsY",
+          "published_at": "2027-01-02T10:19:03+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/ERnKL_H6UsY/hqdefault.jpg",
+          "kind": "youtube"
+        },
+        {
+          "title": "5 JANUARY 2027 l Daily Current Affairs in Gujarati by Dhyey live l with Rajesh Bhaskar Sir",
+          "video_id": "14gtaCHcRfE",
+          "video_url": "https://www.youtube.com/watch?v=14gtaCHcRfE",
+          "published_at": "2027-01-02T08:37:44+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/14gtaCHcRfE/hqdefault.jpg",
+          "kind": "youtube"
+        },
+        {
+          "title": "3 & 4 JANUARY 2027 l Daily Current Affairs in Gujarati by Dhyey live l with Rajesh Bhaskar Sir",
+          "video_id": "61WRsLGMBcI",
+          "video_url": "https://www.youtube.com/watch?v=61WRsLGMBcI",
+          "published_at": "2027-01-02T08:36:26+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/61WRsLGMBcI/hqdefault.jpg",
+          "kind": "youtube"
+        },
+        {
+          "title": "1st WEEK 2 JAN 2027 | WEEKLY CURRENT AFFAIRS |  DHYEY LIVE",
+          "video_id": "wrtDySmi658",
+          "video_url": "https://www.youtube.com/watch?v=wrtDySmi658",
+          "published_at": "2027-01-02T04:39:35+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/wrtDySmi658/hqdefault.jpg",
+          "kind": "youtube"
+        },
+        {
+          "title": "CCE GROUP B MAINS | YOJNA MCQ LIVE SERIES | LICTURE - 19 | DIXIT PATEL SIR | DHYEYLIVE",
+          "video_id": "7izxqdXBKWU",
+          "video_url": "https://www.youtube.com/watch?v=7izxqdXBKWU",
+          "published_at": "2027-01-02T02:04:19+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/7izxqdXBKWU/hqdefault.jpg",
+          "kind": "youtube"
+        },
+        {
+          "title": "મુશ્કેલ કાયદાની કલમ નહીં, સમજાવવાની રીત સરળ હોવી જોઈએ!",
+          "video_id": "jhDzbUMIXmM",
+          "video_url": "https://www.youtube.com/watch?v=jhDzbUMIXmM",
+          "published_at": "2027-01-01T10:15:27+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/jhDzbUMIXmM/hqdefault.jpg",
+          "kind": "youtube"
+        },
+        {
+          "title": "CCE GROUP B MAINS | YOJNA MCQ LIVE SERIES | LICTURE - 20 | DIXIT PATEL SIR | DHYEYLIVE",
+          "video_id": "hz6grUJtfEo",
+          "video_url": "https://www.youtube.com/watch?v=hz6grUJtfEo",
+          "published_at": "2027-01-01T07:21:36+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/hz6grUJtfEo/hqdefault.jpg",
+          "kind": "youtube"
+        },
+        {
+          "title": "1 JANUARY 2027 l Daily Current Affairs in Gujarati by Dhyey live l with Rajesh Bhaskar Sir",
+          "video_id": "c7owEjuUaY8",
+          "video_url": "https://www.youtube.com/watch?v=c7owEjuUaY8",
+          "published_at": "2027-01-01T03:40:31+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/c7owEjuUaY8/hqdefault.jpg",
+          "kind": "youtube"
+        },
+        {
+          "title": "CCE GROUP B MAINS | YOJNA MCQ LIVE SERIES | LICTURE - 18 | DIXIT PATEL SIR | DHYEYLIVE",
+          "video_id": "b_QySpvhL9k",
+          "video_url": "https://www.youtube.com/watch?v=b_QySpvhL9k",
+          "published_at": "2027-01-01T02:10:25+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/b_QySpvhL9k/hqdefault.jpg",
+          "kind": "youtube"
+        },
+        {
+          "title": "31 ડિસેમ્બર 2026 l Daily Current Affairs in Gujarati by Dhyey live l with Rajesh Bhaskar Sir",
+          "video_id": "B5032Hg1-uU",
+          "video_url": "https://www.youtube.com/watch?v=B5032Hg1-uU",
+          "published_at": "2026-12-31T03:26:33+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/B5032Hg1-uU/hqdefault.jpg",
+          "kind": "youtube"
+        },
+        {
+          "title": "CCE GROUP B MAINS | YOJNA MCQ LIVE SERIES | LICTURE - 17 | DIXIT PATEL SIR | DHYEYLIVE",
+          "video_id": "O6L-nrWrOWw",
+          "video_url": "https://www.youtube.com/watch?v=O6L-nrWrOWw",
+          "published_at": "2026-12-31T02:11:12+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/O6L-nrWrOWw/hqdefault.jpg",
+          "kind": "youtube"
+        },
+        {
+          "title": "FSO BATCH | DEMO LECTURE 10 | BY જાનકી મેડમ | DHYEY LIVE",
+          "video_id": "sI0HmbMFF44",
+          "video_url": "https://www.youtube.com/watch?v=sI0HmbMFF44",
+          "published_at": "2026-12-30T04:54:43+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/sI0HmbMFF44/hqdefault.jpg",
+          "kind": "youtube"
+        },
+        {
+          "title": "30 ડિસેમ્બર 2026 l Daily Current Affairs in Gujarati by Dhyey live l with Rajesh Bhaskar Sir",
+          "video_id": "nPk7TtDnOFk",
+          "video_url": "https://www.youtube.com/watch?v=nPk7TtDnOFk",
+          "published_at": "2026-12-30T03:40:45+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/nPk7TtDnOFk/hqdefault.jpg",
+          "kind": "youtube"
+        },
+        {
+          "title": "CCE GROUP B MAINS | YOJNA MCQ LIVE SERIES | LICTURE - 16 | DIXIT PATEL SIR | DHYEYLIVE",
+          "video_id": "2J5p9VaTuQk",
+          "video_url": "https://www.youtube.com/watch?v=2J5p9VaTuQk",
+          "published_at": "2026-12-30T02:31:07+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/2J5p9VaTuQk/hqdefault.jpg",
+          "kind": "youtube"
+        },
+        {
+          "title": "FSO BATCH | DEMO LECTURE 09 | BY જાનકી મેડમ | DHYEY LIVE",
+          "video_id": "ptzCtKIoKbo",
+          "video_url": "https://www.youtube.com/watch?v=ptzCtKIoKbo",
+          "published_at": "2026-12-30T02:29:21+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/ptzCtKIoKbo/hqdefault.jpg",
+          "kind": "youtube"
+        },
+        {
+          "title": "લેકચર લીંક - https://youtube.com/live/If3JizOiz2A?feature=share",
+          "video_id": "If3JizOiz2A",
+          "video_url": "https://www.youtube.com/watch?v=If3JizOiz2A",
+          "published_at": "2026-12-30T09:24:40+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/If3JizOiz2A/hqdefault.jpg",
+          "kind": "youtube+telegram"
+        }
+      ],
+      "posts": [
+        {
+          "title": "https://youtube.com/live/sI0HmbMFF44?feature=share",
+          "published_at": "2026-12-29T15:31:36+00:00",
+          "telegram_post": "https://t.me/s/Dhyey_GPSC?limit=40",
+          "video_ids": [
+            "sI0HmbMFF44"
+          ],
+          "pdf_urls": [],
+          "kind": "telegram"
+        },
+        {
+          "title": "લેકચર લીંક - https://youtube.com/live/If3JizOiz2A?feature=share",
+          "published_at": "2026-12-30T09:24:40+00:00",
+          "telegram_post": "https://t.me/s/Dhyey_GPSC?limit=40",
+          "video_ids": [
+            "If3JizOiz2A"
+          ],
+          "pdf_urls": [],
+          "kind": "telegram"
+        },
+        {
+          "title": "https://youtube.com/live/O6L-nrWrOWw?feature=share",
+          "published_at": "2026-12-30T11:57:03+00:00",
+          "telegram_post": "https://t.me/s/Dhyey_GPSC?limit=40",
+          "video_ids": [
+            "O6L-nrWrOWw"
+          ],
+          "pdf_urls": [],
+          "kind": "telegram"
+        }
+      ],
+      "status": "ok",
+      "counts": {
+        "videos": 16,
+        "posts": 3,
+        "pdf_links": 0
+      }
     },
     {
       "id": "websankul",
       "name": "WebSankul",
+      "telegram": "GPSC_Online_app",
+      "channel_id": "UCwwqtIwgYqtv_RUl8DKW6vg",
       "channel": "https://www.youtube.com/@WebSankulAcademy",
-      "telegram": "https://t.me/GPSC_Online_app",
-      "videos": [],
+      "accent": "blue",
+      "videos": [
+        {
+          "title": "ઇતિહાસ મહા મેરેથોન | તમામ સ્પર્ધાત્મક પરીક્ષાઓના PYQ એક જ લેક્ચરમાં | History Maha Marathon",
+          "video_id": "AZxyD4C0tr4",
+          "video_url": "https://www.youtube.com/watch?v=AZxyD4C0tr4",
+          "published_at": "2027-01-02T09:16:26+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/AZxyD4C0tr4/hqdefault.jpg",
+          "kind": "youtube"
+        },
+        {
+          "title": "🌋 શું તમે જાણો છો જ્વાળામુખી વિષેની આ 5 રસપ્રદ બાબતો! 🤔😲 #volcano #intrestingfacts #websankul",
+          "video_id": "VwBHkRadSZY",
+          "video_url": "https://www.youtube.com/watch?v=VwBHkRadSZY",
+          "published_at": "2027-01-02T07:30:08+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/VwBHkRadSZY/hqdefault.jpg",
+          "kind": "youtube"
+        },
+        {
+          "title": "રેલવેમાં હજારો ભરતીઓ જાહેર! | Railway Recruitment Calendar 2027 Out | પરીક્ષાઓ ક્યારે?",
+          "video_id": "WwIhV_43eYk",
+          "video_url": "https://www.youtube.com/watch?v=WwIhV_43eYk",
+          "published_at": "2027-01-02T04:55:47+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/WwIhV_43eYk/hqdefault.jpg",
+          "kind": "youtube"
+        },
+        {
+          "title": "🚨CCE 2.0 Response Sheet જે વિધ્યાર્થીને 120-130 હોય Mains ની રૈયારી શરૂ કરી દો!💯🤩 #sheet #cce #mains",
+          "video_id": "eGIhd637cmk",
+          "video_url": "https://www.youtube.com/watch?v=eGIhd637cmk",
+          "published_at": "2027-01-02T04:48:23+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/eGIhd637cmk/hqdefault.jpg",
+          "kind": "youtube"
+        },
+        {
+          "title": "Salam Saheb 2.0 - Ep 82 | ભૂગોળ | વાતાવરણ | Atmosphere | PSI | Constable | Gujarat Police Bharti",
+          "video_id": "zF_PAd6GIDA",
+          "video_url": "https://www.youtube.com/watch?v=zF_PAd6GIDA",
+          "published_at": "2027-01-02T02:54:04+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/zF_PAd6GIDA/hqdefault.jpg",
+          "kind": "youtube"
+        },
+        {
+          "title": "2 January 2027 Current Affairs in Gujarati by WebSankul | GK in Gujarati | Current Affairs 2026",
+          "video_id": "WPzoAIFb668",
+          "video_url": "https://www.youtube.com/watch?v=WPzoAIFb668",
+          "published_at": "2027-01-02T02:30:13+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/WPzoAIFb668/hqdefault.jpg",
+          "kind": "youtube"
+        },
+        {
+          "title": "GSSSB Staff Nurse Bharti 2026 | Mental Health Nursing Most IMP MCQ | Episode - 18 | Mission 131 |",
+          "video_id": "m23MkQNvhsw",
+          "video_url": "https://www.youtube.com/watch?v=m23MkQNvhsw",
+          "published_at": "2027-01-02T02:26:35+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/m23MkQNvhsw/hqdefault.jpg",
+          "kind": "youtube"
+        },
+        {
+          "title": "CCE 2.0 Response Sheet આવી ગઈ! હવે Mains ની તૈયારી કઈ રીતે કરવી? | સંપૂર્ણ રણનીતિ | CCE Mains",
+          "video_id": "E-a3yEhpquU",
+          "video_url": "https://www.youtube.com/watch?v=E-a3yEhpquU",
+          "published_at": "2027-01-01T16:36:52+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/E-a3yEhpquU/hqdefault.jpg",
+          "kind": "youtube"
+        },
+        {
+          "title": "Salam Saheb 2.0 - Ep 83 | ગુજરાત ભૂગોળ | પરિવહન | PSI | Constable | Gujarat Police Bharti",
+          "video_id": "mCXWw4_UmE0",
+          "video_url": "https://www.youtube.com/watch?v=mCXWw4_UmE0",
+          "published_at": "2027-01-01T13:16:05+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/mCXWw4_UmE0/hqdefault.jpg",
+          "kind": "youtube"
+        },
+        {
+          "title": "CCE 2.O માં સમગ્ર ગુજરાતમાં તમારો Rank જાણો. | CCE 2.O Response Sheet Out!",
+          "video_id": "y2CTvHSVSXM",
+          "video_url": "https://www.youtube.com/watch?v=y2CTvHSVSXM",
+          "published_at": "2027-01-01T12:29:17+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/y2CTvHSVSXM/hqdefault.jpg",
+          "kind": "youtube"
+        },
+        {
+          "title": "🚨CCE 2.O માં સમગ્ર ગુજરાતમાં તમારો Rank જાણો. 🤩 #cce #websankul #rank #viralshort",
+          "video_id": "z-x0tZbpI0Y",
+          "video_url": "https://www.youtube.com/watch?v=z-x0tZbpI0Y",
+          "published_at": "2027-01-01T11:35:27+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/z-x0tZbpI0Y/hqdefault.jpg",
+          "kind": "youtube"
+        },
+        {
+          "title": "🚨😯 2027 માં ભારતમાં થઈ રહ્યા છે આ 7 મોટા ફેરફારો! 🧐#currentaffairs #gk #india #Changes #websankul",
+          "video_id": "FyKQW7S6YR4",
+          "video_url": "https://www.youtube.com/watch?v=FyKQW7S6YR4",
+          "published_at": "2027-01-01T11:30:05+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/FyKQW7S6YR4/hqdefault.jpg",
+          "kind": "youtube"
+        },
+        {
+          "title": "🔥💯 નવા વર્ષની નવી ઉર્જા સાથે મહેનત કરી જોયેલા સપનાને સાકર કરીયે! 🎯 #newyear2027 #motivation #offer",
+          "video_id": "mNmqHgjRl_4",
+          "video_url": "https://www.youtube.com/watch?v=mNmqHgjRl_4",
+          "published_at": "2027-01-01T09:30:24+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/mNmqHgjRl_4/hqdefault.jpg",
+          "kind": "youtube"
+        },
+        {
+          "title": "📚🤩 Maths મહા મેરેથોન Lecture - PYQ નું મહા Revision 💥 #maths #megalecture #pyq #revision #websankul",
+          "video_id": "xsLud-ZccZE",
+          "video_url": "https://www.youtube.com/watch?v=xsLud-ZccZE",
+          "published_at": "2027-01-01T07:30:10+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/xsLud-ZccZE/hqdefault.jpg",
+          "kind": "youtube"
+        },
+        {
+          "title": "🔥🥳 તમારી તૈયારીને બનાવો વધુ મજબૂત WebSankul ના Year End Offer સાથે! 🤩#newyearofffer #discount #offer",
+          "video_id": "sppv5uY9gy8",
+          "video_url": "https://www.youtube.com/watch?v=sppv5uY9gy8",
+          "published_at": "2027-01-01T05:30:34+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/sppv5uY9gy8/hqdefault.jpg",
+          "kind": "youtube"
+        }
+      ],
       "posts": [],
-      "status": "awaiting_first_collection"
+      "status": "ok",
+      "counts": {
+        "videos": 15,
+        "posts": 0,
+        "pdf_links": 0
+      }
     },
     {
       "id": "ice",
       "name": "ICE Rajkot",
+      "telegram": "icerajkotofficial",
+      "channel_id": "LtvQf_DYDj8AE0aET3EOHA",
       "channel": "https://www.youtube.com/channel/LtvQf_DYDj8AE0aET3EOHA",
-      "telegram": "https://t.me/icerajkotofficial",
-      "videos": [],
-      "posts": [],
-      "status": "awaiting_first_collection"
+      "accent": "teal",
+      "videos": [
+        {
+          "title": "🔴 હર્ષિત સર (કાકા) લાઈવ થઈ ગયા છે 🔥 ✅ પરીક્ષામાં કરંટ અફેર્સના રોકડા માર્કસ મેળવવા માટે ફટાફટ જોડાઈ જાવ. 👉 લેક્ચર Link : 👇 https://www.youtube.com/live/XJV2Gef9RmI?si=LrWesySGAyTQQeSu",
+          "video_id": "XJV2Gef9RmI",
+          "video_url": "https://www.youtube.com/watch?v=XJV2Gef9RmI",
+          "published_at": "2027-01-01T15:25:59+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/XJV2Gef9RmI/hqdefault.jpg",
+          "kind": "youtube+telegram"
+        },
+        {
+          "title": "🚨 PSI કોન્સ્ટેબલ | ભૂગોળ | 🔴 LIVE 10:00 AM https://www.youtube.com/live/2IRg5drOCQ0?si=gWVkyP5yUxoRit7r",
+          "video_id": "2IRg5drOCQ0",
+          "video_url": "https://www.youtube.com/watch?v=2IRg5drOCQ0",
+          "published_at": "2027-01-02T04:44:05+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/2IRg5drOCQ0/hqdefault.jpg",
+          "kind": "youtube+telegram"
+        }
+      ],
+      "posts": [
+        {
+          "title": "🔴 GSSSB કેલેન્ડર 📰 કરંટ અફેર્સ ની ફ્રી અપડેટ WhatsApp ચેનલ પર : 👇 https://whatsapp.com/channel/0029Va4nl4G1dAw2P1Cu1930",
+          "published_at": "2027-01-01T13:53:38+00:00",
+          "telegram_post": "https://t.me/s/icerajkotofficial?limit=40",
+          "video_ids": [],
+          "pdf_urls": [],
+          "kind": "telegram"
+        },
+        {
+          "title": "🔴 હર્ષિત સર (કાકા) લાઈવ થઈ ગયા છે 🔥 ✅ પરીક્ષામાં કરંટ અફેર્સના રોકડા માર્કસ મેળવવા માટે ફટાફટ જોડાઈ જાવ. 👉 લેક્ચર Link : 👇 https://www.youtube.com/live/XJV2Gef9RmI?si=LrWesySGAyTQQeSu",
+          "published_at": "2027-01-01T15:25:59+00:00",
+          "telegram_post": "https://t.me/s/icerajkotofficial?limit=40",
+          "video_ids": [
+            "XJV2Gef9RmI"
+          ],
+          "pdf_urls": [],
+          "kind": "telegram"
+        },
+        {
+          "title": "🔷 દિવસ મહિમા : ભારત રત્ન ✅ દરરોજ ફ્રી મટીરીયલ, ફ્રી ICE MAGIC, ફ્રી કરંટ અફેર્સ, ફ્રી વિડીયો લેક્ચર્સ, ફ્રી PDF તેમજ સરકારી ભરતીની તમામ પ્રકારની માહિતી ઝડપથી મેળવવા માટે અમારી સાથે જોડાઓ. 👇 👇 👇 👇 👇 https://t.me/icerajkotofficial",
+          "published_at": "2027-01-02T00:31:06+00:00",
+          "telegram_post": "https://t.me/s/icerajkotofficial?limit=40",
+          "video_ids": [],
+          "pdf_urls": [],
+          "kind": "telegram"
+        },
+        {
+          "title": "🚨 PSI કોન્સ્ટેબલ | ભૂગોળ | 🔴 LIVE 10:00 AM https://www.youtube.com/live/2IRg5drOCQ0?si=gWVkyP5yUxoRit7r",
+          "published_at": "2027-01-02T04:44:05+00:00",
+          "telegram_post": "https://t.me/s/icerajkotofficial?limit=40",
+          "video_ids": [
+            "2IRg5drOCQ0"
+          ],
+          "pdf_urls": [],
+          "kind": "telegram"
+        },
+        {
+          "title": "🔴 SAHAS યોજના 📰 કરંટ અફેર્સની ફ્રી અપડેટ WhatsApp ચેનલ પર : 👇 https://whatsapp.com/channel/0029Va4nl4G1dAw2P1Cu1930",
+          "published_at": "2027-01-02T06:22:18+00:00",
+          "telegram_post": "https://t.me/s/icerajkotofficial?limit=40",
+          "video_ids": [],
+          "pdf_urls": [],
+          "kind": "telegram"
+        },
+        {
+          "title": "🔴 દેશની પ્રથમ બુલેટ ટ્રેનનું સુકાન સોંપાયું ગુજરાતનાં મહિલા લોકો પાઈલટને 📱 📰 કરંટ અફેર્સની ફ્રી અપડેટ WhatsApp ચેનલ પર : 👇 https://whatsapp.com/channel/0029Va4nl4G1dAw2P1Cu1930",
+          "published_at": "2027-01-02T06:46:13+00:00",
+          "telegram_post": "https://t.me/s/icerajkotofficial?limit=40",
+          "video_ids": [],
+          "pdf_urls": [],
+          "kind": "telegram"
+        },
+        {
+          "title": "🔴 Daily Current Affairs By ICE Rajko t ( 1 January 2026 ) ════════════ 📹 આ વીડિયો લેક્ચર જોવા માટેની લિંક ⤵️ Link - : https://www.youtube.com/live/XJV2Gef9RmI?si=LrWesySGAyTQQeSu 📔 દરરોજ ફ્રી મટીરીયલ, ફ્રી કરંટ અફેર્સ, ફ્રી વિડીયો લેક્ચર્સ, ફ્રી PDF તેમજ સરકારી ભરતીની તમામ પ્રકાર",
+          "published_at": "2027-01-02T10:40:47+00:00",
+          "telegram_post": "https://t.me/s/icerajkotofficial?limit=40",
+          "video_ids": [
+            "XJV2Gef9RmI"
+          ],
+          "pdf_urls": [],
+          "kind": "telegram"
+        }
+      ],
+      "status": "ok",
+      "counts": {
+        "videos": 2,
+        "posts": 7,
+        "pdf_links": 0
+      }
     }
   ]
-}
+}\n
