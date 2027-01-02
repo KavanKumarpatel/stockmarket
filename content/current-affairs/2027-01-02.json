@@ -7,21 +7,31 @@
   "sections": [
     {
       "category": "Gujarat",
-      "priority": "MEDIUM",
-      "title": "ગુજરાતના ઉદ્યોગપતિ અનિલભાઈ બકેરીને વડાપ્રધાનની શ્રદ્ધાંજલિ",
-      "summary": "વડાપ્રધાન નરેન્દ્ર મોદીએ ગુજરાતના જાણીતા ઉદ્યોગપતિ શ્રી અનિલભાઈ બકેરીના અવસાન અંગે શોક વ્યક્ત કર્યો. PIBના અહેવાલ મુજબ, તેમણે બકેરીજીના જીવનને ઉદ્યોગસાહસિકતા અને મૂલ્યનિષ્ઠ વ્યવસાયનું ઉદાહરણ ગણાવ્યું તથા અમદાવાદના વિકાસમાં તેમના યોગદાનને યાદ કર્યું.",
-      "why_it_matters": "ગુજરાત સંબંધિત સમકાલીન ઘટનાઓ અને અમદાવાદના ઔદ્યોગિક વિકાસના સંદર્ભમાં નોંધવા યોગ્ય.",
+      "priority": "VERY HIGH",
+      "title": "ગુજરાતમાં 59 Special Exclusive NDPS Courtsની સૂચના",
+      "summary": "ગુજરાત હાઇકોર્ટે 29 ડિસેમ્બર 2026ના રોજ Notification No. A.2403/2026[40] દ્વારા NDPS Act, 1985 હેઠળ 59 Special Exclusive NDPS Courtsને સૂચિત કર્યા. આમાંથી 37 અદાલતોને NDPS સિવાયના અન્ય કેસ ફાળવવાના નથી; બાકીની 22 અદાલતોને અન્ય કેસ પણ સોંપી શકાય છે. PTIના અહેવાલ મુજબ આ અદાલતો 1 જાન્યુઆરી 2027થી કાર્યરત થવાની હતી.",
+      "why_it_matters": "ગુજરાત રાજ્યની ન્યાયિક વ્યવસ્થા, NDPS Act, 1985, વિશેષ અદાલતો અને માદક પદાર્થો સામેની કાર્યવાહી સાથે સંબંધિત મહત્વપૂર્ણ રાજ્ય કરંટ અફેર્સ.",
       "key_facts": [
-        "PIB પ્રકાશન: 1 જાન્યુઆરી 2027, રાત્રે 11:11 વાગ્યે.",
-        "સંબંધિત શહેર: અમદાવાદ, ગુજરાત.",
-        "PIB અહેવાલમાં તેમના યોગદાનને ઉદ્યોગસાહસિકતા અને મૂલ્યનિષ્ઠ વ્યવસાય સાથે જોડવામાં આવ્યું છે."
+        "સત્તાવાર સંસ્થા: Gujarat High Court.",
+        "Notification નંબર: A.2403/2026[40].",
+        "સૂચનાની તારીખ: 29 ડિસેમ્બર 2026.",
+        "કુલ Special Exclusive NDPS Courts: 59.",
+        "37 અદાલતોમાં NDPS સિવાયના અન્ય કેસ ફાળવી શકાશે નહીં.",
+        "22 અદાલતોને NDPS સિવાયના અન્ય કેસ પણ ફાળવી શકાય છે.",
+        "કાયદો: Narcotic Drugs and Psychotropic Substances Act, 1985."
       ],
-      "event_date": null,
+      "event_date": "29-12-2026 (હાઇકોર્ટની સૂચના); કાર્યરત થવાની જાણ કરાયેલી તારીખ 01-01-2027",
+      "image_url": null,
       "sources": [
         {
-          "title": "PIB — PM condoles the demise of noted Gujarat industrialist Shri Anilbhai Bakari",
-          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358388&reg=48&lang=2",
-          "published_at": "2027-01-01T23:11:00+05:30"
+          "title": "Gujarat High Court — Notification No. A.2403/2026[40]",
+          "url": "https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/NOTIFICATIONNo.A.2403_2026%5B40%5D%20dated%2029122026.pdf",
+          "published_at": "2026-12-29"
+        },
+        {
+          "title": "PTI — Gujarat to set up 59 special NDPS courts from Jan 1",
+          "url": "https://www.ptinews.com/story/national/gujarat-govt-to-set-up-59-special-ndps-courts-from-jan-1-to-expedite-drug-cases/4407252",
+          "published_at": "2026-12-29"
         }
       ]
     },
@@ -259,6 +269,20 @@
       "answer": "C",
       "explanation": "PIB Backgrounder મુજબ નવા નાગરિક ઉડ્ડયન નિયમો 1 જાન્યુઆરી 2027થી અમલમાં આવ્યા.",
       "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2332687&lang=2&reg=48"
+    },
+    {
+      "id": "2027-01-02-mcq-07",
+      "topic": "Gujarat • Judiciary • NDPS Act",
+      "question": "Gujarat High Court Notification No. A.2403/2026[40] હેઠળ કેટલી Special Exclusive NDPS Courts સૂચિત કરવામાં આવી?",
+      "options": {
+        "A": "37",
+        "B": "49",
+        "C": "59",
+        "D": "69"
+      },
+      "answer": "C",
+      "explanation": "29 ડિસેમ્બર 2026ની Gujarat High Court સૂચના હેઠળ કુલ 59 Special Exclusive NDPS Courts સૂચિત કરવામાં આવી; તેમાં 37 અદાલતો માત્ર NDPS કેસ સાંભળશે.",
+      "source_url": "https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/NOTIFICATIONNo.A.2403_2026%5B40%5D%20dated%2029122026.pdf"
     }
   ]
 }
