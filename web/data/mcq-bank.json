@@ -402,6 +402,70 @@
       "event_date": null
     },
     {
+      "id": "2027-01-02-mcq-26",
+      "topic": "Defence • Pinaka LRGR",
+      "question": "29 ડિસેમ્બર 2026ના રોજ Pinaka LRGRના advanced versionનું flight-test કયા સ્થળે થયું?",
+      "options": {
+        "A": "Pokhran",
+        "B": "ITR Chandipur",
+        "C": "Sriharikota",
+        "D": "Wheeler Island"
+      },
+      "answer": "B",
+      "explanation": "PIB મુજબ પરીક્ષણ ઓડિશાના Chandipur સ્થિત Integrated Test Range ખાતે થયું.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356769&lang=1&reg=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": null
+    },
+    {
+      "id": "2027-01-02-mcq-27",
+      "topic": "Defence • Pinaka LRGR",
+      "question": "29 ડિસેમ્બર 2026ના advanced Pinaka LRGR test અંગે કયું નિવેદન યોગ્ય છે?",
+      "options": {
+        "A": "PIBએ ચોક્કસ 120 km range જાહેર કરી",
+        "B": "આ પરીક્ષણ desired maximum range માટે હતું, પણ releaseમાં ચોક્કસ આંકડો નથી",
+        "C": "તેનું પરીક્ષણ Sriharikotaથી થયું",
+        "D": "તે Indian Navy માટેનું missile છે"
+      },
+      "answer": "B",
+      "explanation": "PIB release desired maximum rangeનું પરીક્ષણ કહે છે, પરંતુ આ advanced test માટે ચોક્કસ rangeનો આંકડો આપતી નથી.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356769&lang=1&reg=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": null
+    },
+    {
+      "id": "2027-01-02-mcq-28",
+      "topic": "Defence • Coast Guard Ships",
+      "question": "29 ડિસેમ્બર 2026ના રોજ MDL ખાતે કયા બે Indian Coast Guard Fast Patrol Vessels launch થયા?",
+      "options": {
+        "A": "Vikrant અને Viraat",
+        "B": "Parakram અને Prashast",
+        "C": "Sudarshan અને Samudra",
+        "D": "Arjun અને Abhimanyu"
+      },
+      "answer": "B",
+      "explanation": "પ્રથમ બે Fast Patrol Vesselsના નામ Parakram અને Prashast છે.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356832&lang=1&reg=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": null
+    },
+    {
+      "id": "2027-01-02-mcq-29",
+      "topic": "Defence • Coast Guard Ships",
+      "question": "Parakram અને Prashast જહાજોમાં કઈ સ્વદેશી વિશેષ ટેક્નોલોજી સામેલ છે?",
+      "options": {
+        "A": "Quantum radar",
+        "B": "AI-based Predictive Maintenance System",
+        "C": "Nuclear propulsion",
+        "D": "Hydrogen fuel cell"
+      },
+      "answer": "B",
+      "explanation": "આ બંને પ્રથમ Indian Coast Guard Fast Patrol Vessels છે જેમાં indigenous AI-based Predictive Maintenance System હશે.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356832&lang=1&reg=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": null
+    },
+    {
       "id": "2026-01-26-2026-W05-mcq-1",
       "topic": "International Economy · India-EU FTA",
       "question": "India–EU FTAની વાટાઘાટો પૂર્ણ થયાની જાહેરાત કયા દિવસે કરવામાં આવી?",
