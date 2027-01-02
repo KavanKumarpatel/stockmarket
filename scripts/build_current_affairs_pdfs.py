@@ -195,6 +195,8 @@ def update_site_indexes(docs: list[dict]) -> None:
                 "date": date_label, "category": section.get("category", "Misc"),
                 "priority": section.get("priority", "IMPORTANT"), "title": section.get("title", ""),
                 "summary": section.get("summary", ""), "url": first_source, "image_url": section.get("image_url"),
+                "event_date": section.get("event_date"),
+                "published_at": next((source.get("published_at") for source in sources if source.get("published_at")), None),
                 "id": f"{doc['_date'].isoformat()}-{i+1}"
             })
         for i, item in enumerate(doc.get("mcqs", [])):
