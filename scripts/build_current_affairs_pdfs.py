@@ -157,19 +157,24 @@ def format_published(sources: list[dict]) -> str:
     return ", ".join(dict.fromkeys(values)) if values else "સ્રોત તારીખ ઉપલબ્ધ નથી"
 
 def extract_visual_stats(facts: list[str]) -> list[tuple[str, str]]:
+    """Conservative fallback: extract only values with meaningful units, not dates or IDs."""
     items = []
+    pattern = re.compile(
+        r"(₹\\s?[\\d,.]+(?:\\s?(?:કરોડ|લાખ|અરબ|પ્રતિ લિટર))?|"
+        r"\\d[\\d,]*(?:\\.\\d+)?\\s?(?:થી વધુ|કરોડ|લાખ|લિટર|અધ્યાય|અનુસૂચિઓ?|"
+        r"અદાલતો|પ્રશ્નો|ગુણ|મિનિટ|મો|મી|વર્ષ|ઉદ્યોગો|ટેકનોલોજી ટ્રાન્સફર))"
+    )
     for fact in facts:
         fact = str(fact)
-        match = re.search(r"(₹\s?[\d,.]+(?:\s?(?:કરોડ|લાખ|અરબ))?|\d[\d,]*(?:\.\d+)?\s?(?:લાખ|કરોડ|લિટર|અધ્યાય|અનુસૂચિ|અદાલતો|પ્રશ્નો|ગુણ|મિનિટ|મો|મી|વર્ષ)?)", fact)
+        match = pattern.search(fact)
         if match:
             value = match.group(1).strip()
             label = fact.replace(value, "", 1).strip(" :—-")
-            items.append((value, label[:64] or fact[:64]))
+            if label:
+                items.append((value, label[:64]))
         if len(items) >= 3:
             break
-    if not items:
-        items = [("KEY FACT", str(fact)[:64]) for fact in facts[:3]]
-    return items
+    return items or [("KEY FACT", str(fact)[:64]) for fact in facts[:3]]
 
 def category_label(section: dict) -> str:
     value = section.get("category", "Misc")
@@ -177,11 +182,14 @@ def category_label(section: dict) -> str:
 
 def visual_panel(section: dict) -> str:
     facts = section.get("key_facts", [])
-    stats = extract_visual_stats(facts)
-    stats_html = "".join(
-        f'<div class="visual-stat"><b>{esc(value)}</b><span>{esc(label)}</span></div>'
-        for value, label in stats
-    )
+    explicit_stats = section.get("visual_stats")
+    if isinstance(explicit_stats, list) and explicit_stats:
+        stats = [
+            (str(item.get("value", "")), str(item.get("label", "")))
+            for item in explicit_stats if isinstance(item, dict) and item.get("value") and item.get("label")
+        ][:4]
+    else:
+        stats = extract_visual_stats(facts)[:3]
     image_url = safe_url(section.get("image_url"))
     if image_url:
         caption = section.get("image_caption") or "વિષય સંબંધિત સંદર્ભ તસવીર"
@@ -190,11 +198,15 @@ def visual_panel(section: dict) -> str:
             f'<img class="photo" src="{esc(image_url)}" alt="{esc(section.get("title", ""))}">'
             f'<div class="photo-caption">{esc(caption)} · ચિત્ર શ્રેય: {esc(credit)}</div>'
         )
+        supporting_stats = stats
     else:
-        photo = (
-            f'<div class="visual-big"><b>{esc(stats[0][0] if stats else "CCE+")}</b>'
-            f'<span>{esc(stats[0][1] if stats else "મુખ્ય પરીક્ષાલક્ષી તથ્ય")}</span></div>'
-        )
+        main_value, main_label = stats[0] if stats else ("CCE+", "મુખ્ય પરીક્ષાલક્ષી તથ્ય")
+        photo = f'<div class="visual-big"><b>{esc(main_value)}</b><span>{esc(main_label)}</span></div>'
+        supporting_stats = stats[1:]
+    stats_html = "".join(
+        f'<div class="visual-stat"><b>{esc(value)}</b><span>{esc(label)}</span></div>'
+        for value, label in supporting_stats
+    )
     return f"""
       <aside class="topic-visual">
         <div class="visual-title">VISUAL REVISION · ઝડપી યાદ</div>
