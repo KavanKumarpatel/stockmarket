@@ -525,11 +525,13 @@ def main() -> None:
     if do_weekly:
         start_date = today - timedelta(days=6)
         weekly_docs = [doc for doc in docs if start_date <= doc["_date"] <= today]
-        if weekly_docs:
+        covered_dates = {doc["_date"] for doc in weekly_docs}
+        required_dates = {start_date + timedelta(days=offset) for offset in range(7)}
+        if required_dates.issubset(covered_dates):
             weekly_path = DOWNLOADS / f"weekly-current-affairs-{today.isoformat()}.pdf"
-            weekly_slides = write_pdf(weekly_docs, "સાપ્તાહિક વર્તમાન પ્રવાહ", "છેલ્લા 7 દિવસની slide-wise નોંધો, ફોટો / ઇન્ફોગ્રાફિક અને રિવિઝન MCQs", weekly_path)
+            weekly_slides = write_pdf(weekly_docs, "સાપ્તાહિક વર્તમાન પ્રવાહ", "સંપૂર્ણ 7 દિવસની slide-wise નોંધો, ફોટો / ઇન્ફોગ્રાફિક અને રિવિઝન MCQs", weekly_path)
         else:
-            print("No approved content in the last 7 days; weekly PDF skipped.")
+            print(f"Weekly PDF waiting for a complete 7-day set: {len(covered_dates)}/7 approved days available.")
 
     update_pdf_index(today, daily_path, daily_slides, weekly_path, weekly_slides, docs)
     print(f"Approved content days available: {len(docs)}")
