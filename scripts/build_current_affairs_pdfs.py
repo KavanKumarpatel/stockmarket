@@ -118,7 +118,7 @@ body { font-size: 9.2pt; line-height: 1.48; }
 .source-entry a { display: block; color: #2b6c9e; font-size: 6.7pt; text-decoration: none; overflow-wrap: anywhere; }
 .source-entry small { color: #8995a4; font-size: 6.5pt; }
 .disclaimer { margin-top: 0.12in; color: #8692a1; font-size: 7pt; }
-.footer-note { position: absolute; bottom: 0.42in; right: 0.62in; color: #9aa5b2; font-size: 6.5pt; }
+.footer-note { position: absolute; bottom: 0.42in; left: 0.62in; right: 0.62in; text-align: right; white-space: nowrap; overflow: hidden; color: #9aa5b2; font-size: 6.5pt; }
 """
 def esc(value: object) -> str:
     return html.escape(str(value if value is not None else ""), quote=True)
@@ -194,8 +194,9 @@ def visual_panel(section: dict) -> str:
     if image_url:
         caption = section.get("image_caption") or "વિષય સંબંધિત સંદર્ભ તસવીર"
         credit = section.get("image_credit") or "મૂળ સ્રોત"
+        fit = "contain" if section.get("image_fit") == "contain" else "cover"
         photo = (
-            f'<img class="photo" src="{esc(image_url)}" alt="{esc(section.get("title", ""))}">'
+            f'<img class="photo" style="object-fit:{fit};background:#fff" src="{esc(image_url)}" alt="{esc(section.get("title", ""))}">'
             f'<div class="photo-caption">{esc(caption)} · ચિત્ર શ્રેય: {esc(credit)}</div>'
         )
         supporting_stats = stats
@@ -218,13 +219,12 @@ def visual_panel(section: dict) -> str:
 
 def source_links(sources: list[dict]) -> str:
     parts = []
-    for source in sources[:3]:
+    for index, source in enumerate(sources[:3], 1):
         url = safe_url(source.get("url"))
         if not url:
             continue
-        label = source.get("title") or url
-        parts.append(f'<a href="{esc(url)}">{esc(label)}</a>')
-    return "".join(parts)
+        parts.append(f'<a href="{esc(url)}">મૂળ સ્રોત {index} ↗</a>')
+    return '<span>સ્રોત: </span>' + ' · '.join(parts) if parts else ""
 
 def validate_mcq(item: dict, source_date: date, number: int) -> dict:
     options = item.get("options")
