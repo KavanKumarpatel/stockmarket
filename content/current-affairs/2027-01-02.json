@@ -21,7 +21,6 @@
         "કાયદો: Narcotic Drugs and Psychotropic Substances Act, 1985."
       ],
       "event_date": "29-12-2026 (હાઇકોર્ટની સૂચના); કાર્યરત થવાની જાણ કરાયેલી તારીખ 01-01-2027",
-      "image_url": "https://images.bhaskarassets.com/web2images/960/2021/08/24/orig_hifhcourt_1629829744.jpg",
       "sources": [
         {
           "title": "Gujarat High Court — Notification No. A.2403/2026[40]",
@@ -39,8 +38,20 @@
           "published_at": null
         }
       ],
-      "image_caption": "ગુજરાત હાઇકોર્ટ, અમદાવાદ — સંસ્થાકીય સંદર્ભ તસવીર; સૂચનાની ઘટના દર્શાવતી નથી.",
-      "image_credit": "Divya Bhaskar"
+      "visual_stats": [
+        {
+          "value": "59",
+          "label": "કુલ Special Exclusive NDPS Courts"
+        },
+        {
+          "value": "37",
+          "label": "માત્ર NDPS કેસ માટેની અદાલતો"
+        },
+        {
+          "value": "22",
+          "label": "અન્ય કેસ પણ લઈ શકે તેવી અદાલતો"
+        }
+      ]
     },
     {
       "category": "National",
@@ -65,6 +76,20 @@
           "title": "PIB — PM distributes over 71,000 appointment letters at 21st Rozgar Mela",
           "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358473&reg=48&lang=2",
           "published_at": "2027-01-02T14:26:00+05:30"
+        }
+      ],
+      "visual_stats": [
+        {
+          "value": "21મો",
+          "label": "રોજગાર મેળો"
+        },
+        {
+          "value": "71,000+",
+          "label": "નિમણૂક પત્રોનું વિતરણ"
+        },
+        {
+          "value": "20,000+",
+          "label": "મહિલા નિમણૂક પત્ર મેળવનાર"
         }
       ]
     },
@@ -101,7 +126,21 @@
       "event_date": "સતત અમલીકરણ: 1 ઑગસ્ટ 2025થી 31 જુલાઈ 2027 સુધી રોજગાર માટે લાગુ",
       "image_url": "https://pbs.twimg.com/media/GyYHuaRXEAQm1ri.jpg",
       "image_caption": "PM-VBRY યોજના અંગેનું સત્તાવાર માહિતીચિત્ર.",
-      "image_credit": "Ministry of Labour & Employment"
+      "image_credit": "Ministry of Labour & Employment",
+      "visual_stats": [
+        {
+          "value": "₹99,446 કરોડ",
+          "label": "યોજનાની કુલ નાણાકીય ફાળવણી"
+        },
+        {
+          "value": "3.5 કરોડ+",
+          "label": "બે વર્ષમાં રોજગાર લક્ષ્ય"
+        },
+        {
+          "value": "₹15,000",
+          "label": "Part A હેઠળ મહત્તમ સહાય"
+        }
+      ]
     },
     {
       "category": "Science",
@@ -127,7 +166,21 @@
       "image_url": "https://static.pib.gov.in/WriteReadData/userfiles/image/2027/jan/WhatsAppImage2027-01-01at5.17.57PM_20270101173014_cb0b57.jpeg",
       "event_date": "2027-01-01",
       "image_caption": "CSIR-NEERIની પાણી શુદ્ધિકરણ ટેક્નોલોજી અંગે PIB દ્વારા પ્રકાશિત તસવીર.",
-      "image_credit": "Press Information Bureau"
+      "image_credit": "Press Information Bureau",
+      "visual_stats": [
+        {
+          "value": "2,000 લિટર",
+          "label": "દર બેચની ક્ષમતા"
+        },
+        {
+          "value": "2–3 કલાક",
+          "label": "પ્રક્રિયા સમય"
+        },
+        {
+          "value": "₹0.20",
+          "label": "અંદાજિત પ્રતિ લિટર ખર્ચ"
+        }
+      ]
     },
     {
       "category": "Defence",
@@ -153,7 +206,21 @@
           "published_at": null
         }
       ],
-      "event_date": "2027-01-01"
+      "event_date": "2027-01-01",
+      "visual_stats": [
+        {
+          "value": "69મો",
+          "label": "સ્થાપના દિવસ"
+        },
+        {
+          "value": "2,464+",
+          "label": "Technology Transfers"
+        },
+        {
+          "value": "2,000+",
+          "label": "લાભ મેળવનારા ઉદ્યોગો"
+        }
+      ]
     },
     {
       "category": "Science",
@@ -176,10 +243,25 @@
           "published_at": "2027-01-02T14:16:00+05:30"
         }
       ],
-      "image_url": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/nov/image003_20261104181320_2d157b.jpg",
       "event_date": "2026-12 (ધોરણ પ્રકાશિત); PIB અહેવાલ 2 જાન્યુઆરી 2027",
-      "image_caption": "શાળાના જૂતાંના ભારતીય ધોરણ અંગે PIB દ્વારા પ્રકાશિત સંદર્ભ તસવીર.",
-      "image_credit": "Press Information Bureau"
+      "visual_stats": [
+        {
+          "value": "IS 20256:2026",
+          "label": "શાળાના જૂતાં માટેનું ભારતીય ધોરણ"
+        },
+        {
+          "value": "3–8 વર્ષ",
+          "label": "પ્રથમ વય કેટેગરી"
+        },
+        {
+          "value": "9+ વર્ષ",
+          "label": "બીજી વય કેટેગરી"
+        },
+        {
+          "value": "Voluntary",
+          "label": "હાલનું પ્રમાણન સ્વરૂપ"
+        }
+      ]
     },
     {
       "category": "National",
@@ -201,7 +283,21 @@
           "published_at": "2026-11-04T18:11:00+05:30"
         }
       ],
-      "event_date": "2027-01-01"
+      "event_date": "2027-01-01",
+      "visual_stats": [
+        {
+          "value": "220",
+          "label": "નિયમો"
+        },
+        {
+          "value": "8",
+          "label": "અધ્યાયો"
+        },
+        {
+          "value": "6",
+          "label": "અનુસૂચિઓ"
+        }
+      ]
     }
   ],
   "mcqs": [
