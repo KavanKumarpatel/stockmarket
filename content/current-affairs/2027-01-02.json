@@ -124,9 +124,6 @@
         }
       ],
       "event_date": "સતત અમલીકરણ: 1 ઑગસ્ટ 2025થી 31 જુલાઈ 2027 સુધી રોજગાર માટે લાગુ",
-      "image_url": "https://pbs.twimg.com/media/GyYHuaRXEAQm1ri.jpg",
-      "image_caption": "PM-VBRY યોજના અંગેનું સત્તાવાર માહિતીચિત્ર.",
-      "image_credit": "Ministry of Labour & Employment",
       "visual_stats": [
         {
           "value": "₹99,446 કરોડ",
@@ -140,8 +137,7 @@
           "value": "₹15,000",
           "label": "Part A હેઠળ મહત્તમ સહાય"
         }
-      ],
-      "image_fit": "contain"
+      ]
     },
     {
       "category": "Science",
