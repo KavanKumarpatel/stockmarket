@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-01T19:03:10.983682+00:00",
+  "updated_at_utc": "2027-01-02T00:43:40.784655+00:00",
   "source": "Yahoo Finance public chart endpoint (unofficial; delay not guaranteed)",
   "refresh_interval_minutes": 15,
   "quotes": {
@@ -82,7 +82,7 @@
       "change_percent": -0.03,
       "currency": "INR",
       "exchange": "CCY",
-      "market_timestamp": "2027-01-01T10:02:55+00:00",
+      "market_timestamp": "2027-01-01T10:02:00+00:00",
       "source": "Yahoo Finance public chart endpoint",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/INR%3DX?range=1d&interval=1m",
       "status": "ok"
