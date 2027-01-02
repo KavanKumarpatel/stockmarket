@@ -1,0 +1,681 @@
+{
+  "year": 2026,
+  "language": "gu",
+  "structure": "ISO weeks clipped to calendar year; cross-month weeks are tagged by their starting month and shown again in overlapping monthly coverage where needed.",
+  "months": [
+    {
+      "id": "2026-01",
+      "month_number": 1,
+      "label": "જાન્યુઆરી",
+      "english": "January",
+      "days": 31,
+      "week_ids": [
+        "2026-W01",
+        "2026-W02",
+        "2026-W03",
+        "2026-W04",
+        "2026-W05"
+      ],
+      "weekly_pdf_status": "pending_verified_content",
+      "monthly_pdf_status": "pending_verified_content"
+    },
+    {
+      "id": "2026-02",
+      "month_number": 2,
+      "label": "ફેબ્રુઆરી",
+      "english": "February",
+      "days": 28,
+      "week_ids": [
+        "2026-W05",
+        "2026-W06",
+        "2026-W07",
+        "2026-W08",
+        "2026-W09"
+      ],
+      "weekly_pdf_status": "pending_verified_content",
+      "monthly_pdf_status": "pending_verified_content"
+    },
+    {
+      "id": "2026-03",
+      "month_number": 3,
+      "label": "માર્ચ",
+      "english": "March",
+      "days": 31,
+      "week_ids": [
+        "2026-W09",
+        "2026-W10",
+        "2026-W11",
+        "2026-W12",
+        "2026-W13",
+        "2026-W14"
+      ],
+      "weekly_pdf_status": "pending_verified_content",
+      "monthly_pdf_status": "pending_verified_content"
+    },
+    {
+      "id": "2026-04",
+      "month_number": 4,
+      "label": "એપ્રિલ",
+      "english": "April",
+      "days": 30,
+      "week_ids": [
+        "2026-W14",
+        "2026-W15",
+        "2026-W16",
+        "2026-W17",
+        "2026-W18"
+      ],
+      "weekly_pdf_status": "pending_verified_content",
+      "monthly_pdf_status": "pending_verified_content"
+    },
+    {
+      "id": "2026-05",
+      "month_number": 5,
+      "label": "મે",
+      "english": "May",
+      "days": 31,
+      "week_ids": [
+        "2026-W18",
+        "2026-W19",
+        "2026-W20",
+        "2026-W21",
+        "2026-W22"
+      ],
+      "weekly_pdf_status": "pending_verified_content",
+      "monthly_pdf_status": "pending_verified_content"
+    },
+    {
+      "id": "2026-06",
+      "month_number": 6,
+      "label": "જૂન",
+      "english": "June",
+      "days": 30,
+      "week_ids": [
+        "2026-W23",
+        "2026-W24",
+        "2026-W25",
+        "2026-W26",
+        "2026-W27"
+      ],
+      "weekly_pdf_status": "pending_verified_content",
+      "monthly_pdf_status": "pending_verified_content"
+    },
+    {
+      "id": "2026-07",
+      "month_number": 7,
+      "label": "જુલાઈ",
+      "english": "July",
+      "days": 31,
+      "week_ids": [
+        "2026-W27",
+        "2026-W28",
+        "2026-W29",
+        "2026-W30",
+        "2026-W31"
+      ],
+      "weekly_pdf_status": "pending_verified_content",
+      "monthly_pdf_status": "pending_verified_content"
+    },
+    {
+      "id": "2026-08",
+      "month_number": 8,
+      "label": "ઑગસ્ટ",
+      "english": "August",
+      "days": 31,
+      "week_ids": [
+        "2026-W31",
+        "2026-W32",
+        "2026-W33",
+        "2026-W34",
+        "2026-W35",
+        "2026-W36"
+      ],
+      "weekly_pdf_status": "pending_verified_content",
+      "monthly_pdf_status": "pending_verified_content"
+    },
+    {
+      "id": "2026-09",
+      "month_number": 9,
+      "label": "સપ્ટેમ્બર",
+      "english": "September",
+      "days": 30,
+      "week_ids": [
+        "2026-W36",
+        "2026-W37",
+        "2026-W38",
+        "2026-W39",
+        "2026-W40"
+      ],
+      "weekly_pdf_status": "pending_verified_content",
+      "monthly_pdf_status": "pending_verified_content"
+    },
+    {
+      "id": "2026-10",
+      "month_number": 10,
+      "label": "ઑક્ટોબર",
+      "english": "October",
+      "days": 31,
+      "week_ids": [
+        "2026-W40",
+        "2026-W41",
+        "2026-W42",
+        "2026-W43",
+        "2026-W44"
+      ],
+      "weekly_pdf_status": "pending_verified_content",
+      "monthly_pdf_status": "pending_verified_content"
+    },
+    {
+      "id": "2026-11",
+      "month_number": 11,
+      "label": "નવેમ્બર",
+      "english": "November",
+      "days": 30,
+      "week_ids": [
+        "2026-W44",
+        "2026-W45",
+        "2026-W46",
+        "2026-W47",
+        "2026-W48",
+        "2026-W49"
+      ],
+      "weekly_pdf_status": "pending_verified_content",
+      "monthly_pdf_status": "pending_verified_content"
+    },
+    {
+      "id": "2026-12",
+      "month_number": 12,
+      "label": "ડિસેમ્બર",
+      "english": "December",
+      "days": 31,
+      "week_ids": [
+        "2026-W49",
+        "2026-W50",
+        "2026-W51",
+        "2026-W52",
+        "2026-W53"
+      ],
+      "weekly_pdf_status": "pending_verified_content",
+      "monthly_pdf_status": "pending_verified_content"
+    }
+  ],
+  "weeks": [
+    {
+      "id": "2026-W01",
+      "iso_week": "2026-W01",
+      "period_start": "2026-01-01",
+      "period_end": "2026-01-04",
+      "month": "2026-01",
+      "label": "અઠવાડિયું 01",
+      "partial": true
+    },
+    {
+      "id": "2026-W02",
+      "iso_week": "2026-W02",
+      "period_start": "2026-01-05",
+      "period_end": "2026-01-11",
+      "month": "2026-01",
+      "label": "અઠવાડિયું 02",
+      "partial": false
+    },
+    {
+      "id": "2026-W03",
+      "iso_week": "2026-W03",
+      "period_start": "2026-01-12",
+      "period_end": "2026-01-18",
+      "month": "2026-01",
+      "label": "અઠવાડિયું 03",
+      "partial": false
+    },
+    {
+      "id": "2026-W04",
+      "iso_week": "2026-W04",
+      "period_start": "2026-01-19",
+      "period_end": "2026-01-25",
+      "month": "2026-01",
+      "label": "અઠવાડિયું 04",
+      "partial": false
+    },
+    {
+      "id": "2026-W05",
+      "iso_week": "2026-W05",
+      "period_start": "2026-01-26",
+      "period_end": "2026-02-01",
+      "month": "2026-01",
+      "label": "અઠવાડિયું 05",
+      "partial": false
+    },
+    {
+      "id": "2026-W06",
+      "iso_week": "2026-W06",
+      "period_start": "2026-02-02",
+      "period_end": "2026-02-08",
+      "month": "2026-02",
+      "label": "અઠવાડિયું 06",
+      "partial": false
+    },
+    {
+      "id": "2026-W07",
+      "iso_week": "2026-W07",
+      "period_start": "2026-02-09",
+      "period_end": "2026-02-15",
+      "month": "2026-02",
+      "label": "અઠવાડિયું 07",
+      "partial": false
+    },
+    {
+      "id": "2026-W08",
+      "iso_week": "2026-W08",
+      "period_start": "2026-02-16",
+      "period_end": "2026-02-22",
+      "month": "2026-02",
+      "label": "અઠવાડિયું 08",
+      "partial": false
+    },
+    {
+      "id": "2026-W09",
+      "iso_week": "2026-W09",
+      "period_start": "2026-02-23",
+      "period_end": "2026-03-01",
+      "month": "2026-02",
+      "label": "અઠવાડિયું 09",
+      "partial": false
+    },
+    {
+      "id": "2026-W10",
+      "iso_week": "2026-W10",
+      "period_start": "2026-03-02",
+      "period_end": "2026-03-08",
+      "month": "2026-03",
+      "label": "અઠવાડિયું 10",
+      "partial": false
+    },
+    {
+      "id": "2026-W11",
+      "iso_week": "2026-W11",
+      "period_start": "2026-03-09",
+      "period_end": "2026-03-15",
+      "month": "2026-03",
+      "label": "અઠવાડિયું 11",
+      "partial": false
+    },
+    {
+      "id": "2026-W12",
+      "iso_week": "2026-W12",
+      "period_start": "2026-03-16",
+      "period_end": "2026-03-22",
+      "month": "2026-03",
+      "label": "અઠવાડિયું 12",
+      "partial": false
+    },
+    {
+      "id": "2026-W13",
+      "iso_week": "2026-W13",
+      "period_start": "2026-03-23",
+      "period_end": "2026-03-29",
+      "month": "2026-03",
+      "label": "અઠવાડિયું 13",
+      "partial": false
+    },
+    {
+      "id": "2026-W14",
+      "iso_week": "2026-W14",
+      "period_start": "2026-03-30",
+      "period_end": "2026-04-05",
+      "month": "2026-03",
+      "label": "અઠવાડિયું 14",
+      "partial": false
+    },
+    {
+      "id": "2026-W15",
+      "iso_week": "2026-W15",
+      "period_start": "2026-04-06",
+      "period_end": "2026-04-12",
+      "month": "2026-04",
+      "label": "અઠવાડિયું 15",
+      "partial": false
+    },
+    {
+      "id": "2026-W16",
+      "iso_week": "2026-W16",
+      "period_start": "2026-04-13",
+      "period_end": "2026-04-19",
+      "month": "2026-04",
+      "label": "અઠવાડિયું 16",
+      "partial": false
+    },
+    {
+      "id": "2026-W17",
+      "iso_week": "2026-W17",
+      "period_start": "2026-04-20",
+      "period_end": "2026-04-26",
+      "month": "2026-04",
+      "label": "અઠવાડિયું 17",
+      "partial": false
+    },
+    {
+      "id": "2026-W18",
+      "iso_week": "2026-W18",
+      "period_start": "2026-04-27",
+      "period_end": "2026-05-03",
+      "month": "2026-04",
+      "label": "અઠવાડિયું 18",
+      "partial": false
+    },
+    {
+      "id": "2026-W19",
+      "iso_week": "2026-W19",
+      "period_start": "2026-05-04",
+      "period_end": "2026-05-10",
+      "month": "2026-05",
+      "label": "અઠવાડિયું 19",
+      "partial": false
+    },
+    {
+      "id": "2026-W20",
+      "iso_week": "2026-W20",
+      "period_start": "2026-05-11",
+      "period_end": "2026-05-17",
+      "month": "2026-05",
+      "label": "અઠવાડિયું 20",
+      "partial": false
+    },
+    {
+      "id": "2026-W21",
+      "iso_week": "2026-W21",
+      "period_start": "2026-05-18",
+      "period_end": "2026-05-24",
+      "month": "2026-05",
+      "label": "અઠવાડિયું 21",
+      "partial": false
+    },
+    {
+      "id": "2026-W22",
+      "iso_week": "2026-W22",
+      "period_start": "2026-05-25",
+      "period_end": "2026-05-31",
+      "month": "2026-05",
+      "label": "અઠવાડિયું 22",
+      "partial": false
+    },
+    {
+      "id": "2026-W23",
+      "iso_week": "2026-W23",
+      "period_start": "2026-06-01",
+      "period_end": "2026-06-07",
+      "month": "2026-06",
+      "label": "અઠવાડિયું 23",
+      "partial": false
+    },
+    {
+      "id": "2026-W24",
+      "iso_week": "2026-W24",
+      "period_start": "2026-06-08",
+      "period_end": "2026-06-14",
+      "month": "2026-06",
+      "label": "અઠવાડિયું 24",
+      "partial": false
+    },
+    {
+      "id": "2026-W25",
+      "iso_week": "2026-W25",
+      "period_start": "2026-06-15",
+      "period_end": "2026-06-21",
+      "month": "2026-06",
+      "label": "અઠવાડિયું 25",
+      "partial": false
+    },
+    {
+      "id": "2026-W26",
+      "iso_week": "2026-W26",
+      "period_start": "2026-06-22",
+      "period_end": "2026-06-28",
+      "month": "2026-06",
+      "label": "અઠવાડિયું 26",
+      "partial": false
+    },
+    {
+      "id": "2026-W27",
+      "iso_week": "2026-W27",
+      "period_start": "2026-06-29",
+      "period_end": "2026-07-05",
+      "month": "2026-06",
+      "label": "અઠવાડિયું 27",
+      "partial": false
+    },
+    {
+      "id": "2026-W28",
+      "iso_week": "2026-W28",
+      "period_start": "2026-07-06",
+      "period_end": "2026-07-12",
+      "month": "2026-07",
+      "label": "અઠવાડિયું 28",
+      "partial": false
+    },
+    {
+      "id": "2026-W29",
+      "iso_week": "2026-W29",
+      "period_start": "2026-07-13",
+      "period_end": "2026-07-19",
+      "month": "2026-07",
+      "label": "અઠવાડિયું 29",
+      "partial": false
+    },
+    {
+      "id": "2026-W30",
+      "iso_week": "2026-W30",
+      "period_start": "2026-07-20",
+      "period_end": "2026-07-26",
+      "month": "2026-07",
+      "label": "અઠવાડિયું 30",
+      "partial": false
+    },
+    {
+      "id": "2026-W31",
+      "iso_week": "2026-W31",
+      "period_start": "2026-07-27",
+      "period_end": "2026-08-02",
+      "month": "2026-07",
+      "label": "અઠવાડિયું 31",
+      "partial": false
+    },
+    {
+      "id": "2026-W32",
+      "iso_week": "2026-W32",
+      "period_start": "2026-08-03",
+      "period_end": "2026-08-09",
+      "month": "2026-08",
+      "label": "અઠવાડિયું 32",
+      "partial": false
+    },
+    {
+      "id": "2026-W33",
+      "iso_week": "2026-W33",
+      "period_start": "2026-08-10",
+      "period_end": "2026-08-16",
+      "month": "2026-08",
+      "label": "અઠવાડિયું 33",
+      "partial": false
+    },
+    {
+      "id": "2026-W34",
+      "iso_week": "2026-W34",
+      "period_start": "2026-08-17",
+      "period_end": "2026-08-23",
+      "month": "2026-08",
+      "label": "અઠવાડિયું 34",
+      "partial": false
+    },
+    {
+      "id": "2026-W35",
+      "iso_week": "2026-W35",
+      "period_start": "2026-08-24",
+      "period_end": "2026-08-30",
+      "month": "2026-08",
+      "label": "અઠવાડિયું 35",
+      "partial": false
+    },
+    {
+      "id": "2026-W36",
+      "iso_week": "2026-W36",
+      "period_start": "2026-08-31",
+      "period_end": "2026-09-06",
+      "month": "2026-08",
+      "label": "અઠવાડિયું 36",
+      "partial": false
+    },
+    {
+      "id": "2026-W37",
+      "iso_week": "2026-W37",
+      "period_start": "2026-09-07",
+      "period_end": "2026-09-13",
+      "month": "2026-09",
+      "label": "અઠવાડિયું 37",
+      "partial": false
+    },
+    {
+      "id": "2026-W38",
+      "iso_week": "2026-W38",
+      "period_start": "2026-09-14",
+      "period_end": "2026-09-20",
+      "month": "2026-09",
+      "label": "અઠવાડિયું 38",
+      "partial": false
+    },
+    {
+      "id": "2026-W39",
+      "iso_week": "2026-W39",
+      "period_start": "2026-09-21",
+      "period_end": "2026-09-27",
+      "month": "2026-09",
+      "label": "અઠવાડિયું 39",
+      "partial": false
+    },
+    {
+      "id": "2026-W40",
+      "iso_week": "2026-W40",
+      "period_start": "2026-09-28",
+      "period_end": "2026-10-04",
+      "month": "2026-09",
+      "label": "અઠવાડિયું 40",
+      "partial": false
+    },
+    {
+      "id": "2026-W41",
+      "iso_week": "2026-W41",
+      "period_start": "2026-10-05",
+      "period_end": "2026-10-11",
+      "month": "2026-10",
+      "label": "અઠવાડિયું 41",
+      "partial": false
+    },
+    {
+      "id": "2026-W42",
+      "iso_week": "2026-W42",
+      "period_start": "2026-10-12",
+      "period_end": "2026-10-18",
+      "month": "2026-10",
+      "label": "અઠવાડિયું 42",
+      "partial": false
+    },
+    {
+      "id": "2026-W43",
+      "iso_week": "2026-W43",
+      "period_start": "2026-10-19",
+      "period_end": "2026-10-25",
+      "month": "2026-10",
+      "label": "અઠવાડિયું 43",
+      "partial": false
+    },
+    {
+      "id": "2026-W44",
+      "iso_week": "2026-W44",
+      "period_start": "2026-10-26",
+      "period_end": "2026-11-01",
+      "month": "2026-10",
+      "label": "અઠવાડિયું 44",
+      "partial": false
+    },
+    {
+      "id": "2026-W45",
+      "iso_week": "2026-W45",
+      "period_start": "2026-11-02",
+      "period_end": "2026-11-08",
+      "month": "2026-11",
+      "label": "અઠવાડિયું 45",
+      "partial": false
+    },
+    {
+      "id": "2026-W46",
+      "iso_week": "2026-W46",
+      "period_start": "2026-11-09",
+      "period_end": "2026-11-15",
+      "month": "2026-11",
+      "label": "અઠવાડિયું 46",
+      "partial": false
+    },
+    {
+      "id": "2026-W47",
+      "iso_week": "2026-W47",
+      "period_start": "2026-11-16",
+      "period_end": "2026-11-22",
+      "month": "2026-11",
+      "label": "અઠવાડિયું 47",
+      "partial": false
+    },
+    {
+      "id": "2026-W48",
+      "iso_week": "2026-W48",
+      "period_start": "2026-11-23",
+      "period_end": "2026-11-29",
+      "month": "2026-11",
+      "label": "અઠવાડિયું 48",
+      "partial": false
+    },
+    {
+      "id": "2026-W49",
+      "iso_week": "2026-W49",
+      "period_start": "2026-11-30",
+      "period_end": "2026-12-06",
+      "month": "2026-11",
+      "label": "અઠવાડિયું 49",
+      "partial": false
+    },
+    {
+      "id": "2026-W50",
+      "iso_week": "2026-W50",
+      "period_start": "2026-12-07",
+      "period_end": "2026-12-13",
+      "month": "2026-12",
+      "label": "અઠવાડિયું 50",
+      "partial": false
+    },
+    {
+      "id": "2026-W51",
+      "iso_week": "2026-W51",
+      "period_start": "2026-12-14",
+      "period_end": "2026-12-20",
+      "month": "2026-12",
+      "label": "અઠવાડિયું 51",
+      "partial": false
+    },
+    {
+      "id": "2026-W52",
+      "iso_week": "2026-W52",
+      "period_start": "2026-12-21",
+      "period_end": "2026-12-27",
+      "month": "2026-12",
+      "label": "અઠવાડિયું 52",
+      "partial": false
+    },
+    {
+      "id": "2026-W53",
+      "iso_week": "2026-W53",
+      "period_start": "2026-12-28",
+      "period_end": "2026-12-31",
+      "month": "2026-12",
+      "label": "અઠવાડિયું 53",
+      "partial": true
+    }
+  ]
+}
