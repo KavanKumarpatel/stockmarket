@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T11:40:01.910513+00:00",
+  "updated_at": "2027-01-02T11:41:16.675621+00:00",
   "timezone": "Asia/Kolkata",
   "method": "Public YouTube RSS + public Telegram posts and document cards; no video downloads or frame capture",
   "notice": "YouTube entries are source links only. Institute-shared PDF attachments are linked to their original Telegram post or exposed source URL; these are not recreated lecture screenshots.",
@@ -350,6 +350,14 @@
       "accent": "blue",
       "videos": [
         {
+          "title": "🚨 મહાભિયોગ પ્રક્રિયા વિષે રસપ્રદ માહિતી! 😮🫡 #indianpolity #impeachment #president #websankul",
+          "video_id": "X3MB6AXm-Es",
+          "video_url": "https://www.youtube.com/watch?v=X3MB6AXm-Es",
+          "published_at": "2027-01-02T11:30:30+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/X3MB6AXm-Es/hqdefault.jpg",
+          "kind": "youtube"
+        },
+        {
           "title": "ઇતિહાસ મહા મેરેથોન | તમામ સ્પર્ધાત્મક પરીક્ષાઓના PYQ એક જ લેક્ચરમાં | History Maha Marathon",
           "video_id": "AZxyD4C0tr4",
           "video_url": "https://www.youtube.com/watch?v=AZxyD4C0tr4",
@@ -460,24 +468,27 @@
           "published_at": "2027-01-01T07:30:10+00:00",
           "thumbnail": "https://i.ytimg.com/vi/xsLud-ZccZE/hqdefault.jpg",
           "kind": "youtube"
-        },
-        {
-          "title": "🔥🥳 તમારી તૈયારીને બનાવો વધુ મજબૂત WebSankul ના Year End Offer સાથે! 🤩#newyearofffer #discount #offer",
-          "video_id": "sppv5uY9gy8",
-          "video_url": "https://www.youtube.com/watch?v=sppv5uY9gy8",
-          "published_at": "2027-01-01T05:30:34+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/sppv5uY9gy8/hqdefault.jpg",
-          "kind": "youtube"
         }
       ],
       "posts": [],
-      "documents": [],
+      "documents": [
+        {
+          "file_name": "Daily Current Affairs By WebSankul (01-01-2027).pdf",
+          "url": "",
+          "is_pdf": true,
+          "telegram_post": "https://t.me/GPSC_Online_app/63753",
+          "published_at": "2027-01-01T00:00:00+05:30",
+          "video_ids": [
+            "M7BQaRDiDDg"
+          ]
+        }
+      ],
       "status": "ok",
       "counts": {
         "videos": 15,
         "posts": 0,
-        "documents": 0,
-        "pdf_attachments": 0,
+        "documents": 1,
+        "pdf_attachments": 1,
         "pdf_links": 0
       }
     },
