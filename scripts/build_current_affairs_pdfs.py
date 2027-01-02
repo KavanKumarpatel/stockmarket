@@ -434,13 +434,41 @@ def source_slides(docs: list[dict]) -> list[str]:
         """)
     return pages
 
+def category_section_slide(category: str, sections: list[dict], index: int, total: int) -> str:
+    titles = "".join(
+        f'<div class="overview-item"><b>{esc(section.get("title", ""))}</b>'
+        f'<small>{esc(section.get("priority", "IMPORTANT"))} · {esc(str(section.get("event_date", ""))[:10])}</small></div>'
+        for section in sections[:6]
+    )
+    return f"""
+    <section class="slide">
+      {header("MONTHLY SUBJECT INDEX", f"SECTION {index:02d} / {total:02d}")}
+      <h1>{esc(category_label({"category": category}))}</h1>
+      <p class="muted">આ વિભાગમાં {len(sections)} પરીક્ષાલક્ષી વિષયનો સમાવેશ થાય છે. પહેલાં સંદર્ભ વાંચો, પછી તથ્યો અને MCQથી પુનરાવર્તન કરો.</p>
+      <div class="overview-grid">{titles}</div>
+    </section>
+    """
+
 def document_html(docs: list[dict], title: str, subtitle: str) -> tuple[str, int]:
     slides = [cover_slide(docs, title, subtitle)]
     slides.extend(overview_slides(docs))
     for doc in docs:
         sections = doc.get("sections", [])
-        for index, section in enumerate(sections, 1):
-            slides.append(topic_slide(section, doc, index, len(sections)))
+        if doc.get("_kind") == "monthly":
+            order = ["Gujarat", "National", "Schemes", "Economy", "International", "Defence", "Science", "Environment", "Sports", "Awards", "Misc"]
+            groups: dict[str, list[dict]] = {}
+            for section in sections:
+                groups.setdefault(section.get("category", "Misc"), []).append(section)
+            category_names = [name for name in order if name in groups] + [name for name in groups if name not in order]
+            topic_number = 0
+            for category_number, category in enumerate(category_names, 1):
+                slides.append(category_section_slide(category, groups[category], category_number, len(category_names)))
+                for section in groups[category]:
+                    topic_number += 1
+                    slides.append(topic_slide(section, doc, topic_number, len(sections)))
+        else:
+            for index, section in enumerate(sections, 1):
+                slides.append(topic_slide(section, doc, index, len(sections)))
         mcqs = doc.get("mcqs", [])
         if mcqs:
             for index, item in enumerate(mcqs, 1):
