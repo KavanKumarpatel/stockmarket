@@ -39,7 +39,7 @@ def yt_entries(src):
  except Exception as exc:
   return []
 def telegram_entries(src):
- url=f"https://t.me/s/{src['telegram']}?limit=40"
+ url=f"https://t.me/s/{src['telegram']}"
  try:
   soup=BeautifulSoup(get(url),"html.parser"); items=[]
   for node in soup.select(".tgme_widget_message_wrap"):
