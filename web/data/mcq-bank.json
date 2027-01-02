@@ -14,7 +14,8 @@
       "answer": "C",
       "explanation": "2 જાન્યુઆરી 2027ના રોજ 21મા રોજગાર મેળામાં 71,000થી વધુ નિમણૂક પત્રોનું વિતરણ થયું હતું.",
       "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358473&reg=48&lang=2",
-      "source_label": "મૂળ સ્રોત સાથે"
+      "source_label": "મૂળ સ્રોત સાથે",
+      "event_date": null
     },
     {
       "id": "2027-01-02-mcq-02",
@@ -29,7 +30,8 @@
       "answer": "B",
       "explanation": "PM-VBRYનું અમલીકરણ શ્રમ અને રોજગાર મંત્રાલય હેઠળ Employees' Provident Fund Organisation (EPFO) દ્વારા થાય છે.",
       "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357842&lang=2&reg=48",
-      "source_label": "મૂળ સ્રોત સાથે"
+      "source_label": "મૂળ સ્રોત સાથે",
+      "event_date": null
     },
     {
       "id": "2027-01-02-mcq-03",
@@ -44,7 +46,8 @@
       "answer": "B",
       "explanation": "EDF ટેક્નોલોજી ફ્લોરાઇડથી પ્રદૂષિત પાણીમાં રહેલા વધારાના ફ્લોરાઇડને ઇલેક્ટ્રોકેમિકલ પ્રક્રિયા દ્વારા ઘટાડે છે.",
       "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358239&lang=2&reg=48",
-      "source_label": "મૂળ સ્રોત સાથે"
+      "source_label": "મૂળ સ્રોત સાથે",
+      "event_date": null
     },
     {
       "id": "2027-01-02-mcq-04",
@@ -59,7 +62,8 @@
       "answer": "C",
       "explanation": "PIBના 2 જાન્યુઆરી 2027ના અહેવાલ મુજબ DRDOએ 1 જાન્યુઆરી 2027ના રોજ 69મો સ્થાપના દિવસ ઉજવ્યો.",
       "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358435&reg=48&lang=2",
-      "source_label": "મૂળ સ્રોત સાથે"
+      "source_label": "મૂળ સ્રોત સાથે",
+      "event_date": null
     },
     {
       "id": "2027-01-02-mcq-05",
@@ -74,7 +78,8 @@
       "answer": "B",
       "explanation": "IS 20256:2026નું શીર્ષક School Shoes for Boys and Girls – Specification છે.",
       "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358469&reg=48&lang=2",
-      "source_label": "મૂળ સ્રોત સાથે"
+      "source_label": "મૂળ સ્રોત સાથે",
+      "event_date": null
     },
     {
       "id": "2027-01-02-mcq-06",
@@ -89,7 +94,8 @@
       "answer": "C",
       "explanation": "PIB Backgrounder મુજબ નવા નાગરિક ઉડ્ડયન નિયમો 1 જાન્યુઆરી 2027થી અમલમાં આવ્યા.",
       "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2332687&lang=2&reg=48",
-      "source_label": "મૂળ સ્રોત સાથે"
+      "source_label": "મૂળ સ્રોત સાથે",
+      "event_date": null
     },
     {
       "id": "2027-01-02-mcq-07",
@@ -104,7 +110,408 @@
       "answer": "C",
       "explanation": "29 ડિસેમ્બર 2026ની Gujarat High Court સૂચના હેઠળ કુલ 59 Special Exclusive NDPS Courts સૂચિત કરવામાં આવી; તેમાં 37 અદાલતો માત્ર NDPS કેસ સાંભળશે.",
       "source_url": "https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/NOTIFICATIONNo.A.2403_2026%5B40%5D%20dated%2029122026.pdf",
-      "source_label": "મૂળ સ્રોત સાથે"
+      "source_label": "મૂળ સ્રોત સાથે",
+      "event_date": null
+    },
+    {
+      "id": "2026-01-26-2026-W05-mcq-1",
+      "topic": "International Economy · India-EU FTA",
+      "question": "India–EU FTAની વાટાઘાટો પૂર્ણ થયાની જાહેરાત કયા દિવસે કરવામાં આવી?",
+      "options": {
+        "A": "15 જાન્યુઆરી 2026",
+        "B": "22 જાન્યુઆરી 2026",
+        "C": "26 જાન્યુઆરી 2026",
+        "D": "27 જાન્યુઆરી 2026"
+      },
+      "answer": "D",
+      "explanation": "PIB factsheet મુજબ 27 જાન્યુઆરી 2026ના રોજ 16મા India–EU Summit સમયે જાહેરાત કરવામાં આવી.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219146&lang=1&reg=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": "2026-01-27"
+    },
+    {
+      "id": "2026-01-26-2026-W05-mcq-2",
+      "topic": "International Economy · FTA",
+      "question": "ભારત-EU FTA માટે સંયુક્ત બજારનું PIB factsheetમાં અંદાજિત મૂલ્ય કેટલું દર્શાવ્યું?",
+      "options": {
+        "A": "USD 5 trillion",
+        "B": "USD 12 trillion",
+        "C": "USD 24 trillion",
+        "D": "USD 50 trillion"
+      },
+      "answer": "C",
+      "explanation": "PIB મુજબ ભારત અને EUનું સંયુક્ત બજાર USD 24 trillionથી વધુ અને આશરે 2 અબજ લોકોનું છે.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219146&lang=1&reg=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": "2026-01-27"
+    },
+    {
+      "id": "2026-01-26-2026-W05-mcq-3",
+      "topic": "International Economy · Market Access",
+      "question": "India–EU FTA હેઠળ ભારતના export trade valueના કેટલા ટકાથી વધુ ભાગ માટે market accessની વાત PIBએ કરી?",
+      "options": {
+        "A": "70%",
+        "B": "85%",
+        "C": "95%",
+        "D": "99%"
+      },
+      "answer": "D",
+      "explanation": "PIB factsheetમાં ભારતના export trade valueના 99%થી વધુ ભાગ માટે market accessનો ઉલ્લેખ છે.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219146&lang=1&reg=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": "2026-01-27"
+    },
+    {
+      "id": "2026-01-26-2026-W05-mcq-4",
+      "topic": "International Economy · Safeguards",
+      "question": "PIB factsheet મુજબ ભારતે કયા સંવેદનશીલ ક્ષેત્રને market accessમાંથી સુરક્ષિત રાખ્યું?",
+      "options": {
+        "A": "ટેક્સટાઇલ અને footwear",
+        "B": "કૃષિ અને dairy",
+        "C": "IT services",
+        "D": "રત્ન અને આભૂષણ"
+      },
+      "answer": "B",
+      "explanation": "જાહેરાતમાં sensitive agricultural products અને dairy sectorને market access ન આપવાનો ઉલ્લેખ છે.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219065&lang=1&reg=3&v=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": "2026-01-27"
+    },
+    {
+      "id": "2026-01-26-2026-W05-mcq-5",
+      "topic": "International Economy · Trade Data",
+      "question": "2024-25માં ભારત-EU merchandise tradeનું અંદાજિત મૂલ્ય કેટલું હતું?",
+      "options": {
+        "A": "USD 50 billion",
+        "B": "USD 83.10 billion",
+        "C": "USD 136.54 billion",
+        "D": "USD 209 billion"
+      },
+      "answer": "C",
+      "explanation": "PIB factsheet મુજબ merchandise trade USD 136.54 billion હતું; services trade 2024માં USD 83.10 billion અલગ આંકડો છે.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219146&lang=1&reg=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": "2026-01-27"
+    },
+    {
+      "id": "2026-01-19-2026-W04-mcq-1",
+      "topic": "GSSSB CCE Rules · Notification",
+      "question": "Gujarat CCE Rules, 2026 કઈ તારીખના Gujarat Government Gazetteમાં પ્રકાશિત થયા?",
+      "options": {
+        "A": "1 જાન્યુઆરી 2026",
+        "B": "22 જાન્યુઆરી 2026",
+        "C": "26 જાન્યુઆરી 2026",
+        "D": "1 ફેબ્રુઆરી 2026"
+      },
+      "answer": "B",
+      "explanation": "Gujarat Government Gazette (Extraordinary), Part IV-Aમાં 22 જાન્યુઆરી 2026ના રોજ નિયમો પ્રકાશિત થયા.",
+      "source_url": "https://examconnect.in/wp-content/uploads/2026/01/gsssb-cce-syllabus-2026-and-rules.pdf",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": "2026-01-22"
+    },
+    {
+      "id": "2026-01-19-2026-W04-mcq-2",
+      "topic": "GSSSB CCE Rules · Legal",
+      "question": "CCE Rules, 2026 કયા બંધારણીય પ્રાવધાન હેઠળ જાહેર કરવામાં આવ્યા?",
+      "options": {
+        "A": "Article 14",
+        "B": "Article 21",
+        "C": "Article 309",
+        "D": "Article 324"
+      },
+      "answer": "C",
+      "explanation": "Gazetteના નિયમોની શરૂઆતમાં Article 309ના proviso હેઠળ ગુજરાતના રાજ્યપાલ દ્વારા નિયમો બનાવ્યાનો ઉલ્લેખ છે.",
+      "source_url": "https://examconnect.in/wp-content/uploads/2026/01/gsssb-cce-syllabus-2026-and-rules.pdf",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": "2026-01-22"
+    },
+    {
+      "id": "2026-01-19-2026-W04-mcq-3",
+      "topic": "GSSSB Prelims · Exam Pattern",
+      "question": "CCE common preliminary examinationમાં General Awareness & Current Affairs માટે કેટલા ગુણ છે?",
+      "options": {
+        "A": "15",
+        "B": "20",
+        "C": "30",
+        "D": "60"
+      },
+      "answer": "C",
+      "explanation": "Appendix-F મુજબ General Awareness & Current Affairs માટે 30/150 ગુણ ફાળવાયા છે.",
+      "source_url": "https://examconnect.in/wp-content/uploads/2026/01/gsssb-cce-syllabus-2026-and-rules.pdf",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": "2026-01-22"
+    },
+    {
+      "id": "2026-01-19-2026-W04-mcq-4",
+      "topic": "GSSSB Group-B Mains · Exam Pattern",
+      "question": "Group-B Mainsમાં Current Affairs અને Government Schemes માટે મળીને કેટલા ગુણ છે?",
+      "options": {
+        "A": "30",
+        "B": "40",
+        "C": "50",
+        "D": "60"
+      },
+      "answer": "D",
+      "explanation": "Appendix-Gમાં Current Affairs 30 અને Government Schemes 30 ગુણ છે—કુલ 60/200.",
+      "source_url": "https://examconnect.in/wp-content/uploads/2026/01/gsssb-cce-syllabus-2026-and-rules.pdf",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": "2026-01-22"
+    },
+    {
+      "id": "2026-01-19-2026-W04-mcq-5",
+      "topic": "GSSSB Group-A Mains · Exam Pattern",
+      "question": "Group-A Mainsમાં General Studies paper કેટલા ગુણનો છે?",
+      "options": {
+        "A": "100",
+        "B": "120",
+        "C": "150",
+        "D": "200"
+      },
+      "answer": "C",
+      "explanation": "Appendix-G મુજબ Group-A Mainsમાં Gujarati 100, English 100 અને General Studies 150—કુલ 350 ગુણ.",
+      "source_url": "https://examconnect.in/wp-content/uploads/2026/01/gsssb-cce-syllabus-2026-and-rules.pdf",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": "2026-01-22"
+    },
+    {
+      "id": "2026-01-19-2026-W04-mcq-6",
+      "topic": "GSSSB Prelims · Negative Marking",
+      "question": "CCE Rules 2026 મુજબ ખોટા જવાબ માટે કેટલું negative marking છે?",
+      "options": {
+        "A": "0.10",
+        "B": "0.20",
+        "C": "0.25",
+        "D": "0.50"
+      },
+      "answer": "C",
+      "explanation": "Gazette મુજબ incorrect answer માટે 0.25 negative mark છે. 'Not attempted' option પસંદ કરવાથી negative mark નહીં મળે.",
+      "source_url": "https://examconnect.in/wp-content/uploads/2026/01/gsssb-cce-syllabus-2026-and-rules.pdf",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": "2026-01-22"
+    },
+    {
+      "id": "2026-01-12-2026-W03-mcq-1",
+      "topic": "International Relations · India-Germany",
+      "question": "Friedrich Merzએ ભારતની સત્તાવાર મુલાકાત કઈ તારીખે લીધી?",
+      "options": {
+        "A": "5–6 જાન્યુઆરી 2026",
+        "B": "9–10 જાન્યુઆરી 2026",
+        "C": "12–13 જાન્યુઆરી 2026",
+        "D": "26–27 જાન્યુઆરી 2026"
+      },
+      "answer": "C",
+      "explanation": "PIBના joint statement મુજબ જર્મન ચાન્સેલરની સત્તાવાર મુલાકાત 12–13 જાન્યુઆરી 2026 હતી.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2213744&lang=1&reg=1",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": "2026-01-12"
+    },
+    {
+      "id": "2026-01-12-2026-W03-mcq-2",
+      "topic": "International Relations · Leaders",
+      "question": "Friedrich Merz કયા દેશના Federal Chancellor છે?",
+      "options": {
+        "A": "France",
+        "B": "Germany",
+        "C": "Austria",
+        "D": "Netherlands"
+      },
+      "answer": "B",
+      "explanation": "Friedrich Merz Federal Republic of Germanyના Federal Chancellor છે.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2213744&lang=1&reg=1",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": "2026-01-12"
+    },
+    {
+      "id": "2026-01-12-2026-W03-mcq-3",
+      "topic": "International Relations · Strategic Partnership",
+      "question": "2026માં ભારત અને જર્મની વચ્ચે કેટલા વર્ષના રાજદ્વારી સંબંધોની ઉજવણીનો ઉલ્લેખ થયો?",
+      "options": {
+        "A": "50 વર્ષ",
+        "B": "60 વર્ષ",
+        "C": "70 વર્ષ",
+        "D": "75 વર્ષ"
+      },
+      "answer": "D",
+      "explanation": "PIB joint statement મુજબ 2026માં ભારત-જર્મની રાજદ્વારી સંબંધોના 75 વર્ષ મનાવવામાં આવ્યા.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2213744&lang=1&reg=1",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": "2026-01-12"
+    },
+    {
+      "id": "2026-01-12-2026-W03-mcq-4",
+      "topic": "International Relations · Business",
+      "question": "જર્મન ચાન્સેલર Merzની મુલાકાત દરમિયાન કેટલા જર્મન CEOs અને ઉદ્યોગ નેતાઓના પ્રતિનિધિમંડળનો ઉલ્લેખ થયો?",
+      "options": {
+        "A": "12",
+        "B": "23",
+        "C": "25",
+        "D": "75"
+      },
+      "answer": "B",
+      "explanation": "PIB joint statementમાં ઉચ્ચસ્તરીય પ્રતિનિધિમંડળમાં 23 જર્મન CEOs અને ઉદ્યોગ નેતાઓનો ઉલ્લેખ છે.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2213744&lang=1&reg=1",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": "2026-01-12"
+    },
+    {
+      "id": "2026-01-12-2026-W03-mcq-5",
+      "topic": "International Relations · Location",
+      "question": "PM નરેન્દ્ર મોદી અને Chancellor Merz વચ્ચે 12 જાન્યુઆરી 2026ની મુખ્ય bilateral talks કયા શહેરમાં થઈ?",
+      "options": {
+        "A": "New Delhi",
+        "B": "Mumbai",
+        "C": "Ahmedabad",
+        "D": "Bengaluru"
+      },
+      "answer": "C",
+      "explanation": "PMO/PIB મુજબ બંને નેતાઓએ અમદાવાદમાં 12 જાન્યુઆરીએ ચર્ચા કરી; સાબરમતી આશ્રમ અને Kite Festivalમાં પણ ભાગ લીધો.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2213744&lang=1&reg=1",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": "2026-01-12"
+    },
+    {
+      "id": "2026-01-05-2026-W02-mcq-1",
+      "topic": "Gujarat Culture · Somnath",
+      "question": "સોમનાથ સ્વાભિમાન પર્વ (8–11 જાન્યુઆરી 2026)ના બે મુખ્ય ઐતિહાસિક milestone કયા હતા?",
+      "options": {
+        "A": "500 વર્ષ અને 50 વર્ષ",
+        "B": "1,000 વર્ષ અને 75 વર્ષ",
+        "C": "750 વર્ષ અને 100 વર્ષ",
+        "D": "1,200 વર્ષ અને 60 વર્ષ"
+      },
+      "answer": "B",
+      "explanation": "પર્વ 1026ના પ્રથમ નોંધાયેલા આક્રમણના 1,000 વર્ષ અને 11 મે 1951ના પુનઃઉદ્ઘાટનના 75 વર્ષને યાદ કરતો હતો.",
+      "source_url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=156890&lang=1&reg=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": "2026-01-08"
+    },
+    {
+      "id": "2026-01-05-2026-W02-mcq-2",
+      "topic": "Gujarat Culture · Somnath",
+      "question": "સોમનાથનું પુનઃસ્થાપિત વર્તમાન મંદિર ભક્તો માટે કઈ તારીખે ફરી ખૂલ્યું હતું?",
+      "options": {
+        "A": "15 ઑગસ્ટ 1947",
+        "B": "26 જાન્યુઆરી 1950",
+        "C": "11 મે 1951",
+        "D": "1 મે 1960"
+      },
+      "answer": "C",
+      "explanation": "PIB backgrounder મુજબ વર્તમાન પુનઃસ્થાપિત મંદિર 11 મે 1951ના રોજ ભક્તો માટે ફરી ખૂલ્યું હતું.",
+      "source_url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=156890&lang=1&reg=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": "2026-01-08"
+    },
+    {
+      "id": "2026-01-05-2026-W02-mcq-3",
+      "topic": "Gujarat Economy · Vibrant Gujarat",
+      "question": "કચ્છ-સૌરાષ્ટ્ર Vibrant Gujarat Regional Conference 2026 કેટલા જિલ્લાઓને આવરી લેતી હતી?",
+      "options": {
+        "A": "8",
+        "B": "10",
+        "C": "12",
+        "D": "14"
+      },
+      "answer": "C",
+      "explanation": "PIB release મુજબ આ પરિષદ કચ્છ અને સૌરાષ્ટ્રના 12 જિલ્લાઓ માટે હતી.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2212755&lang=1&reg=1",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": "2026-01-11"
+    },
+    {
+      "id": "2026-01-05-2026-W02-mcq-4",
+      "topic": "Gujarat Economy · GIDC",
+      "question": "રાજકોટની Regional Conference દરમિયાન કેટલી greenfield smart GIDC estates વિકસાવવાની જાહેરાત કરવામાં આવી?",
+      "options": {
+        "A": "4",
+        "B": "8",
+        "C": "12",
+        "D": "14"
+      },
+      "answer": "D",
+      "explanation": "PIB મુજબ 14 greenfield smart GIDC estatesની જાહેરાત કરવામાં આવી હતી.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2212755&lang=1&reg=1",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": "2026-01-11"
+    },
+    {
+      "id": "2026-01-05-2026-W02-mcq-5",
+      "topic": "Gujarat Infrastructure · Metro",
+      "question": "અમદાવાદ મેટ્રો ફેઝ-2ના 11 જાન્યુઆરી 2026એ શરૂ થયેલા બાકી stretchના endpoints કયા હતા?",
+      "options": {
+        "A": "Vastral–Thaltej",
+        "B": "Sector 10A–Mahatma Mandir",
+        "C": "Kalupur–GIFT City",
+        "D": "Motera–Ahmedabad Airport"
+      },
+      "answer": "B",
+      "explanation": "PIBમાં remaining stretch Sector 10Aથી Mahatma Mandir સુધીનો દર્શાવ્યો છે.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2213509&lang=1&reg=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": "2026-01-11"
+    },
+    {
+      "id": "2026-01-01-2026-W01-mcq-1",
+      "topic": "Defence · DRDO",
+      "question": "DRDOએ 1 જાન્યુઆરી 2026ના રોજ કેટલામો સ્થાપના દિવસ ઉજવ્યો?",
+      "options": {
+        "A": "66મો",
+        "B": "67મો",
+        "C": "68મો",
+        "D": "69મો"
+      },
+      "answer": "C",
+      "explanation": "PIBના 1 જાન્યુઆરી 2026ના પ્રકાશન મુજબ DRDOએ 68મો Foundation Day ઉજવ્યો.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210663&lang=1&reg=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": "2026-01-01"
+    },
+    {
+      "id": "2026-01-01-2026-W01-mcq-2",
+      "topic": "Defence · Procurement",
+      "question": "2025માં DRDO દ્વારા વિકસિત સિસ્ટમ્સના induction માટે કેટલા AoN આપવામાં આવ્યા હતા?",
+      "options": {
+        "A": "11",
+        "B": "22",
+        "C": "68",
+        "D": "75"
+      },
+      "answer": "B",
+      "explanation": "Defence Acquisition Council અને Services Procurement Board દ્વારા કુલ 22 Acceptance of Necessity આપવામાં આવી હતી.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210663&lang=1&reg=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": "2026-01-01"
+    },
+    {
+      "id": "2026-01-01-2026-W01-mcq-3",
+      "topic": "Defence · Procurement",
+      "question": "DRDO systems માટે 22 AoN હેઠળ કેટલું અંદાજિત મૂલ્ય દર્શાવવામાં આવ્યું?",
+      "options": {
+        "A": "₹26,000 કરોડ",
+        "B": "₹75,000 કરોડ",
+        "C": "₹1.10 લાખ કરોડ",
+        "D": "₹1.30 લાખ કરોડ"
+      },
+      "answer": "D",
+      "explanation": "PIB મુજબ અંદાજિત મૂલ્ય ₹1.30 લાખ કરોડ હતું. આ AoN હેઠળની સિસ્ટમ્સનું મૂલ્ય છે, કરારનું મૂલ્ય નહીં.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210663&lang=1&reg=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": "2026-01-01"
+    },
+    {
+      "id": "2026-01-01-2026-W01-mcq-4",
+      "topic": "Defence · Terminology",
+      "question": "AoN (Acceptance of Necessity)નો યોગ્ય અર્થ કયો છે?",
+      "options": {
+        "A": "અંતિમ delivery certificate",
+        "B": "જરૂરીયાત સ્વીકારવાની procurement મંજૂરી",
+        "C": "ઉત્પાદન પર GST મુક્તિ",
+        "D": "સૈન્ય અભ્યાસની મંજૂરી"
+      },
+      "answer": "B",
+      "explanation": "AoN procurement પ્રક્રિયામાં જરૂરીયાત સ્વીકારવાનો નિર્ણય છે; તેને signed purchase contract કે delivery સમાન માનવું નહીં.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210663&lang=1&reg=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": "2026-01-01"
     }
   ]
 }

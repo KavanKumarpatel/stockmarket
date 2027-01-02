@@ -1,15 +1,125 @@
 {
-  "updated_at": "2027-01-02T15:34:02.856588+05:30",
+  "updated_at": "2027-01-02T15:53:26.397601+05:30",
   "daily": [
     {
       "title": "દૈનિક કરંટ અફેર્સ — 02-01-2027",
       "period": "02-01-2027",
-      "mcq_count": 7,
-      "topic_count": 7,
       "slide_count": 19,
+      "topic_count": 7,
+      "mcq_count": 7,
       "format": "16:9 SLIDE PDF",
-      "url": "./downloads/daily-current-affairs-2027-01-02.pdf"
+      "edition": "daily",
+      "url": "./downloads/daily-current-affairs-2027-01-02.pdf",
+      "period_start": "2027-01-02",
+      "period_end": "2027-01-02",
+      "year": 2027,
+      "month": 1,
+      "sort_key": "2027-01-02"
     }
   ],
-  "weekly": []
+  "weekly": [
+    {
+      "title": "2026-W05 · 26-01-2026 થી 01-02-2026",
+      "period": "26-01-2026 થી 01-02-2026",
+      "slide_count": 10,
+      "topic_count": 1,
+      "mcq_count": 5,
+      "format": "16:9 SLIDE PDF",
+      "edition": "weekly",
+      "url": "./downloads/weekly-current-affairs-2026-W05.pdf",
+      "year": 2026,
+      "month": 1,
+      "month_id": "2026-01",
+      "week_id": "2026-W05",
+      "period_start": "2026-01-26",
+      "period_end": "2026-02-01",
+      "sort_key": "2026-01-26"
+    },
+    {
+      "title": "2026-W04 · 19-01-2026 થી 25-01-2026",
+      "period": "19-01-2026 થી 25-01-2026",
+      "slide_count": 12,
+      "topic_count": 2,
+      "mcq_count": 6,
+      "format": "16:9 SLIDE PDF",
+      "edition": "weekly",
+      "url": "./downloads/weekly-current-affairs-2026-W04.pdf",
+      "year": 2026,
+      "month": 1,
+      "month_id": "2026-01",
+      "week_id": "2026-W04",
+      "period_start": "2026-01-19",
+      "period_end": "2026-01-25",
+      "sort_key": "2026-01-19"
+    },
+    {
+      "title": "2026-W03 · 12-01-2026 થી 18-01-2026",
+      "period": "12-01-2026 થી 18-01-2026",
+      "slide_count": 10,
+      "topic_count": 1,
+      "mcq_count": 5,
+      "format": "16:9 SLIDE PDF",
+      "edition": "weekly",
+      "url": "./downloads/weekly-current-affairs-2026-W03.pdf",
+      "year": 2026,
+      "month": 1,
+      "month_id": "2026-01",
+      "week_id": "2026-W03",
+      "period_start": "2026-01-12",
+      "period_end": "2026-01-18",
+      "sort_key": "2026-01-12"
+    },
+    {
+      "title": "2026-W02 · 05-01-2026 થી 11-01-2026",
+      "period": "05-01-2026 થી 11-01-2026",
+      "slide_count": 12,
+      "topic_count": 3,
+      "mcq_count": 5,
+      "format": "16:9 SLIDE PDF",
+      "edition": "weekly",
+      "url": "./downloads/weekly-current-affairs-2026-W02.pdf",
+      "year": 2026,
+      "month": 1,
+      "month_id": "2026-01",
+      "week_id": "2026-W02",
+      "period_start": "2026-01-05",
+      "period_end": "2026-01-11",
+      "sort_key": "2026-01-05"
+    },
+    {
+      "title": "2026-W01 · 01-01-2026 થી 04-01-2026",
+      "period": "01-01-2026 થી 04-01-2026",
+      "slide_count": 9,
+      "topic_count": 1,
+      "mcq_count": 4,
+      "format": "16:9 SLIDE PDF",
+      "edition": "weekly",
+      "url": "./downloads/weekly-current-affairs-2026-W01.pdf",
+      "year": 2026,
+      "month": 1,
+      "month_id": "2026-01",
+      "week_id": "2026-W01",
+      "period_start": "2026-01-01",
+      "period_end": "2026-01-04",
+      "sort_key": "2026-01-01"
+    }
+  ],
+  "monthly": [
+    {
+      "title": "January 2026 · માસિક રિવિઝન",
+      "period": "01-01-2026 થી 31-01-2026",
+      "slide_count": 41,
+      "topic_count": 8,
+      "mcq_count": 25,
+      "format": "16:9 SLIDE PDF",
+      "edition": "monthly",
+      "url": "./downloads/monthly-current-affairs-2026-01.pdf",
+      "year": 2026,
+      "month": 1,
+      "month_id": "2026-01",
+      "period_start": "2026-01-01",
+      "period_end": "2026-01-31",
+      "sort_key": "2026-01-01"
+    }
+  ]
 }
