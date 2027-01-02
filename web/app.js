@@ -51,6 +51,7 @@
     }
     grid.innerHTML = filtered.map(item => `
       <article class="article-card">
+        ${typeof item.image_url === "string" && item.image_url.startsWith("https://") ? `<img class="article-image" src="${safeText(item.image_url)}" alt="${safeText(item.title)}" loading="lazy">` : ""}
         <div class="article-card-top"><span class="category-tag">${safeText(categoryGujarati[item.category] || item.category || "વર્તમાન પ્રવાહ")}</span><span class="priority-tag">${safeText(item.priority || "IMPORTANT")}</span></div>
         <h3>${safeText(item.title)}</h3>
         <p>${safeText(item.summary)}</p>
