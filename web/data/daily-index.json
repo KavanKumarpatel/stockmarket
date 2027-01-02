@@ -1,4 +1,89 @@
 {
-  "updated_at": "2027-01-02T15:10:15.796592+05:30",
-  "items": []
+  "updated_at": "2027-01-02T15:12:35.594706+05:30",
+  "items": [
+    {
+      "date": "02-01-2027",
+      "category": "Gujarat",
+      "priority": "VERY HIGH",
+      "title": "ગુજરાતમાં 59 Special Exclusive NDPS Courtsની સૂચના",
+      "summary": "ગુજરાત હાઇકોર્ટે 29 ડિસેમ્બર 2026ના રોજ Notification No. A.2403/2026[40] દ્વારા NDPS Act, 1985 હેઠળ 59 Special Exclusive NDPS Courtsને સૂચિત કર્યા. આમાંથી 37 અદાલતોને NDPS સિવાયના અન્ય કેસ ફાળવવાના નથી; બાકીની 22 અદાલતોને અન્ય કેસ પણ સોંપી શકાય છે. PTIના અહેવાલ મુજબ આ અદાલતો 1 જાન્યુઆરી 2027થી કાર્યરત થવાની હતી.",
+      "url": "https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/NOTIFICATIONNo.A.2403_2026%5B40%5D%20dated%2029122026.pdf",
+      "image_url": null,
+      "event_date": "29-12-2026 (હાઇકોર્ટની સૂચના); કાર્યરત થવાની જાણ કરાયેલી તારીખ 01-01-2027",
+      "published_at": "2026-12-29",
+      "id": "2027-01-02-1"
+    },
+    {
+      "date": "02-01-2027",
+      "category": "National",
+      "priority": "VERY HIGH",
+      "title": "21મો રોજગાર મેળો: 71,000થી વધુ નિમણૂક પત્રોનું વિતરણ",
+      "summary": "2 જાન્યુઆરી 2027ના રોજ 21મા રોજગાર મેળા અંતર્ગત વડાપ્રધાન નરેન્દ્ર મોદીએ વિવિધ કેન્દ્રીય સરકારી વિભાગો અને સંસ્થાઓમાં નવા નિયુક્ત યુવાનોને 71,000થી વધુ નિમણૂક પત્રોનું વિતરણ કર્યું. આ કાર્યક્રમ સાથે પ્રધાનમંત્રી વિકસિત ભારત રોજગાર યોજના (PM-VBRY) હેઠળ આશરે ₹3,900 કરોડના પ્રોત્સાહનો પણ જાહેર કરવામાં આવ્યા.",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357842&lang=2&reg=48",
+      "image_url": null,
+      "event_date": "2027-01-02",
+      "published_at": "2026-12-31T18:49:00+05:30",
+      "id": "2027-01-02-2"
+    },
+    {
+      "date": "02-01-2027",
+      "category": "Schemes",
+      "priority": "VERY HIGH",
+      "title": "પ્રધાનમંત્રી વિકસિત ભારત રોજગાર યોજના (PM-VBRY)",
+      "summary": "PM-VBRYનો હેતુ પ્રથમ વખત ઔપચારિક રોજગારમાં જોડાતા કર્મચારીઓ અને વધારાની ભરતી કરતા નોકરીદાતાઓને પ્રોત્સાહન આપવાનો છે. આ યોજના શ્રમ અને રોજગાર મંત્રાલય હેઠળ EPFO દ્વારા અમલમાં મૂકવામાં આવે છે.",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357842&lang=2&reg=48",
+      "image_url": null,
+      "event_date": "સતત અમલીકરણ: 1 ઑગસ્ટ 2025થી 31 જુલાઈ 2027 સુધી રોજગાર માટે લાગુ",
+      "published_at": "2026-12-31T18:49:00+05:30",
+      "id": "2027-01-02-3"
+    },
+    {
+      "date": "02-01-2027",
+      "category": "Science",
+      "priority": "HIGH",
+      "title": "CSIR-NEERIની સૌર ઊર્જા આધારિત પાણી શુદ્ધિકરણ ટેક્નોલોજી",
+      "summary": "CSIR-NEERI અને નાગપુર જિલ્લા પરિષદે મહારાષ્ટ્રના નાગપુર જિલ્લાના ગુન્ધારી પાંડે ગામમાં સૌર ઊર્જા આધારિત Electrolytic Defluoridation (EDF) પ્લાન્ટ સ્થાપવા માટે MoA કર્યું. આ ટેક્નોલોજી ફ્લોરાઇડથી પ્રદૂષિત ભૂગર્ભજળમાં રહેલા વધારાના ફ્લોરાઇડને ઘટાડવા માટે વિકસાવવામાં આવી છે.",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358239&lang=2&reg=48",
+      "image_url": "https://static.pib.gov.in/WriteReadData/userfiles/image/2027/jan/WhatsAppImage2027-01-01at5.17.57PM_20270101173014_cb0b57.jpeg",
+      "event_date": "2027-01-01",
+      "published_at": "2027-01-01T17:27:00+05:30",
+      "id": "2027-01-02-4"
+    },
+    {
+      "date": "02-01-2027",
+      "category": "Defence",
+      "priority": "HIGH",
+      "title": "DRDOનો 69મો સ્થાપના દિવસ",
+      "summary": "Defence Research and Development Organisation (DRDO)એ 1 જાન્યુઆરી 2027ના રોજ પોતાનો 69મો સ્થાપના દિવસ ઉજવ્યો. 2026 દરમિયાન DRDOએ 2,000થી વધુ ઉદ્યોગોને 2,464થી વધુ Technology Transfers (ToTs) આપ્યા હોવાનું PIBના અહેવાલમાં જણાવાયું.",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358435&reg=48&lang=2",
+      "image_url": null,
+      "event_date": "2027-01-01",
+      "published_at": "2027-01-02T12:37:00+05:30",
+      "id": "2027-01-02-5"
+    },
+    {
+      "date": "02-01-2027",
+      "category": "Science",
+      "priority": "HIGH",
+      "title": "BISનો શાળાના જૂતાં માટે પ્રથમ ભારતીય ધોરણ",
+      "summary": "Bureau of Indian Standards (BIS)એ IS 20256:2026 — School Shoes for Boys and Girls Specification પ્રકાશિત કર્યું છે. આ ધોરણ શાળાના જૂતાં માટે ગુણવત્તા, ટકાઉપણું, પકડ, પાણી સામે પ્રતિકાર અને રાસાયણિક સલામતી માટે માપદંડ આપે છે.",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358469&reg=48&lang=2",
+      "image_url": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/nov/image003_20261104181320_2d157b.jpg",
+      "event_date": "2026-12 (ધોરણ પ્રકાશિત); PIB અહેવાલ 2 જાન્યુઆરી 2027",
+      "published_at": "2027-01-02T14:16:00+05:30",
+      "id": "2027-01-02-6"
+    },
+    {
+      "date": "02-01-2027",
+      "category": "National",
+      "priority": "HIGH",
+      "title": "ભારતીય વાયુયાન નિયમ, 2026 અમલમાં",
+      "summary": "Bharatiya Vayuyan Niyam, 2026 1 જાન્યુઆરી 2027થી અમલમાં આવ્યા. આ નિયમો Aircraft Rules, 1937 અને Aircraft Rules, 1920ના Part IXનું સ્થાન લે છે. તેમાં વિમાન નોંધણી, Airworthiness, કર્મચારી લાઇસન્સ, એરોડ્રોમ કામગીરી અને હવાઈ નેવિગેશન સેવાઓ આવરી લેવાઈ છે.",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2332687&lang=2&reg=48",
+      "image_url": null,
+      "event_date": "2027-01-01",
+      "published_at": "2026-11-04T18:11:00+05:30",
+      "id": "2027-01-02-7"
+    }
+  ]
 }

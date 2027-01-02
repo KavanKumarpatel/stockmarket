@@ -2,19 +2,109 @@
   "updated_at": "2027-01-02",
   "items": [
     {
-      "id": "gsssb-cce-468-prelims-current-affairs-marks",
-      "topic": "GSSSB CCE • EXAM PATTERN",
-      "question": "GSSSB CCE પ્રાથમિક પરીક્ષામાં General Awareness અને Current Affairs માટે કેટલા ગુણ ફાળવવામાં આવ્યા છે?",
+      "id": "2027-01-02-mcq-01",
+      "topic": "Rozgar Mela • Employment",
+      "question": "2 જાન્યુઆરી 2027ના રોજ કયો રોજગાર મેળો યોજાયો હતો?",
       "options": {
-        "A": "15 ગુણ",
-        "B": "20 ગુણ",
-        "C": "30 ગુણ",
-        "D": "60 ગુણ"
+        "A": "19મો",
+        "B": "20મો",
+        "C": "21મો",
+        "D": "22મો"
       },
       "answer": "C",
-      "explanation": "જાહેરાત ક્રમાંક 468/2026-27 ના પરીક્ષા પેટર્ન મુજબ General Awareness and Current Affairs માટે 30 ગુણ ફાળવવામાં આવ્યા છે.",
-      "source_url": "https://ojas.gujarat.gov.in/ojas1/AdvtDetailFiles/GSSSB_202627_468.pdf",
-      "source_label": "સ્રોત: GSSSB Advertisement 468/2026-27"
+      "explanation": "2 જાન્યુઆરી 2027ના રોજ 21મા રોજગાર મેળામાં 71,000થી વધુ નિમણૂક પત્રોનું વિતરણ થયું હતું.",
+      "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358473&reg=48&lang=2",
+      "source_label": "મૂળ સ્રોત સાથે"
+    },
+    {
+      "id": "2027-01-02-mcq-02",
+      "topic": "PM-VBRY • Government Scheme",
+      "question": "પ્રધાનમંત્રી વિકસિત ભારત રોજગાર યોજના (PM-VBRY) કઈ સંસ્થા દ્વારા અમલમાં મૂકવામાં આવે છે?",
+      "options": {
+        "A": "NITI Aayog",
+        "B": "EPFO",
+        "C": "SIDBI",
+        "D": "NABARD"
+      },
+      "answer": "B",
+      "explanation": "PM-VBRYનું અમલીકરણ શ્રમ અને રોજગાર મંત્રાલય હેઠળ Employees' Provident Fund Organisation (EPFO) દ્વારા થાય છે.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357842&lang=2&reg=48",
+      "source_label": "મૂળ સ્રોત સાથે"
+    },
+    {
+      "id": "2027-01-02-mcq-03",
+      "topic": "Science • Water Treatment",
+      "question": "CSIR-NEERIની Electrolytic Defluoridation (EDF) ટેક્નોલોજી ભૂગર્ભજળમાંથી કયા તત્ત્વનું વધારાનું પ્રમાણ ઘટાડે છે?",
+      "options": {
+        "A": "આર્સેનિક",
+        "B": "ફ્લોરાઇડ",
+        "C": "લોખંડ",
+        "D": "નાઇટ્રેટ"
+      },
+      "answer": "B",
+      "explanation": "EDF ટેક્નોલોજી ફ્લોરાઇડથી પ્રદૂષિત પાણીમાં રહેલા વધારાના ફ્લોરાઇડને ઇલેક્ટ્રોકેમિકલ પ્રક્રિયા દ્વારા ઘટાડે છે.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358239&lang=2&reg=48",
+      "source_label": "મૂળ સ્રોત સાથે"
+    },
+    {
+      "id": "2027-01-02-mcq-04",
+      "topic": "Defence • DRDO",
+      "question": "DRDOએ 1 જાન્યુઆરી 2027ના રોજ કેટલામો સ્થાપના દિવસ ઉજવ્યો?",
+      "options": {
+        "A": "67મો",
+        "B": "68મો",
+        "C": "69મો",
+        "D": "70મો"
+      },
+      "answer": "C",
+      "explanation": "PIBના 2 જાન્યુઆરી 2027ના અહેવાલ મુજબ DRDOએ 1 જાન્યુઆરી 2027ના રોજ 69મો સ્થાપના દિવસ ઉજવ્યો.",
+      "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358435&reg=48&lang=2",
+      "source_label": "મૂળ સ્રોત સાથે"
+    },
+    {
+      "id": "2027-01-02-mcq-05",
+      "topic": "BIS • Indian Standards",
+      "question": "IS 20256:2026 કયા ઉત્પાદન માટેનું ભારતીય ધોરણ છે?",
+      "options": {
+        "A": "બાળકોની સાયકલ",
+        "B": "શાળાના જૂતાં",
+        "C": "હેલ્મેટ",
+        "D": "સ્કૂલ બેગ"
+      },
+      "answer": "B",
+      "explanation": "IS 20256:2026નું શીર્ષક School Shoes for Boys and Girls – Specification છે.",
+      "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358469&reg=48&lang=2",
+      "source_label": "મૂળ સ્રોત સાથે"
+    },
+    {
+      "id": "2027-01-02-mcq-06",
+      "topic": "Civil Aviation • Rules",
+      "question": "Bharatiya Vayuyan Niyam, 2026 કઈ તારીખથી અમલમાં આવ્યા?",
+      "options": {
+        "A": "1 જાન્યુઆરી 2026",
+        "B": "15 ઑગસ્ટ 2026",
+        "C": "1 જાન્યુઆરી 2027",
+        "D": "26 જાન્યુઆરી 2027"
+      },
+      "answer": "C",
+      "explanation": "PIB Backgrounder મુજબ નવા નાગરિક ઉડ્ડયન નિયમો 1 જાન્યુઆરી 2027થી અમલમાં આવ્યા.",
+      "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2332687&lang=2&reg=48",
+      "source_label": "મૂળ સ્રોત સાથે"
+    },
+    {
+      "id": "2027-01-02-mcq-07",
+      "topic": "Gujarat • Judiciary • NDPS Act",
+      "question": "Gujarat High Court Notification No. A.2403/2026[40] હેઠળ કેટલી Special Exclusive NDPS Courts સૂચિત કરવામાં આવી?",
+      "options": {
+        "A": "37",
+        "B": "49",
+        "C": "59",
+        "D": "69"
+      },
+      "answer": "C",
+      "explanation": "29 ડિસેમ્બર 2026ની Gujarat High Court સૂચના હેઠળ કુલ 59 Special Exclusive NDPS Courts સૂચિત કરવામાં આવી; તેમાં 37 અદાલતો માત્ર NDPS કેસ સાંભળશે.",
+      "source_url": "https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/NOTIFICATIONNo.A.2403_2026%5B40%5D%20dated%2029122026.pdf",
+      "source_label": "મૂળ સ્રોત સાથે"
     }
   ]
 }
