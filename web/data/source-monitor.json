@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T11:37:57.521589+00:00",
+  "updated_at": "2027-01-02T11:38:46.546537+00:00",
   "timezone": "Asia/Kolkata",
   "method": "Public YouTube RSS + public Telegram posts and document cards; no video downloads or frame capture",
   "notice": "YouTube entries are source links only. Institute-shared PDF attachments are linked to their original Telegram post or exposed source URL; these are not recreated lecture screenshots.",
@@ -158,18 +158,11 @@
           "published_at": "2026-12-30T03:40:02+00:00",
           "telegram_post": "https://t.me/dhyey_gpsc/10285",
           "video_ids": [],
-          "pdf_urls": [
-            "https://t.me/dhyey_gpsc/10285"
-          ],
+          "pdf_urls": [],
           "documents": [
             {
               "file_name": "30_December_2026_Dhyey_Daily_Current_Affairs_By_Rajesh_Bhaskar_Final.pdf",
               "url": "",
-              "is_pdf": true
-            },
-            {
-              "file_name": "30_December_2026_Dhyey_Daily_Current_Affairs_By_Rajesh_Bhaskar_Final.pdf 12.6 MB",
-              "url": "https://t.me/dhyey_gpsc/10285",
               "is_pdf": true
             }
           ],
@@ -180,18 +173,11 @@
           "published_at": "2026-12-30T06:39:51+00:00",
           "telegram_post": "https://t.me/dhyey_gpsc/10286",
           "video_ids": [],
-          "pdf_urls": [
-            "https://t.me/dhyey_gpsc/10286"
-          ],
+          "pdf_urls": [],
           "documents": [
             {
               "file_name": "ગુજરાત_પાક્ષિક_નવેમ્બર_2026_ધ્યેય_ઈન્સ્ટિયૂડ.pdf",
               "url": "",
-              "is_pdf": true
-            },
-            {
-              "file_name": "ગુજરાત_પાક્ષિક_નવેમ્બર_2026_ધ્યેય_ઈન્સ્ટિયૂડ.pdf 1.1 MB",
-              "url": "https://t.me/dhyey_gpsc/10286",
               "is_pdf": true
             }
           ],
@@ -204,18 +190,11 @@
           "video_ids": [
             "If3JizOiz2A"
           ],
-          "pdf_urls": [
-            "https://t.me/dhyey_gpsc/10287"
-          ],
+          "pdf_urls": [],
           "documents": [
             {
               "file_name": "Culture Mega Lecture Jay Sir 27-12-26.pdf",
               "url": "",
-              "is_pdf": true
-            },
-            {
-              "file_name": "Culture Mega Lecture Jay Sir 27-12-26.pdf 429.4 MB",
-              "url": "https://t.me/dhyey_gpsc/10287",
               "is_pdf": true
             }
           ],
@@ -237,18 +216,11 @@
           "published_at": "2026-12-31T03:37:55+00:00",
           "telegram_post": "https://t.me/dhyey_gpsc/10292",
           "video_ids": [],
-          "pdf_urls": [
-            "https://t.me/dhyey_gpsc/10292"
-          ],
+          "pdf_urls": [],
           "documents": [
             {
               "file_name": "31_December_2026_Dhyey_Daily_Current_Affairs_By_Rajesh_Bhaskar_Final.pdf",
               "url": "",
-              "is_pdf": true
-            },
-            {
-              "file_name": "31_December_2026_Dhyey_Daily_Current_Affairs_By_Rajesh_Bhaskar_Final.pdf 10.4 MB",
-              "url": "https://t.me/dhyey_gpsc/10292",
               "is_pdf": true
             }
           ],
@@ -259,18 +231,11 @@
           "published_at": "2027-01-01T03:44:44+00:00",
           "telegram_post": "https://t.me/dhyey_gpsc/10294",
           "video_ids": [],
-          "pdf_urls": [
-            "https://t.me/dhyey_gpsc/10294"
-          ],
+          "pdf_urls": [],
           "documents": [
             {
               "file_name": "01_January_2027_Dhyey_Daily_Current_Affairs_By_Rajesh_Bhaskar_Final.pdf",
               "url": "",
-              "is_pdf": true
-            },
-            {
-              "file_name": "01_January_2027_Dhyey_Daily_Current_Affairs_By_Rajesh_Bhaskar_Final.pdf 12 MB",
-              "url": "https://t.me/dhyey_gpsc/10294",
               "is_pdf": true
             }
           ],
@@ -281,18 +246,11 @@
           "published_at": "2027-01-01T17:26:02+00:00",
           "telegram_post": "https://t.me/dhyey_gpsc/10297",
           "video_ids": [],
-          "pdf_urls": [
-            "https://t.me/dhyey_gpsc/10297"
-          ],
+          "pdf_urls": [],
           "documents": [
             {
               "file_name": "Mains Master - October, November, and December - 2026.pdf",
               "url": "",
-              "is_pdf": true
-            },
-            {
-              "file_name": "Mains Master - October, November, and December - 2026.pdf 2.5 MB",
-              "url": "https://t.me/dhyey_gpsc/10297",
               "is_pdf": true
             }
           ],
@@ -303,18 +261,11 @@
           "published_at": "2027-01-02T04:36:09+00:00",
           "telegram_post": "https://t.me/dhyey_gpsc/10300",
           "video_ids": [],
-          "pdf_urls": [
-            "https://t.me/dhyey_gpsc/10300"
-          ],
+          "pdf_urls": [],
           "documents": [
             {
               "file_name": "1st_Week_January_2027_Dhyey_Weekly_Current_Affairs_By_Rajesh_Bhaskar.pdf",
               "url": "",
-              "is_pdf": true
-            },
-            {
-              "file_name": "1st_Week_January_2027_Dhyey_Weekly_Current_Affairs_By_Rajesh_Bhaskar.pdf 15.5 MB",
-              "url": "https://t.me/dhyey_gpsc/10300",
               "is_pdf": true
             }
           ],
@@ -331,24 +282,8 @@
           "video_ids": []
         },
         {
-          "file_name": "30_December_2026_Dhyey_Daily_Current_Affairs_By_Rajesh_Bhaskar_Final.pdf 12.6 MB",
-          "url": "https://t.me/dhyey_gpsc/10285",
-          "is_pdf": true,
-          "telegram_post": "https://t.me/dhyey_gpsc/10285",
-          "published_at": "2026-12-30T03:40:02+00:00",
-          "video_ids": []
-        },
-        {
           "file_name": "ગુજરાત_પાક્ષિક_નવેમ્બર_2026_ધ્યેય_ઈન્સ્ટિયૂડ.pdf",
           "url": "",
-          "is_pdf": true,
-          "telegram_post": "https://t.me/dhyey_gpsc/10286",
-          "published_at": "2026-12-30T06:39:51+00:00",
-          "video_ids": []
-        },
-        {
-          "file_name": "ગુજરાત_પાક્ષિક_નવેમ્બર_2026_ધ્યેય_ઈન્સ્ટિયૂડ.pdf 1.1 MB",
-          "url": "https://t.me/dhyey_gpsc/10286",
           "is_pdf": true,
           "telegram_post": "https://t.me/dhyey_gpsc/10286",
           "published_at": "2026-12-30T06:39:51+00:00",
@@ -365,26 +300,8 @@
           ]
         },
         {
-          "file_name": "Culture Mega Lecture Jay Sir 27-12-26.pdf 429.4 MB",
-          "url": "https://t.me/dhyey_gpsc/10287",
-          "is_pdf": true,
-          "telegram_post": "https://t.me/dhyey_gpsc/10287",
-          "published_at": "2026-12-30T09:24:40+00:00",
-          "video_ids": [
-            "If3JizOiz2A"
-          ]
-        },
-        {
           "file_name": "31_December_2026_Dhyey_Daily_Current_Affairs_By_Rajesh_Bhaskar_Final.pdf",
           "url": "",
-          "is_pdf": true,
-          "telegram_post": "https://t.me/dhyey_gpsc/10292",
-          "published_at": "2026-12-31T03:37:55+00:00",
-          "video_ids": []
-        },
-        {
-          "file_name": "31_December_2026_Dhyey_Daily_Current_Affairs_By_Rajesh_Bhaskar_Final.pdf 10.4 MB",
-          "url": "https://t.me/dhyey_gpsc/10292",
           "is_pdf": true,
           "telegram_post": "https://t.me/dhyey_gpsc/10292",
           "published_at": "2026-12-31T03:37:55+00:00",
@@ -399,24 +316,8 @@
           "video_ids": []
         },
         {
-          "file_name": "01_January_2027_Dhyey_Daily_Current_Affairs_By_Rajesh_Bhaskar_Final.pdf 12 MB",
-          "url": "https://t.me/dhyey_gpsc/10294",
-          "is_pdf": true,
-          "telegram_post": "https://t.me/dhyey_gpsc/10294",
-          "published_at": "2027-01-01T03:44:44+00:00",
-          "video_ids": []
-        },
-        {
           "file_name": "Mains Master - October, November, and December - 2026.pdf",
           "url": "",
-          "is_pdf": true,
-          "telegram_post": "https://t.me/dhyey_gpsc/10297",
-          "published_at": "2027-01-01T17:26:02+00:00",
-          "video_ids": []
-        },
-        {
-          "file_name": "Mains Master - October, November, and December - 2026.pdf 2.5 MB",
-          "url": "https://t.me/dhyey_gpsc/10297",
           "is_pdf": true,
           "telegram_post": "https://t.me/dhyey_gpsc/10297",
           "published_at": "2027-01-01T17:26:02+00:00",
@@ -429,22 +330,15 @@
           "telegram_post": "https://t.me/dhyey_gpsc/10300",
           "published_at": "2027-01-02T04:36:09+00:00",
           "video_ids": []
-        },
-        {
-          "file_name": "1st_Week_January_2027_Dhyey_Weekly_Current_Affairs_By_Rajesh_Bhaskar.pdf 15.5 MB",
-          "url": "https://t.me/dhyey_gpsc/10300",
-          "is_pdf": true,
-          "telegram_post": "https://t.me/dhyey_gpsc/10300",
-          "published_at": "2027-01-02T04:36:09+00:00",
-          "video_ids": []
         }
       ],
       "status": "ok",
       "counts": {
         "videos": 16,
         "posts": 9,
-        "documents": 14,
-        "pdf_links": 7
+        "documents": 7,
+        "pdf_attachments": 7,
+        "pdf_links": 0
       }
     },
     {
@@ -455,6 +349,14 @@
       "channel": "https://www.youtube.com/@WebSankulAcademy",
       "accent": "blue",
       "videos": [
+        {
+          "title": "🚨 મહાભિયોગ પ્રક્રિયા વિષે રસપ્રદ માહિતી! 😮🫡 #indianpolity #impeachment #president #websankul",
+          "video_id": "X3MB6AXm-Es",
+          "video_url": "https://www.youtube.com/watch?v=X3MB6AXm-Es",
+          "published_at": "2027-01-02T11:30:30+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/X3MB6AXm-Es/hqdefault.jpg",
+          "kind": "youtube"
+        },
         {
           "title": "ઇતિહાસ મહા મેરેથોન | તમામ સ્પર્ધાત્મક પરીક્ષાઓના PYQ એક જ લેક્ચરમાં | History Maha Marathon",
           "video_id": "AZxyD4C0tr4",
@@ -566,14 +468,6 @@
           "published_at": "2027-01-01T07:30:10+00:00",
           "thumbnail": "https://i.ytimg.com/vi/xsLud-ZccZE/hqdefault.jpg",
           "kind": "youtube"
-        },
-        {
-          "title": "🔥🥳 તમારી તૈયારીને બનાવો વધુ મજબૂત WebSankul ના Year End Offer સાથે! 🤩#newyearofffer #discount #offer",
-          "video_id": "sppv5uY9gy8",
-          "video_url": "https://www.youtube.com/watch?v=sppv5uY9gy8",
-          "published_at": "2027-01-01T05:30:34+00:00",
-          "thumbnail": "https://i.ytimg.com/vi/sppv5uY9gy8/hqdefault.jpg",
-          "kind": "youtube"
         }
       ],
       "posts": [],
@@ -583,6 +477,7 @@
         "videos": 15,
         "posts": 0,
         "documents": 0,
+        "pdf_attachments": 0,
         "pdf_links": 0
       }
     },
@@ -676,18 +571,11 @@
           "video_ids": [
             "XJV2Gef9RmI"
           ],
-          "pdf_urls": [
-            "https://t.me/icerajkotofficial/51471"
-          ],
+          "pdf_urls": [],
           "documents": [
             {
               "file_name": "Daily Current Affairs By ICE Rajkot ( 1 January 2026 ).pdf",
               "url": "",
-              "is_pdf": true
-            },
-            {
-              "file_name": "Daily Current Affairs By ICE Rajkot ( 1 January 2026 ).pdf 3.3 MB",
-              "url": "https://t.me/icerajkotofficial/51471",
               "is_pdf": true
             }
           ],
@@ -715,24 +603,15 @@
           "video_ids": [
             "XJV2Gef9RmI"
           ]
-        },
-        {
-          "file_name": "Daily Current Affairs By ICE Rajkot ( 1 January 2026 ).pdf 3.3 MB",
-          "url": "https://t.me/icerajkotofficial/51471",
-          "is_pdf": true,
-          "telegram_post": "https://t.me/icerajkotofficial/51471",
-          "published_at": "2027-01-02T10:40:47+00:00",
-          "video_ids": [
-            "XJV2Gef9RmI"
-          ]
         }
       ],
       "status": "ok",
       "counts": {
         "videos": 3,
         "posts": 7,
-        "documents": 2,
-        "pdf_links": 1
+        "documents": 1,
+        "pdf_attachments": 1,
+        "pdf_links": 0
       }
     }
   ]
