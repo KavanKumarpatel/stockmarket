@@ -68,6 +68,7 @@ def telegram_entries(src):
     file_name=" ".join(title_node.stripped_strings) if title_node else ""
     file_link=wrap.select_one("a[href]")
     file_url=file_link.get("href","") if file_link else ""
+    if file_url == post_url or file_url.startswith("https://t.me/"): file_url=""
     is_pdf=file_name.lower().endswith(".pdf") or ".pdf" in file_url.lower()
     if file_name or file_url:
      documents.append({"file_name":file_name or ("PDF attachment" if is_pdf else "Shared document"),
@@ -78,10 +79,11 @@ def telegram_entries(src):
    for a in node.select("a[href]"):
     label=" ".join(a.stripped_strings)
     href=a.get("href","")
-    if ".pdf" in label.lower() and href.startswith("https://"):
+    if ".pdf" in label.lower() and href.startswith("https://") and href != post_url and not href.startswith("https://t.me/"):
      if href not in pdfs: pdfs.append(href)
      if not any(d.get("url")==href for d in documents):
-      documents.append({"file_name":label,"url":href,"is_pdf":True})
+      clean_label=re.sub(r"\\s+\\d+(?:\\.\\d+)?\\s*(?:KB|MB|GB)$","",label,flags=re.I)
+      documents.append({"file_name":clean_label,"url":href,"is_pdf":True})
    for link in PDF_RE.findall(body):
     if link not in pdfs: pdfs.append(link)
    date_node=node.select_one("time[datetime]")
@@ -116,7 +118,7 @@ def main():
     documents.append({**doc,"telegram_post":post.get("telegram_post",""),
                       "published_at":post.get("published_at",""),
                       "video_ids":post.get("video_ids",[])})
-  result["sources"].append({**src,"videos":list(videos.values())[:30],"posts":tg[:30],"documents":documents[:50],"status":"ok" if yt or tg else "feed_unavailable","counts":{"videos":len(videos),"posts":len(tg),"documents":len(documents),"pdf_links":sum(len(x.get("pdf_urls",[])) for x in tg)}})
+  result["sources"].append({**src,"videos":list(videos.values())[:30],"posts":tg[:30],"documents":documents[:50],"status":"ok" if yt or tg else "feed_unavailable","counts":{"videos":len(videos),"posts":len(tg),"documents":len(documents),"pdf_attachments":sum(1 for d in documents if d.get("is_pdf")),"pdf_links":sum(len(x.get("pdf_urls",[])) for x in tg)}})
  OUT.parent.mkdir(parents=True,exist_ok=True); OUT.write_text(json.dumps(result,ensure_ascii=False,indent=2)+chr(10),encoding="utf-8")
  print("Wrote source monitor:",OUT)
  for s in result["sources"]: print(s["name"],s["counts"],s["status"])
