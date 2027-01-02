@@ -8,5 +8,12 @@
       "url": "./downloads/daily-current-affairs-2027-01-02.pdf"
     }
   ],
-  "weekly": []
+  "weekly": [],
+  "latest_build": {
+    "type": "daily",
+    "issue_date": "2027-01-02",
+    "workflow_run": 53279901380,
+    "workflow_url": "https://github.com/KavanKumarpatel/stockmarket/actions/runs/53279901380",
+    "generated_at": "2027-01-02T15:12:37+05:30"
+  }
 }
