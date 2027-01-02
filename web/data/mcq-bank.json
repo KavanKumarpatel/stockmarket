@@ -114,6 +114,294 @@
       "event_date": null
     },
     {
+      "id": "2027-01-02-mcq-08",
+      "topic": "Gujarat • NDPS Courts",
+      "question": "Gujarat High Courtની 59 NDPS Courtsમાંથી કેટલી અદાલતોને NDPS સિવાયના અન્ય કેસ પણ સોંપી શકાય છે?",
+      "options": {
+        "A": "17",
+        "B": "22",
+        "C": "37",
+        "D": "59"
+      },
+      "answer": "B",
+      "explanation": "કુલ 59માંથી 37 અદાલતો માત્ર NDPS કેસ માટે છે; બાકીની 22 અદાલતોને અન્ય કેસ પણ સોંપી શકાય છે.",
+      "source_url": "https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/NOTIFICATIONNo.A.2403_2026%5B40%5D%20dated%2029122026.pdf",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": null
+    },
+    {
+      "id": "2027-01-02-mcq-09",
+      "topic": "National • Rozgar Mela",
+      "question": "2 જાન્યુઆરી 2027ના રોજ કેટલામો રોજગાર મેળો યોજાયો?",
+      "options": {
+        "A": "19મો",
+        "B": "20મો",
+        "C": "21મો",
+        "D": "22મો"
+      },
+      "answer": "C",
+      "explanation": "2 જાન્યુઆરી 2027નો કાર્યક્રમ 21મો Rozgar Mela હતો.",
+      "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358473&reg=48&lang=2",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": null
+    },
+    {
+      "id": "2027-01-02-mcq-10",
+      "topic": "Schemes • PM-VBRY",
+      "question": "PM-VBRYનું અમલીકરણ કઈ સંસ્થા કરે છે?",
+      "options": {
+        "A": "NITI Aayog",
+        "B": "EPFO",
+        "C": "RBI",
+        "D": "NABARD"
+      },
+      "answer": "B",
+      "explanation": "પ્રધાનમંત્રી વિકસિત ભારત રોજગાર યોજના શ્રમ અને રોજગાર મંત્રાલય હેઠળ EPFO દ્વારા અમલમાં મૂકાય છે.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2274328&lang=2&reg=48",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": null
+    },
+    {
+      "id": "2027-01-02-mcq-11",
+      "topic": "Science • CSIR-NEERI",
+      "question": "Electrolytic Defluoridation (EDF) ટેક્નોલોજીનો મુખ્ય હેતુ શું છે?",
+      "options": {
+        "A": "પાણીમાંથી વધારાનું ફ્લોરાઇડ ઘટાડવું",
+        "B": "પાણીમાંથી દરિયાઈ મીઠું દૂર કરવું",
+        "C": "પાણીમાં ઓક્સિજન ઉમેરવો",
+        "D": "પાણીમાં લોખંડ ઉમેરવું"
+      },
+      "answer": "A",
+      "explanation": "EDF અહીં fluoride-પ્રદૂષિત ભૂગર્ભજળમાં વધારાનું ફ્લોરાઇડ ઘટાડવા માટે વપરાય છે.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358239&lang=2&reg=48",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": null
+    },
+    {
+      "id": "2027-01-02-mcq-12",
+      "topic": "Defence • DRDO",
+      "question": "DRDOએ 2026 દરમિયાન 2,464થી વધુ કઈ પ્રવૃત્તિ કરી હોવાનું PIBએ જણાવ્યું?",
+      "options": {
+        "A": "સૈનિક ભરતી",
+        "B": "Technology Transfers",
+        "C": "રેલવે પ્રોજેક્ટ",
+        "D": "વિદેશી સહાય કરાર"
+      },
+      "answer": "B",
+      "explanation": "PIB મુજબ 2026 દરમિયાન 2,000થી વધુ ઉદ્યોગોને 2,464થી વધુ Technology Transfers આપવામાં આવ્યા.",
+      "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358435&reg=48&lang=2",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": null
+    },
+    {
+      "id": "2027-01-02-mcq-13",
+      "topic": "Science • BIS",
+      "question": "IS 20256:2026 કયા ઉત્પાદન માટેનું ભારતીય ધોરણ છે?",
+      "options": {
+        "A": "હેલ્મેટ",
+        "B": "શાળાના જૂતાં",
+        "C": "સાયકલ ટાયર",
+        "D": "પાણીની બોટલ"
+      },
+      "answer": "B",
+      "explanation": "IS 20256:2026 શાળાના છોકરાઓ અને છોકરીઓના જૂતાં માટેનું ધોરણ છે.",
+      "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358469&reg=48&lang=2",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": null
+    },
+    {
+      "id": "2027-01-02-mcq-14",
+      "topic": "National • Civil Aviation",
+      "question": "Bharatiya Vayuyan Niyam, 2026 કઈ તારીખથી અમલમાં આવ્યા?",
+      "options": {
+        "A": "1 જાન્યુઆરી 2026",
+        "B": "1 જુલાઈ 2026",
+        "C": "1 જાન્યુઆરી 2027",
+        "D": "1 એપ્રિલ 2027"
+      },
+      "answer": "C",
+      "explanation": "PIBના backgrounder મુજબ આ નિયમો 1 જાન્યુઆરી 2027થી અમલમાં આવ્યા.",
+      "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2332687&lang=2&reg=48",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": null
+    },
+    {
+      "id": "2027-01-02-mcq-15",
+      "topic": "Polity • Delimitation",
+      "question": "Delimitation Commissionની રચના કયા કાયદાની કઈ કલમ હેઠળ કરવામાં આવી?",
+      "options": {
+        "A": "Representation of the People Act, Section 8",
+        "B": "Delimitation Act, 2026ની કલમ 3",
+        "C": "Constitution Article 324",
+        "D": "Election Symbols Order"
+      },
+      "answer": "B",
+      "explanation": "30 ડિસેમ્બર 2026ની Gazette notification Delimitation Act, 2026ની Section 3 હેઠળ બહાર પાડવામાં આવી.",
+      "source_url": "https://egazette.gov.in/WriteReadData/2026/279174.pdf",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": null
+    },
+    {
+      "id": "2027-01-02-mcq-16",
+      "topic": "Polity • Delimitation",
+      "question": "Delimitation Commissionનો કાર્યકાળ કેટલો નક્કી કરાયો છે?",
+      "options": {
+        "A": "એક વર્ષ",
+        "B": "18 મહિના",
+        "C": "બે વર્ષ",
+        "D": "પાંચ વર્ષ"
+      },
+      "answer": "C",
+      "explanation": "Gazette notification મુજબ કાર્યકાળ સૂચના પ્રકાશિત થયાની તારીખથી બે વર્ષનો રહેશે.",
+      "source_url": "https://egazette.gov.in/WriteReadData/2026/279174.pdf",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": null
+    },
+    {
+      "id": "2027-01-02-mcq-17",
+      "topic": "Gujarat • Judiciary",
+      "question": "Justice Manash Ranjan Pathakની ગુજરાત હાઇકોર્ટના મુખ્ય ન્યાયમૂર્તિ તરીકે નિમણૂક કયા બંધારણીય અનુચ્છેદ હેઠળ થઈ?",
+      "options": {
+        "A": "Article 124",
+        "B": "Article 214",
+        "C": "Article 217(1)",
+        "D": "Article 226"
+      },
+      "answer": "C",
+      "explanation": "Department of Justiceની 31 ડિસેમ્બર 2026ની સૂચનામાં Article 217(1)નો આધાર દર્શાવવામાં આવ્યો છે.",
+      "source_url": "https://www.doj.gov.in/static/uploads/2026/12/0080ce5ce62d4ecbbfb32d35da417375.pdf",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": null
+    },
+    {
+      "id": "2027-01-02-mcq-18",
+      "topic": "Environment • Project Cheetah",
+      "question": "1 જાન્યુઆરી 2027એ પાંચ ચિત્તા બચ્ચાં કયા રાષ્ટ્રીય ઉદ્યાનમાં જન્મ્યાં?",
+      "options": {
+        "A": "ગીર રાષ્ટ્રીય ઉદ્યાન",
+        "B": "કુનો રાષ્ટ્રીય ઉદ્યાન",
+        "C": "કાન્હા રાષ્ટ્રીય ઉદ્યાન",
+        "D": "રણથંભોર રાષ્ટ્રીય ઉદ્યાન"
+      },
+      "answer": "B",
+      "explanation": "મધ્યપ્રદેશના Kuno National Parkમાં માદા ચિત્તા Veeraએ પાંચ બચ્ચાંને જન્મ આપ્યો.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358273&lang=2&reg=48",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": null
+    },
+    {
+      "id": "2027-01-02-mcq-19",
+      "topic": "Environment • Project Cheetah",
+      "question": "પાંચ નવા બચ્ચાંના જન્મ પછી ભારતમાં ચિત્તાની કુલ સંખ્યા કેટલી થઈ?",
+      "options": {
+        "A": "49",
+        "B": "58",
+        "C": "63",
+        "D": "68"
+      },
+      "answer": "D",
+      "explanation": "PIB મુજબ કુલ ચિત્તા સંખ્યા 68 થઈ; તેમાં 49 ભારતમાં જન્મેલા ચિત્તાનો સમાવેશ થાય છે.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358273&lang=2&reg=48",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": null
+    },
+    {
+      "id": "2027-01-02-mcq-20",
+      "topic": "Environment • Carbon Market",
+      "question": "Iron & Steel ક્ષેત્ર માટે GEI targets જાહેર થતાં કેટલા નવા obligated entities compliance mechanism હેઠળ આવ્યાં?",
+      "options": {
+        "A": "155",
+        "B": "208",
+        "C": "255",
+        "D": "745"
+      },
+      "answer": "C",
+      "explanation": "29 ડિસેમ્બર 2026ની સૂચનાથી Iron & Steel ક્ષેત્રની 255 entities ઉમેરાઈ.",
+      "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358019&lang=1&reg=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": null
+    },
+    {
+      "id": "2027-01-02-mcq-21",
+      "topic": "Environment • Carbon Market",
+      "question": "નિર્ધારિત GEI લક્ષ્યાંક કરતાં ઓછું emission intensity હાંસલ કરનાર obligated entity શું મેળવવા પાત્ર બને છે?",
+      "options": {
+        "A": "Carbon Credit Certificates",
+        "B": "GST refund",
+        "C": "Green passport",
+        "D": "Export subsidy"
+      },
+      "answer": "A",
+      "explanation": "CCTS compliance mechanism હેઠળ લક્ષ્યાંક કરતાં ઓછું emission intensity હાંસલ કરનાર સંસ્થા Carbon Credit Certificates મેળવવા પાત્ર બને છે.",
+      "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358019&lang=1&reg=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": null
+    },
+    {
+      "id": "2027-01-02-mcq-22",
+      "topic": "Governance • Consumer Affairs",
+      "question": "SAJAG Dashboard કઈ વ્યવસ્થામાં આવતી ગ્રાહક ફરિયાદોનું વિશ્લેષણ કરે છે?",
+      "options": {
+        "A": "National Consumer Helpline",
+        "B": "GSTN",
+        "C": "CPGRAMS only",
+        "D": "e-Courts"
+      },
+      "answer": "A",
+      "explanation": "SAJAG Dashboard National Consumer Helpline (NCH)માં આવતી ફરિયાદોના trends અને patternsનું વિશ્લેષણ કરે છે.",
+      "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358155&lang=1&reg=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": null
+    },
+    {
+      "id": "2027-01-02-mcq-23",
+      "topic": "Governance • Consumer Affairs",
+      "question": "National Consumer Helplineનો toll-free નંબર કયો છે?",
+      "options": {
+        "A": "1098",
+        "B": "1915",
+        "C": "1930",
+        "D": "14440"
+      },
+      "answer": "B",
+      "explanation": "PIB મુજબ NCHનો toll-free નંબર 1915 છે; તે 17 ભાષાઓમાં ઉપલબ્ધ છે.",
+      "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358155&lang=1&reg=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": null
+    },
+    {
+      "id": "2027-01-02-mcq-24",
+      "topic": "Infrastructure • Railways",
+      "question": "Railways (Amendment) Act, 2026 દ્વારા કઈ નવી શ્રેણી Section 2C હેઠળ ઉમેરાઈ?",
+      "options": {
+        "A": "Private Freight Corridor",
+        "B": "Notified Railway",
+        "C": "Metro Railway Authority",
+        "D": "National Rail Grid"
+      },
+      "answer": "B",
+      "explanation": "સુધારાથી Section 2C હેઠળ Notified Railway નામની ત્રીજી શ્રેણી ઉમેરાઈ.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358034&lang=2&reg=48",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": null
+    },
+    {
+      "id": "2027-01-02-mcq-25",
+      "topic": "Infrastructure • Railways",
+      "question": "Railways (Amendment) Act, 2026માં Notified Railway માટે કયું ઉદાહરણ PIBએ આપ્યું?",
+      "options": {
+        "A": "High-Speed Rail",
+        "B": "બુલેટ બસ",
+        "C": "સમુદ્રી ફેરી",
+        "D": "માલવાહક ડ્રોન"
+      },
+      "answer": "A",
+      "explanation": "PIBના સ્પષ્ટીકરણમાં High-Speed Railનું ઉદાહરણ આપવામાં આવ્યું છે; Maglev અને Hyperloop જેવી તકનીકો ભવિષ્યમાં આવરી શકાય તેવી છે.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358034&lang=2&reg=48",
+      "source_label": "મૂળ સત્તાવાર સ્રોત",
+      "event_date": null
+    },
+    {
       "id": "2026-01-26-2026-W05-mcq-1",
       "topic": "International Economy · India-EU FTA",
       "question": "India–EU FTAની વાટાઘાટો પૂર્ણ થયાની જાહેરાત કયા દિવસે કરવામાં આવી?",

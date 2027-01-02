@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T15:52:50.673110+05:30",
+  "updated_at": "2027-01-02T16:06:27.016032+05:30",
   "items": [
     {
       "date": "02-01-2027",
@@ -7,9 +7,38 @@
       "priority": "VERY HIGH",
       "title": "ગુજરાતમાં 59 Special Exclusive NDPS Courtsની સૂચના",
       "summary": "ગુજરાત હાઇકોર્ટે 29 ડિસેમ્બર 2026ના રોજ Notification No. A.2403/2026[40] દ્વારા NDPS Act, 1985 હેઠળ 59 Special Exclusive NDPS Courtsને સૂચિત કર્યા. આમાંથી 37 અદાલતોને NDPS સિવાયના અન્ય કેસ ફાળવવાના નથી; બાકીની 22 અદાલતોને અન્ય કેસ પણ સોંપી શકાય છે. PTIના અહેવાલ મુજબ આ અદાલતો 1 જાન્યુઆરી 2027થી કાર્યરત થવાની હતી.",
-      "in_depth": "",
+      "in_depth": "ગુજરાત હાઇકોર્ટની સૂચના NDPS Act, 1985 હેઠળના કેસોની સુનાવણી માટે વિશેષ ન્યાયિક વ્યવસ્થા મજબૂત કરવાની દિશામાં મહત્વપૂર્ણ છે. વિશેષ અદાલતોનો હેતુ નશીલા પદાર્થો સંબંધિત કેસોને સામાન્ય કેસોના ભારથી અલગ રાખીને તેમની ઝડપી અને કેન્દ્રિત સુનાવણી શક્ય બનાવવાનો છે. અહીં કુલ 59 અદાલતોની સંખ્યા યાદ રાખવી, પરંતુ તેમની કાર્યપદ્ધતિમાં તફાવત છે: 37 અદાલતોમાં NDPS સિવાયના કેસ ફાળવવાના નથી, જ્યારે અન્ય 22 અદાલતોને અન્ય કેસ પણ સોંપી શકાય છે. 1 જાન્યુઆરીથી કાર્યરત થવાની તારીખ PTIના અહેવાલમાં દર્શાવાઈ છે; મૂળ હાઇકોર્ટ સૂચના અને અહેવાલની તારીખ અલગથી યાદ રાખવી.",
       "why_it_matters": "ગુજરાત રાજ્યની ન્યાયિક વ્યવસ્થા, NDPS Act, 1985, વિશેષ અદાલતો અને માદક પદાર્થો સામેની કાર્યવાહી સાથે સંબંધિત મહત્વપૂર્ણ રાજ્ય કરંટ અફેર્સ.",
-      "static_link": "",
+      "static_link": "NDPS Act, 1985 · Gujarat High Court · Special Courts · Criminal Justice System",
+      "exam_focus": "ગુજરાત-વિશેષ ન્યાયિક વહીવટ, નોટિફિકેશન નંબર, કુલ અદાલતો અને તેમની બે અલગ શ્રેણીઓ.",
+      "prelims_traps": "59 કુલ અદાલતો છે; 37 માત્ર NDPS કેસ માટે અને 22ને અન્ય કેસ પણ સોંપી શકાય. 29 ડિસેમ્બર 2026 સૂચનાની તારીખ છે; 1 જાન્યુઆરી 2027 કાર્યરત થવાની અહેવાલિત તારીખ છે.",
+      "mains_angle": "વિશેષ અદાલતોની ભૂમિકા, ન્યાયમાં વિલંબ ઘટાડવો, તપાસ-અભિયોજન-ન્યાયિક પ્રક્રિયા વચ્ચે સંકલન અને નશીલા પદાર્થો સામેના કાનૂની અમલનું મહત્વ.",
+      "key_facts": [
+        "સત્તાવાર સંસ્થા: Gujarat High Court.",
+        "Notification નંબર: A.2403/2026[40].",
+        "સૂચનાની તારીખ: 29 ડિસેમ્બર 2026.",
+        "કુલ Special Exclusive NDPS Courts: 59.",
+        "37 અદાલતોમાં NDPS સિવાયના અન્ય કેસ ફાળવી શકાશે નહીં.",
+        "22 અદાલતોને NDPS સિવાયના અન્ય કેસ પણ ફાળવી શકાય છે.",
+        "કાયદો: Narcotic Drugs and Psychotropic Substances Act, 1985."
+      ],
+      "sources": [
+        {
+          "title": "Gujarat High Court — Notification No. A.2403/2026[40]",
+          "url": "https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/NOTIFICATIONNo.A.2403_2026%5B40%5D%20dated%2029122026.pdf",
+          "published_at": "2026-12-29"
+        },
+        {
+          "title": "PTI — Gujarat to set up 59 special NDPS courts from Jan 1",
+          "url": "https://www.ptinews.com/story/national/gujarat-govt-to-set-up-59-special-ndps-courts-from-jan-1-to-expedite-drug-cases/4407252",
+          "published_at": "2026-12-29"
+        },
+        {
+          "title": "ગુજરાત હાઇકોર્ટ ભવનની સંદર્ભ તસવીર (Divya Bhaskar)",
+          "url": "https://www.divyabhaskar.co.in/local/gujarat/ahmedabad/news/gujarat-high-court-justice-belabahen-trivedi-becomes-first-gujarati-woman-judge-to-be-promoted-in-supreme-court-128855814.html",
+          "published_at": null
+        }
+      ],
       "url": "https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/NOTIFICATIONNo.A.2403_2026%5B40%5D%20dated%2029122026.pdf",
       "image_url": null,
       "image_caption": null,
@@ -24,9 +53,30 @@
       "priority": "VERY HIGH",
       "title": "21મો રોજગાર મેળો: 71,000થી વધુ નિમણૂક પત્રોનું વિતરણ",
       "summary": "2 જાન્યુઆરી 2027ના રોજ 21મા રોજગાર મેળા અંતર્ગત વડાપ્રધાન નરેન્દ્ર મોદીએ વિવિધ કેન્દ્રીય સરકારી વિભાગો અને સંસ્થાઓમાં નવા નિયુક્ત યુવાનોને 71,000થી વધુ નિમણૂક પત્રોનું વિતરણ કર્યું. આ કાર્યક્રમ સાથે પ્રધાનમંત્રી વિકસિત ભારત રોજગાર યોજના (PM-VBRY) હેઠળ આશરે ₹3,900 કરોડના પ્રોત્સાહનો પણ જાહેર કરવામાં આવ્યા.",
-      "in_depth": "",
+      "in_depth": "રોજગાર મેળો કેન્દ્ર સરકારના મંત્રાલયો, વિભાગો અને સંસ્થાઓમાં પસંદ થયેલા ઉમેદવારોને નિમણૂક પત્રો આપવાનો સંકલિત કાર્યક્રમ છે. 21મા રોજગાર મેળામાં 71,000થી વધુ નિમણૂક પત્રોનું વિતરણ થયું. આ સમાચારને PM-VBRYથી અલગ સમજો: રોજગાર મેળો સરકારી ભરતીમાં નિમણૂક પત્રો સાથે જોડાયેલો કાર્યક્રમ છે, જ્યારે PM-VBRY ઔપચારિક રોજગાર વધારવા માટે કર્મચારી અને નોકરીદાતા પ્રોત્સાહન યોજના છે. PIBના કાર્યક્રમ અહેવાલમાં મહિલાઓ સહિત નવા નિયુક્ત યુવાનોનો ઉલ્લેખ છે. પરીક્ષામાં યોજનાનું મંત્રાલય, અમલીકરણ સંસ્થા અને રોજગાર મેળાની આવૃત્તિ અલગથી પૂછાઈ શકે છે.",
       "why_it_matters": "રોજગાર નીતિ, EPFO, સરકારી યોજનાઓ અને યુવા રોજગાર જેવા GSSSB Current Affairs વિષયો સાથે સીધો સંબંધ.",
-      "static_link": "",
+      "static_link": "Ministry of Labour & Employment · EPFO · Formal Employment · Rozgar Mela",
+      "exam_focus": "21મો રોજગાર મેળો, 71,000થી વધુ appointment letters અને PM-VBRY સાથેનો સંબંધ.",
+      "prelims_traps": "રોજગાર મેળો અને PM-VBRY એક જ વસ્તુ નથી. PM-VBRYનો અમલ EPFO દ્વારા થાય છે; રોજગાર મેળો નિમણૂક પત્ર વિતરણ કાર્યક્રમ છે.",
+      "mains_angle": "યુવા રોજગાર, સરકારી ભરતી, ઔપચારિક રોજગાર, સામાજિક સુરક્ષા અને રોજગાર-સર્જન યોજનાઓનું મૂલ્યાંકન.",
+      "key_facts": [
+        "રોજગાર મેળો: 21મો.",
+        "નિમણૂક પત્રો: 71,000થી વધુ.",
+        "20,000થી વધુ મહિલાઓ નિમણૂક પત્ર મેળવનારાઓમાં સામેલ હતી.",
+        "PM-VBRY હેઠળ આશરે ₹3,900 કરોડના પ્રોત્સાહનો; PIB પૂર્વ-કાર્યક્રમ નોંધ મુજબ આશરે 16.6 લાખ પ્રથમ વખતના કર્મચારીઓ અને એક લાખથી વધુ નોકરીદાતાઓને લાભ."
+      ],
+      "sources": [
+        {
+          "title": "PIB — 21st Rozgar Mela and PM-VBRY advance release",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357842&lang=2&reg=48",
+          "published_at": "2026-12-31T18:49:00+05:30"
+        },
+        {
+          "title": "PIB — PM distributes over 71,000 appointment letters at 21st Rozgar Mela",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358473&reg=48&lang=2",
+          "published_at": "2027-01-02T14:26:00+05:30"
+        }
+      ],
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357842&lang=2&reg=48",
       "image_url": null,
       "image_caption": null,
@@ -41,9 +91,36 @@
       "priority": "VERY HIGH",
       "title": "પ્રધાનમંત્રી વિકસિત ભારત રોજગાર યોજના (PM-VBRY)",
       "summary": "PM-VBRYનો હેતુ પ્રથમ વખત ઔપચારિક રોજગારમાં જોડાતા કર્મચારીઓ અને વધારાની ભરતી કરતા નોકરીદાતાઓને પ્રોત્સાહન આપવાનો છે. આ યોજના શ્રમ અને રોજગાર મંત્રાલય હેઠળ EPFO દ્વારા અમલમાં મૂકવામાં આવે છે.",
-      "in_depth": "",
+      "in_depth": "PM-VBRYનો મુખ્ય હેતુ પ્રથમ વખત ઔપચારિક રોજગારમાં જોડાતા કર્મચારીઓને પ્રોત્સાહન આપવો અને વધારાની ભરતી કરનારા પાત્ર નોકરીદાતાઓને સહાય આપવાનો છે. યોજના 1 ઑગસ્ટ 2025થી અમલમાં આવી અને તેનું અમલીકરણ શ્રમ અને રોજગાર મંત્રાલય હેઠળ EPFO કરે છે. કુલ ફાળવણી ₹99,446 કરોડ છે અને બે વર્ષમાં 3.5 કરોડથી વધુ રોજગાર સર્જનનો લક્ષ્યાંક દર્શાવવામાં આવ્યો છે. Part A પ્રથમ વખતના પાત્ર કર્મચારી સાથે અને Part B વધારાની ભરતી કરનારા નોકરીદાતા સાથે સંબંધિત છે. ઉમેદવારે લાભાર્થી, અમલીકરણ સંસ્થા, સમયગાળો, ફાળવણી અને બંને ભાગ વચ્ચેનો તફાવત યાદ રાખવો.",
       "why_it_matters": "યોજનાનું અમલીકરણ, નાણાકીય ફાળવણી, લાભાર્થીઓ અને રોજગાર સર્જન જેવા સીધા MCQ-યોગ્ય તથ્યો.",
-      "static_link": "",
+      "static_link": "Ministry of Labour & Employment · EPFO · Employees' Provident Funds · Formalisation of Employment",
+      "exam_focus": "યોજનાની શરૂઆત, મંત્રાલય, EPFOની ભૂમિકા, કુલ ફાળવણી, રોજગાર લક્ષ્યાંક અને Part A/Part B.",
+      "prelims_traps": "અમલીકરણ સંસ્થા EPFO છે; યોજના મંત્રાલય શ્રમ અને રોજગાર મંત્રાલય છે. ₹99,446 કરોડ ફાળવણી છે, જ્યારે ₹15,000 Part A હેઠળ દર્શાવેલી મહત્તમ સહાય છે.",
+      "mains_angle": "ઔપચારિકીકરણ, સામાજિક સુરક્ષા કવરેજ, પ્રથમ વખતના કર્મચારીઓ અને નોકરીદાતા પ્રોત્સાહન દ્વારા રોજગાર વૃદ્ધિ.",
+      "key_facts": [
+        "યોજનાની અમલ તારીખ: 1 ઑગસ્ટ 2025.",
+        "કુલ નાણાકીય ફાળવણી: ₹99,446 કરોડ.",
+        "બે વર્ષમાં 3.5 કરોડથી વધુ રોજગાર સર્જનનો લક્ષ્યાંક.",
+        "Part A: પાત્ર પ્રથમ વખતના કર્મચારીઓને એક મહિનાના EPF વેતન જેટલી સહાય, મહત્તમ ₹15,000.",
+        "Part B: વધારાની નોકરીઓ સર્જતા પાત્ર નોકરીદાતાઓને પ્રોત્સાહન."
+      ],
+      "sources": [
+        {
+          "title": "PIB — 21st Rozgar Mela and PM-VBRY scheme details",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357842&lang=2&reg=48",
+          "published_at": "2026-12-31T18:49:00+05:30"
+        },
+        {
+          "title": "PIB — PM-VBRY details",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2274328&lang=2&reg=48",
+          "published_at": "2026-07-01"
+        },
+        {
+          "title": "PM-VBRY સત્તાવાર માહિતીચિત્ર (Ministry of Labour & Employment)",
+          "url": "https://x.com/LabourMinistry/status/1956260321271615797",
+          "published_at": null
+        }
+      ],
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357842&lang=2&reg=48",
       "image_url": null,
       "image_caption": null,
@@ -58,9 +135,27 @@
       "priority": "HIGH",
       "title": "CSIR-NEERIની સૌર ઊર્જા આધારિત પાણી શુદ્ધિકરણ ટેક્નોલોજી",
       "summary": "CSIR-NEERI અને નાગપુર જિલ્લા પરિષદે મહારાષ્ટ્રના નાગપુર જિલ્લાના ગુન્ધારી પાંડે ગામમાં સૌર ઊર્જા આધારિત Electrolytic Defluoridation (EDF) પ્લાન્ટ સ્થાપવા માટે MoA કર્યું. આ ટેક્નોલોજી ફ્લોરાઇડથી પ્રદૂષિત ભૂગર્ભજળમાં રહેલા વધારાના ફ્લોરાઇડને ઘટાડવા માટે વિકસાવવામાં આવી છે.",
-      "in_depth": "",
+      "in_depth": "CSIR-NEERI અને નાગપુર જિલ્લા પરિષદ વચ્ચેનો કરાર સૌર ઊર્જા આધારિત Electrolytic Defluoridation (EDF) પ્લાન્ટ સ્થાપવા માટે છે. Defluoridation એટલે ભૂગર્ભજળમાં રહેલા અતિરિક્ત ફ્લોરાઇડનું પ્રમાણ ઘટાડવાની પ્રક્રિયા. પીવાના પાણીમાં ફ્લોરાઇડનું વધુ પ્રમાણ દાંત અને હાડકાંને અસર કરી શકે છે; તેથી ગ્રામ્ય વિસ્તારોમાં યોગ્ય પાણી-શુદ્ધિકરણ ટેક્નોલોજી જાહેર આરોગ્ય માટે ઉપયોગી છે. જાહેર માહિતી મુજબ પ્લાન્ટ પ્રતિ બેચ 2,000 લિટર પાણીની પ્રક્રિયા કરી શકે છે અને અંદાજિત ખર્ચ ₹0.20 પ્રતિ લિટર દર્શાવાયો છે. આ એક સ્થાપન માટેનો કરાર છે; તેને સમગ્ર જિલ્લામાં પહેલેથી કાર્યરત વિશાળ નેટવર્ક તરીકે રજૂ ન કરવું.",
       "why_it_matters": "CSIR સંસ્થાઓ, ઇલેક્ટ્રોકેમિસ્ટ્રી, પીવાનું પાણી અને પર્યાવરણ સંરક્ષણ સાથે જોડાયેલો વિજ્ઞાન-આધારિત મુદ્દો.",
-      "static_link": "",
+      "static_link": "CSIR · NEERI · Groundwater Quality · Fluoride Contamination · Water Treatment",
+      "exam_focus": "CSIR-NEERIનું પૂરું નામ, EDFનો હેતુ, ફ્લોરાઇડ દૂર કરવું, નાગપુર જિલ્લાનું સ્થળ અને ક્ષમતા.",
+      "prelims_traps": "EDFનો સંબંધ fluoride removal સાથે છે; desalination (ખારાશ દૂર કરવી) સાથે ગૂંચવવું નહીં. પ્લાન્ટનું સ્થળ મહારાષ્ટ્રના નાગપુર જિલ્લામાં છે.",
+      "mains_angle": "ગ્રામ્ય પીવાનું પાણી, ભૂગર્ભજળની ગુણવત્તા, સસ્તી શુદ્ધિકરણ ટેક્નોલોજી અને વૈજ્ઞાનિક સંસ્થાઓનું સ્થાનિક વિકાસમાં યોગદાન.",
+      "key_facts": [
+        "સંસ્થા: CSIR-National Environmental Engineering Research Institute (CSIR-NEERI), નાગપુર.",
+        "સ્થળ: ગુન્ધારી પાંડે ગામ, પારશિવની બ્લોક, નાગપુર જિલ્લો, મહારાષ્ટ્ર.",
+        "MoAની તારીખ: 1 જાન્યુઆરી 2027.",
+        "ક્ષમતા: પ્રતિ બેચ 2,000 લિટર; પ્રક્રિયા સમય 2થી 3 કલાક.",
+        "અંદાજિત શુદ્ધિકરણ ખર્ચ: ₹0.20 પ્રતિ લિટર.",
+        "સૌર આધારિત સિસ્ટમ પરંપરાગત વીજળી વિના કાર્ય કરી શકે છે."
+      ],
+      "sources": [
+        {
+          "title": "PIB — CSIR-NEERI and Zilla Parishad Nagpur sign MoA for solar-based water treatment plant",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358239&lang=2&reg=48",
+          "published_at": "2027-01-01T17:27:00+05:30"
+        }
+      ],
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358239&lang=2&reg=48",
       "image_url": "https://static.pib.gov.in/WriteReadData/userfiles/image/2027/jan/WhatsAppImage2027-01-01at5.17.57PM_20270101173014_cb0b57.jpeg",
       "image_caption": "CSIR-NEERIની પાણી શુદ્ધિકરણ ટેક્નોલોજી અંગે PIB દ્વારા પ્રકાશિત તસવીર.",
@@ -75,9 +170,30 @@
       "priority": "HIGH",
       "title": "DRDOનો 69મો સ્થાપના દિવસ",
       "summary": "Defence Research and Development Organisation (DRDO)એ 1 જાન્યુઆરી 2027ના રોજ પોતાનો 69મો સ્થાપના દિવસ ઉજવ્યો. 2026 દરમિયાન DRDOએ 2,000થી વધુ ઉદ્યોગોને 2,464થી વધુ Technology Transfers (ToTs) આપ્યા હોવાનું PIBના અહેવાલમાં જણાવાયું.",
-      "in_depth": "",
+      "in_depth": "Defence Research and Development Organisation (DRDO) સંરક્ષણ મંત્રાલય હેઠળની મુખ્ય સંશોધન અને વિકાસ સંસ્થા છે. 1 જાન્યુઆરી 2027એ DRDOએ 69મો સ્થાપના દિવસ ઉજવ્યો. PIBના અહેવાલ પ્રમાણે 2026 દરમિયાન 2,000થી વધુ ઉદ્યોગોને 2,464થી વધુ Technology Transfers આપવામાં આવ્યા. Technology Transferનો અર્થ સંશોધનથી વિકસેલી ટેક્નોલોજી ઉદ્યોગ સુધી પહોંચાડવી, જેથી ઉત્પાદન અને સ્વદેશીકરણને ગતિ મળે. આ આંકડાને acquisition contract, product delivery અથવા AoN સાથે ભેળવવો નહીં. DRDOના પરીક્ષાલક્ષી સ્થિર મુદ્દાઓમાં મંત્રાલય, સ્થાપના દિવસ, સંશોધન ક્ષેત્ર અને રાષ્ટ્રીય સંરક્ષણ ક્ષમતામાં યોગદાનનો સમાવેશ થાય છે.",
       "why_it_matters": "રક્ષણ સંશોધન, સ્વદેશીકરણ, ટેક્નોલોજી ટ્રાન્સફર અને DRDOની સંસ્થાકીય માહિતી માટે ઉપયોગી.",
-      "static_link": "",
+      "static_link": "Ministry of Defence · DRDO · Defence Indigenisation · Technology Transfer",
+      "exam_focus": "DRDOનો 69મો સ્થાપના દિવસ, Technology Transfersની સંખ્યા અને લાભ મેળવનારા ઉદ્યોગો.",
+      "prelims_traps": "2,464+ આંકડો Technology Transfersનો છે; 2,000+ ઉદ્યોગો સંબંધિત છે. તેને 2,464 કરાર તરીકે ન લખવો.",
+      "mains_angle": "સંરક્ષણ ક્ષેત્રમાં આત્મનિર્ભરતા, સંશોધન-ઉદ્યોગ સહયોગ, સ્વદેશી ઉત્પાદન અને ટેક્નોલોજી વ્યાપારીકરણ.",
+      "key_facts": [
+        "સ્થાપના દિવસ: 1 જાન્યુઆરી.",
+        "2027માં ઉજવાયેલો સ્થાપના દિવસ: 69મો.",
+        "2026માં 2,000થી વધુ ઉદ્યોગોને 2,464થી વધુ ટેક્નોલોજી ટ્રાન્સફર.",
+        "DRDOનો મુખ્ય ભાર સંરક્ષણ સંશોધન અને વિકાસ પર છે."
+      ],
+      "sources": [
+        {
+          "title": "PIB — DRDO celebrates its 69th Foundation Day",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358435&reg=48&lang=2",
+          "published_at": "2027-01-02T12:37:00+05:30"
+        },
+        {
+          "title": "DRDO — About DRDO",
+          "url": "https://www.drdo.gov.in/drdo/organisation/about-drdo",
+          "published_at": null
+        }
+      ],
       "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358435&reg=48&lang=2",
       "image_url": null,
       "image_caption": null,
@@ -92,9 +208,27 @@
       "priority": "HIGH",
       "title": "BISનો શાળાના જૂતાં માટે પ્રથમ ભારતીય ધોરણ",
       "summary": "Bureau of Indian Standards (BIS)એ IS 20256:2026 — School Shoes for Boys and Girls Specification પ્રકાશિત કર્યું છે. આ ધોરણ શાળાના જૂતાં માટે ગુણવત્તા, ટકાઉપણું, પકડ, પાણી સામે પ્રતિકાર અને રાસાયણિક સલામતી માટે માપદંડ આપે છે.",
-      "in_depth": "",
+      "in_depth": "Bureau of Indian Standards (BIS) ભારતની રાષ્ટ્રીય ધોરણ નિર્ધારણ સંસ્થા છે. IS 20256:2026 શાળાના છોકરાઓ અને છોકરીઓના જૂતાં માટેનું વિશિષ્ટ ભારતીય ધોરણ છે. તેમાં ગુણવત્તા, ટકાઉપણું, પકડ, પાણી સામે પ્રતિકાર અને રાસાયણિક સલામતી જેવા માપદંડનો સમાવેશ થાય છે. ધોરણનો હેતુ બાળકો માટે વપરાતા જૂતાંની સલામતી અને વિશ્વસનીયતામાં સુધારો કરવાનો છે. PIBના અહેવાલ મુજબ બે વય-શ્રેણી દર્શાવવામાં આવી છે: 3થી 8 વર્ષ અને 9 વર્ષથી ઉપર. પ્રમાણન હાલમાં સ્વૈચ્છિક છે, એટલે તેને ફરજિયાત પ્રમાણન તરીકે સમજવું નહીં.",
       "why_it_matters": "BIS, ભારતીય ધોરણો, ગ્રાહક સુરક્ષા અને ગુણવત્તા નિયંત્રણ જેવા વિષયો માટે સીધો પરીક્ષાલક્ષી મુદ્દો.",
-      "static_link": "",
+      "static_link": "Bureau of Indian Standards · BIS Act, 2016 · Indian Standards · Consumer Protection",
+      "exam_focus": "ધોરણ નંબર IS 20256:2026, BISનું કાર્ય, બે વય-શ્રેણી અને voluntary certification.",
+      "prelims_traps": "IS 20256:2026 શાળાના જૂતાં માટે છે; પ્રમાણન હાલ voluntary છે. 3–8 અને 9+ બે વય જૂથ છે.",
+      "mains_angle": "બાળ સુરક્ષા, ઉત્પાદન ગુણવત્તા, ધોરણીકરણ, ગ્રાહક હિત અને સ્થાનિક ઉત્પાદનની ગુણવત્તા.",
+      "key_facts": [
+        "ધોરણ નંબર: IS 20256:2026.",
+        "BIS: ભારતની National Standards Body.",
+        "પ્રથમ કેટેગરી: અંદાજે 3થી 8 વર્ષનાં બાળકો માટે.",
+        "બીજી કેટેગરી: અંદાજે 9 વર્ષ અને તેથી વધુ વયના બાળકો/યુવાનો માટે.",
+        "પ્રકાશન: ડિસેમ્બર 2026; PIB અહેવાલ: 2 જાન્યુઆરી 2027.",
+        "પ્રમાણન હાલમાં Voluntary Certification હેઠળ ઉપલબ્ધ છે."
+      ],
+      "sources": [
+        {
+          "title": "PIB — BIS introduces first Indian Standard for School Shoes",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358469&reg=48&lang=2",
+          "published_at": "2027-01-02T14:16:00+05:30"
+        }
+      ],
       "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358469&reg=48&lang=2",
       "image_url": null,
       "image_caption": null,
@@ -109,9 +243,26 @@
       "priority": "HIGH",
       "title": "ભારતીય વાયુયાન નિયમ, 2026 અમલમાં",
       "summary": "Bharatiya Vayuyan Niyam, 2026 1 જાન્યુઆરી 2027થી અમલમાં આવ્યા. આ નિયમો Aircraft Rules, 1937 અને Aircraft Rules, 1920ના Part IXનું સ્થાન લે છે. તેમાં વિમાન નોંધણી, Airworthiness, કર્મચારી લાઇસન્સ, એરોડ્રોમ કામગીરી અને હવાઈ નેવિગેશન સેવાઓ આવરી લેવાઈ છે.",
-      "in_depth": "",
+      "in_depth": "Bharatiya Vayuyan Niyam, 2026 નાગરિક ઉડ્ડયન ક્ષેત્રના નિયમનકારી માળખાને આધુનિક બનાવે છે. આ નિયમો 1 જાન્યુઆરી 2027થી અમલમાં આવ્યા અને Aircraft Rules, 1937 તેમજ Aircraft Rules, 1920ના Part IXનું સ્થાન લે છે. તેમાં વિમાન નોંધણી, airworthiness, કર્મચારી લાઇસન્સ, એરોડ્રોમ કામગીરી અને હવાઈ નેવિગેશન સેવાઓ જેવા ક્ષેત્રો આવરી લેવાયા છે. પરીક્ષા માટે નિયમોનું નામ, અમલ તારીખ, કયા જૂના નિયમો બદલાયા અને કયા ક્ષેત્રોનું નિયમન થાય છે તે મુખ્ય બાબતો છે. નિયમો અને મૂળ કાયદા વચ્ચેનો ભેદ જાળવવો જરૂરી છે.",
       "why_it_matters": "નવા કાયદા/નિયમો, નાગરિક ઉડ્ડયન અને કેન્દ્ર સરકારના નિયમનકારી માળખા માટે મહત્વપૂર્ણ.",
-      "static_link": "",
+      "static_link": "Bharatiya Vayuyan Adhiniyam, 2024 · Civil Aviation · DGCA · Aircraft Registration · Airworthiness",
+      "exam_focus": "નિયમોનું નામ, 1 જાન્યુઆરી 2027 અમલ, Aircraft Rules 1937 અને 1920 Part IX સાથેનો સંબંધ.",
+      "prelims_traps": "Bharatiya Vayuyan Niyam, 2026 નિયમો છે; Bharatiya Vayuyan Adhiniyam, 2024 કાયદો છે. નિયમો Aircraft Rules, 1937 અને 1920ના Part IXનું સ્થાન લે છે.",
+      "mains_angle": "નાગરિક ઉડ્ડયનનું નિયમન, સલામતી ધોરણો, લાઇસન્સિંગ, એરોડ્રોમ અને હવાઈ પરિવહન ક્ષેત્રમાં સંસ્થાકીય સુધારા.",
+      "key_facts": [
+        "કાનૂની આધાર: Bharatiya Vayuyan Adhiniyam, 2024.",
+        "અમલ તારીખ: 1 જાન્યુઆરી 2027.",
+        "નિયમોની સંખ્યા: 220.",
+        "રચના: 8 અધ્યાય અને 6 અનુસૂચિઓ.",
+        "જૂના Aircraft Rules, 1937નું સ્થાન લે છે."
+      ],
+      "sources": [
+        {
+          "title": "PIB Backgrounder — Bharatiya Vayuyan Niyam, 2026",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2332687&lang=2&reg=48",
+          "published_at": "2026-11-04T18:11:00+05:30"
+        }
+      ],
       "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2332687&lang=2&reg=48",
       "image_url": null,
       "image_caption": null,
@@ -119,6 +270,221 @@
       "event_date": "2027-01-01",
       "published_at": "2026-11-04T18:11:00+05:30",
       "id": "2027-01-02-daily-7"
+    },
+    {
+      "date": "02-01-2027",
+      "category": "National",
+      "priority": "VERY HIGH",
+      "title": "Delimitation Commissionની રચના: ન્યાયમૂર્તિ સતીશ ચંદ્ર શર્મા અધ્યક્ષ",
+      "summary": "કેન્દ્ર સરકારે 30 ડિસેમ્બર 2026ના રોજ Delimitation Act, 2026ની કલમ 3 હેઠળ Delimitation Commissionની રચના કરી. નિવૃત્ત સુપ્રીમ કોર્ટ ન્યાયમૂર્તિ સતીશ ચંદ્ર શર્માને અધ્યક્ષ બનાવાયા; મુખ્ય ચૂંટણી કમિશનર જ્ઞાનેશ કુમાર પદેન સભ્ય છે અને સંબંધિત રાજ્યોના State Election Commissioners પણ પદેન સભ્ય રહેશે. સૂચના પ્રકાશિત થયાની તારીખથી આયોગનો કાર્યકાળ બે વર્ષનો રહેશે.",
+      "in_depth": "Delimitation એટલે લોકસભા અને વિધાનસભા જેવા પ્રતિનિધિગૃહો માટેના મતવિસ્તારોની સીમાઓ અને બેઠકોનું કાનૂની પુનઃનિર્ધારણ. Delimitation Commission કાયદા હેઠળ રચાતું સ્વતંત્ર આયોગ છે, જે મતવિસ્તારોનું પુનઃરચન કરવા માટે જવાબદાર હોય છે. 30 ડિસેમ્બર 2026ની Gazette notificationમાં આયોગની રચના અને સભ્યો દર્શાવાયા છે. આયોગના અધ્યક્ષ નિવૃત્ત સુપ્રીમ કોર્ટ ન્યાયમૂર્તિ સતીશ ચંદ્ર શર્મા છે; Chief Election Commissioner અને સંબંધિત State Election Commissioners પદેન સભ્યો છે. કાર્યકાળ બે વર્ષનો છે. આયોગની રચના વિશેના તથ્યો અને ભવિષ્યમાં થનારા સીમાંકનના પરિણામોને અલગ રાખવા—આ સૂચના માત્ર રચના/સભ્યપદ/કાર્યકાળ નક્કી કરે છે.",
+      "why_it_matters": "બંધારણીય-ચૂંટણીય પ્રક્રિયા, પ્રતિનિધિત્વ, મતવિસ્તારો અને Delimitation Act સાથે જોડાયેલો રાષ્ટ્રીય પોલિટી મુદ્દો.",
+      "static_link": "Constitution · Election Commission of India · Delimitation Act, 2026 · Lok Sabha · State Legislative Assemblies",
+      "exam_focus": "આયોગની રચનાની તારીખ, અધ્યક્ષ, પદેન સભ્યો, કલમ 3 અને બે વર્ષનો કાર્યકાળ.",
+      "prelims_traps": "અધ્યક્ષ નિવૃત્ત સુપ્રીમ કોર્ટ ન્યાયમૂર્તિ છે; Chief Election Commissioner પદેન સભ્ય છે. કાર્યકાળ Gazette notificationની તારીખથી બે વર્ષનો છે.",
+      "mains_angle": "મતવિસ્તારોનું સીમાંકન, એક વ્યક્તિ-એક મતના સિદ્ધાંત સાથે પ્રતિનિધિત્વ, લોકશાહી સમાનતા અને ચૂંટણી વ્યવસ્થાની વિશ્વસનીયતા.",
+      "key_facts": [
+        "Gazette notification: 30 ડિસેમ્બર 2026; S.O. 7024(E).",
+        "કાનૂની આધાર: Delimitation Act, 2026ની કલમ 3.",
+        "અધ્યક્ષ: નિવૃત્ત સુપ્રીમ કોર્ટ ન્યાયમૂર્તિ Justice Satish Chandra Sharma.",
+        "Chief Election Commissioner Gyanesh Kumar: પદેન સભ્ય.",
+        "સંબંધિત રાજ્યોના State Election Commissioners: પદેન સભ્યો.",
+        "કાર્યકાળ: સૂચના પ્રકાશિત થયાથી બે વર્ષ."
+      ],
+      "sources": [
+        {
+          "title": "The Gazette of India — S.O. 7024(E), constitution of Delimitation Commission",
+          "url": "https://egazette.gov.in/WriteReadData/2026/279174.pdf",
+          "published_at": "2026-12-30"
+        }
+      ],
+      "url": "https://egazette.gov.in/WriteReadData/2026/279174.pdf",
+      "image_url": null,
+      "image_caption": null,
+      "image_credit": null,
+      "event_date": "2026-12-30",
+      "published_at": "2026-12-30",
+      "id": "2027-01-02-daily-8"
+    },
+    {
+      "date": "02-01-2027",
+      "category": "Gujarat",
+      "priority": "VERY HIGH",
+      "title": "Justice Manash Ranjan Pathakની ગુજરાત હાઇકોર્ટના મુખ્ય ન્યાયમૂર્તિ તરીકે નિમણૂક",
+      "summary": "ભારતના રાષ્ટ્રપતિએ 31 ડિસેમ્બર 2026ની સૂચના દ્વારા ન્યાયમૂર્તિ Manash Ranjan Pathakને ગુજરાત હાઇકોર્ટના મુખ્ય ન્યાયમૂર્તિ તરીકે નિયુક્ત કર્યા. આ નિમણૂક બંધારણના અનુચ્છેદ 217(1) હેઠળ કરવામાં આવી છે અને તેઓ પદભાર સંભાળે તે તારીખથી અમલમાં આવશે.",
+      "in_depth": "ભારતીય બંધારણનો અનુચ્છેદ 217 હાઇકોર્ટના ન્યાયમૂર્તિઓની નિમણૂક અને કાર્યકાળ સાથે સંબંધિત છે. અનુચ્છેદ 217(1) હેઠળ રાષ્ટ્રપતિ હાઇકોર્ટના મુખ્ય ન્યાયમૂર્તિ અને અન્ય ન્યાયમૂર્તિઓની નિમણૂક કરે છે. Department of Justiceની 31 ડિસેમ્બર 2026ની સૂચનામાં Justice Manash Ranjan Pathakને Gujarat High Courtના Chief Justice તરીકે નિયુક્ત કરાયા છે. સૂચનામાં સ્પષ્ટ છે કે નિમણૂક તેઓ પદભાર સંભાળે તે તારીખથી અમલમાં આવશે. તેથી notification date અને charge-assumption dateને એક જ તારીખ તરીકે ન લખવી.",
+      "why_it_matters": "ગુજરાત-વિશેષ વર્તમાન પ્રવાહ સાથે બંધારણીય જોગવાઈ અને ન્યાયતંત્રની નિમણૂક પ્રક્રિયા બંને આવરી લેતો મુદ્દો.",
+      "static_link": "Indian Constitution · Article 217 · High Courts · President of India · Department of Justice",
+      "exam_focus": "નામ, પદ, ગુજરાત હાઇકોર્ટ, સૂચનાની તારીખ અને અનુચ્છેદ 217(1).",
+      "prelims_traps": "31 ડિસેમ્બર 2026 સૂચનાની તારીખ છે; નિમણૂક પદભાર સંભાળે તે તારીખથી અમલમાં આવે છે.",
+      "mains_angle": "ન્યાયતંત્રની સ્વતંત્રતા, હાઇકોર્ટનું બંધારણીય સ્થાન અને ન્યાયમૂર્તિઓની નિમણૂક પ્રક્રિયા.",
+      "key_facts": [
+        "નિમણૂકની સૂચના: 31 ડિસેમ્બર 2026.",
+        "ન્યાયમૂર્તિ: Justice Manash Ranjan Pathak.",
+        "પદ: Chief Justice, Gujarat High Court.",
+        "બંધારણીય આધાર: Article 217(1).",
+        "અમલ: તેઓ પદભાર સંભાળે તે તારીખથી."
+      ],
+      "sources": [
+        {
+          "title": "Department of Justice — Notification No. K-13019/01/2026-US.I/II",
+          "url": "https://www.doj.gov.in/static/uploads/2026/12/0080ce5ce62d4ecbbfb32d35da417375.pdf",
+          "published_at": "2026-12-31"
+        }
+      ],
+      "url": "https://www.doj.gov.in/static/uploads/2026/12/0080ce5ce62d4ecbbfb32d35da417375.pdf",
+      "image_url": null,
+      "image_caption": null,
+      "image_credit": null,
+      "event_date": "2026-12-31",
+      "published_at": "2026-12-31",
+      "id": "2027-01-02-daily-9"
+    },
+    {
+      "date": "02-01-2027",
+      "category": "Environment",
+      "priority": "VERY HIGH",
+      "title": "કુનો નેશનલ પાર્કમાં પાંચ ચિત્તા બચ્ચાંનો જન્મ: ભારતમાં સંખ્યા 68",
+      "summary": "1 જાન્યુઆરી 2027ના રોજ મધ્યપ્રદેશના Kuno National Parkમાં સાત વર્ષની માદા ચિત્તા Veeraએ પાંચ બચ્ચાંને જન્મ આપ્યો. આ Veeraનો બીજો litter છે. PIB મુજબ આ જન્મ પછી ભારતમાં ચિત્તાઓની કુલ સંખ્યા 68 થઈ, જેમાં 49 ભારતમાં જન્મેલા ચિત્તાનો સમાવેશ થાય છે.",
+      "in_depth": "Project Cheetahનો હેતુ ભારતમાં ચિત્તાની પુનઃસ્થાપના અને જૈવવિવિધતા સંરક્ષણને આગળ વધારવાનો છે. 1 જાન્યુઆરી 2027ના રોજ કુનો નેશનલ પાર્કમાં સાત વર્ષની માદા Veeraએ પાંચ બચ્ચાંને જન્મ આપ્યો. આ તેનો બીજો litter છે. PIBના અહેવાલ પ્રમાણે આ ઘટનાથી ભારતમાં કુલ ચિત્તા સંખ્યા 68 થઈ, જેમાં 49 ભારતમાં જન્મેલા છે. કુનો નેશનલ પાર્ક મધ્યપ્રદેશમાં આવેલો છે. આ મુદ્દાને વન્યજીવન સંરક્ષણ, species reintroduction, habitat management અને માનવ-વન્યજીવન સહઅસ્તિત્વ જેવા સ્થિર પર્યાવરણ વિષયો સાથે જોડવો.",
+      "why_it_matters": "ભારતમાં વન્યજીવન પુનઃસ્થાપન, રાષ્ટ્રીય ઉદ્યાનો, જૈવવિવિધતા અને Project Cheetah સાથે સીધો સંબંધ.",
+      "static_link": "Project Cheetah · Kuno National Park · Madhya Pradesh · Wildlife Protection · Biodiversity",
+      "exam_focus": "પાર્કનું રાજ્ય, માદા ચિત્તાનું નામ, બચ્ચાંની સંખ્યા અને કુલ/ભારતમાં જન્મેલી ચિત્તા સંખ્યા.",
+      "prelims_traps": "કુલ ચિત્તા 68 છે; તેમાં 49 ભારતમાં જન્મેલા છે. સ્થળ કુનો નેશનલ પાર્ક, મધ્યપ્રદેશ છે.",
+      "mains_angle": "વન્યજીવન પુનઃસ્થાપનના પર્યાવરણીય લાભ, habitat protection, monitoring, veterinary care અને પ્રોજેક્ટ અમલીકરણના પડકારો.",
+      "key_facts": [
+        "જન્મ તારીખ: 1 જાન્યુઆરી 2027.",
+        "સ્થળ: Kuno National Park, Madhya Pradesh.",
+        "માદા ચિત્તાનું નામ: Veera; ઉંમર: 7 વર્ષ.",
+        "બચ્ચાં: પાંચ; Veeraનો બીજો litter.",
+        "ભારતમાં કુલ ચિત્તા: 68.",
+        "ભારતમાં જન્મેલા ચિત્તા: 49."
+      ],
+      "sources": [
+        {
+          "title": "PIB — Five Cheetah Cubs Born at Kuno National Park on New Year’s Day",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358273&lang=2&reg=48",
+          "published_at": "2027-01-01"
+        }
+      ],
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358273&lang=2&reg=48",
+      "image_url": null,
+      "image_caption": null,
+      "image_credit": null,
+      "event_date": "2027-01-01",
+      "published_at": "2027-01-01",
+      "id": "2027-01-02-daily-10"
+    },
+    {
+      "date": "02-01-2027",
+      "category": "Environment",
+      "priority": "VERY HIGH",
+      "title": "Iron & Steel ક્ષેત્ર માટે Greenhouse Gas Emission Intensity લક્ષ્યાંકો જાહેર",
+      "summary": "કેન્દ્ર સરકારે 29 ડિસેમ્બર 2026ના રોજ Carbon Credit Trading Scheme (CCTS) હેઠળ Iron and Steel ક્ષેત્ર માટે Greenhouse Gas Emission Intensity (GEI) લક્ષ્યાંકો જાહેર કર્યા. આથી 255 વધુ obligated entities ભારતીય Carbon Marketના compliance mechanism હેઠળ આવ્યાં અને કુલ આવરણ 745 obligated entities થયું.",
+      "in_depth": "Emission intensity એટલે ઉત્પાદનના એકમ દીઠ ગ્રીનહાઉસ ગેસ ઉત્સર્જન. તેથી GEI લક્ષ્યાંકો ઉત્પાદનનું કુલ પ્રમાણ નહીં, પરંતુ ઉત્પાદનની તુલનામાં ઉત્સર્જન કેટલું છે તે માપે છે. Carbon Credit Trading Scheme, 2023 ભારતીય Carbon Market માટેનું માળખું આપે છે. જાહેર કરાયેલા લક્ષ્યાંકો હેઠળ નિર્ધારિત મર્યાદાથી ઓછું emission intensity હાંસલ કરનાર obligated entitiesને Carbon Credit Certificates મળી શકે છે; લક્ષ્યાંક પૂર્ણ ન કરનાર સંસ્થાઓએ shortfall જેટલા પ્રમાણપત્રો surrender કરવા પડે છે. Iron & Steel ક્ષેત્ર ઉમેરાયા પછી compliance mechanismમાં કુલ 745 entities આવરી લેવાઈ છે.",
+      "why_it_matters": "પર્યાવરણ નીતિ, ઔદ્યોગિક ઉત્સર્જન, Carbon Market, net-zero અને ઊર્જા-સઘન ઉદ્યોગો સાથે સંબંધિત રાષ્ટ્રીય મુદ્દો.",
+      "static_link": "Carbon Credit Trading Scheme, 2023 · Indian Carbon Market · Greenhouse Gases · Net Zero · Iron & Steel Industry",
+      "exam_focus": "નવું આવરી લેવાયેલ ક્ષેત્ર, 255 obligated entities, કુલ 745 અને Carbon Credit Certificatesની વ્યવસ્થા.",
+      "prelims_traps": "GEIનો અર્થ emission intensity—પ્રતિ એકમ ઉત્પાદન ઉત્સર્જન. ઓછું ઉત્સર્જન લક્ષ્યાંક કરતાં સારું હોય તો certificates મળે; લક્ષ્યાંક ચૂકે તો shortfall મુજબ surrender કરવાની ફરજ.",
+      "mains_angle": "ભારતના climate commitments અને ઔદ્યોગિક સ્પર્ધાત્મકતા વચ્ચે સંતુલન, carbon pricing, clean technology અને emissions monitoring.",
+      "key_facts": [
+        "Notification date: 29 ડિસેમ્બર 2026; PIB અહેવાલ: 1 જાન્યુઆરી 2027.",
+        "યોજના: Carbon Credit Trading Scheme, 2023.",
+        "નવું ક્ષેત્ર: Iron and Steel.",
+        "નવા obligated entities: 255.",
+        "Compliance mechanism હેઠળ કુલ entities: 745.",
+        "લક્ષ્યાંકથી ઓછું emission intensity: Carbon Credit Certificates મેળવવાની પાત્રતા.",
+        "લક્ષ્યાંક ચૂકે: shortfall મુજબ certificates surrender કરવાના."
+      ],
+      "sources": [
+        {
+          "title": "PIB — Government notifies GEI Targets for Iron and Steel Sector",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358019&lang=1&reg=3",
+          "published_at": "2027-01-01"
+        }
+      ],
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358019&lang=1&reg=3",
+      "image_url": null,
+      "image_caption": null,
+      "image_credit": null,
+      "event_date": "2026-12-29",
+      "published_at": "2027-01-01",
+      "id": "2027-01-02-daily-11"
+    },
+    {
+      "date": "02-01-2027",
+      "category": "National",
+      "priority": "HIGH",
+      "title": "SAJAG Dashboard: ગ્રાહક ફરિયાદોના ડેટા વિશ્લેષણ અને વહેલી ચેતવણી માટે નવી વ્યવસ્થા",
+      "summary": "કેન્દ્રીય ગ્રાહક બાબતોના મંત્રાલયે 1 જાન્યુઆરી 2027ના રોજ SAJAG (Statistical Alert & Objective Analysis of Grievances) Dashboard શરૂ કર્યું. તે National Consumer Helpline (NCH)માં આવતી ફરિયાદોના પ્રકાર, સ્થિતિ, વિસ્તાર અને વલણોનું વિશ્લેષણ કરે છે અને કોઈ કંપની, ક્ષેત્ર અથવા શહેરમાં ફરિયાદો અચાનક વધે તો alert આપી શકે છે.",
+      "in_depth": "SAJAG Dashboardનો હેતુ ગ્રાહક ફરિયાદોના આંકડાને માત્ર નોંધવા કરતાં આગળ જઈને trend analysis અને early warning માટે ઉપયોગ કરવાનો છે. તેમાં ફરિયાદોની સંખ્યા, status, registration channels, consumer feedback, ભૌગોલિક વિતરણ અને refundsનું live view મળે છે. Dashboardનું statistical alert model કોઈ કંપની, sector અથવા city સામે ફરિયાદોમાં અસામાન્ય વધારો ઓળખી શકે છે. PIB મુજબ National Consumer Helplineએ 25 એપ્રિલ 2025થી 30 નવેમ્બર 2026 દરમિયાન pre-litigation સ્તરે ₹165 કરોડથી વધુ refunds સુલભ કરાવ્યા. 2026માં સરેરાશ માસિક ફરિયાદો લગભગ 2.18 લાખ હતી, જ્યારે 2017માં આ આંકડો લગભગ 37,000 હતો.",
+      "why_it_matters": "ઈ-ગવર્નન્સ, ગ્રાહક અધિકારો, ફરિયાદ નિવારણ, ડેટા એનાલિટિક્સ અને ડિજિટલ જાહેર સેવા સાથે સંબંધિત મહત્વપૂર્ણ મુદ્દો.",
+      "static_link": "National Consumer Helpline · Consumer Protection Act, 2019 · CCPA · e-Governance · Data Analytics",
+      "exam_focus": "SAJAGનું પૂરું નામ, મંત્રાલય, NCHની ભૂમિકા, 1915 helpline અને dashboardના મુખ્ય ઉપયોગ.",
+      "prelims_traps": "SAJAG ફરિયાદોની દેખરેખ/વિશ્લેષણ માટેનું dashboard છે; તે પોતે અદાલત કે ગ્રાહક વિવાદ નિવારણ ટ્રિબ્યુનલ નથી. NCHનો toll-free નંબર 1915 છે.",
+      "mains_angle": "ફરિયાદ ડેટાથી વહેલી સરકારી કાર્યવાહી, ગ્રાહક સુરક્ષા, ડિજિટલ સમાવેશ, ફરિયાદ નિવારણની અસરકારકતા અને ડેટા ગોપનીયતાની જરૂરિયાત.",
+      "key_facts": [
+        "પૂર્ણ નામ: Statistical Alert & Objective Analysis of Grievances.",
+        "શરૂઆત: 1 જાન્યુઆરી 2027; Ministry of Consumer Affairs, Food & Public Distribution.",
+        "NCH toll-free નંબર: 1915; 17 ભાષાઓમાં ઉપલબ્ધ.",
+        "Refunds: ₹165 કરોડથી વધુ (25-04-2025થી 30-11-2026).",
+        "સરેરાશ માસિક ફરિયાદો: 2017માં આશરે 37,000; 2026માં 2.18 લાખ.",
+        "Dashboard કંપની, ક્ષેત્ર અથવા શહેરમાં ફરિયાદના અસામાન્ય વધારા અંગે alert આપે છે."
+      ],
+      "sources": [
+        {
+          "title": "PIB — SAJAG Dashboard launched to strengthen monitoring of consumer grievances",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358155&lang=1&reg=3",
+          "published_at": "2027-01-01"
+        }
+      ],
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358155&lang=1&reg=3",
+      "image_url": null,
+      "image_caption": null,
+      "image_credit": null,
+      "event_date": "2027-01-01",
+      "published_at": "2027-01-01",
+      "id": "2027-01-02-daily-12"
+    },
+    {
+      "date": "02-01-2027",
+      "category": "National",
+      "priority": "HIGH",
+      "title": "Railways (Amendment) Act, 2026: High-Speed Rail માટે 'Notified Railway' શ્રેણી",
+      "summary": "Railways (Amendment) Act, 2026 દ્વારા Railways Act, 1989માં સુધારા કરીને Section 2C હેઠળ 'Notified Railway' નામની ત્રીજી શ્રેણી ઉમેરવામાં આવી. આ માળખું High-Speed Rail જેવી વિશેષ રેલ પ્રણાલીઓને અલગથી સૂચિત નિયમો હેઠળ આવરી શકે છે અને PPP projectsને પણ લાગુ પડી શકે છે.",
+      "in_depth": "જૂના કાનૂની માળખામાં Government Railway અને Non-Government Railway—બે શ્રેણીઓ માન્ય હતી. સુધારાથી Section 2C હેઠળ Notified Railway નામની ત્રીજી શ્રેણી ઉમેરાઈ. કેન્દ્ર સરકાર વિશેષ રેલ પ્રણાલીઓને સૂચિત કરી તેમના માટે અલગ નિયમો ઘડી શકે છે. PIBના સ્પષ્ટીકરણ મુજબ High-Speed Rail તેનો ઉદાહરણ છે; Maglev અને Hyperloop જેવી નવી પરિવહન તકનીકો માટે પણ આ માળખું ઉપયોગી બની શકે છે. આનો અર્થ એ નથી કે ભારતમાં Hyperloop પહેલેથી કાર્યરત થઈ ગયું છે. સુધારામાં માળખાગત નાણાંકીય વ્યવસ્થા, જમીન વિકાસ, મુસાફર સુરક્ષા અને રેલવે સંપત્તિ/સલામતી સંબંધિત દંડની જોગવાઈઓ પણ સમજાવવામાં આવી છે.",
+      "why_it_matters": "ભારતીય રેલવે કાયદા, પરિવહન ઇન્ફ્રાસ્ટ્રક્ચર, જાહેર-ખાનગી ભાગીદારી અને નવી પરિવહન ટેક્નોલોજી સાથે સંબંધિત રાષ્ટ્રીય મુદ્દો.",
+      "static_link": "Railways Act, 1989 · Section 2C · High-Speed Rail · PPP · Transit-Oriented Development",
+      "exam_focus": "સુધારેલો મૂળ કાયદો, Section 2C, Notified Railway અને ઉદાહરણરૂપ નવી ટેક્નોલોજી.",
+      "prelims_traps": "Notified Railway ત્રીજી શ્રેણી છે; પહેલાં બે Government અને Non-Government Railway હતી. Maglev/Hyperloopનો ઉલ્લેખ ભવિષ્યની શક્ય ટેક્નોલોજી તરીકે છે, હાલની કાર્યરત સેવા તરીકે નહીં.",
+      "mains_angle": "રેલવે આધુનિકીકરણ, વિશેષ રેલ પ્રણાલીઓ માટે અલગ નિયમન, PPP, જમીન વિકાસ, નાણાંકીય ટકાઉપણું અને મુસાફર સુરક્ષા.",
+      "key_facts": [
+        "સુધારાયેલ કાયદો: Railways Act, 1989.",
+        "નવી જોગવાઈ: Section 2C.",
+        "નવી શ્રેણી: Notified Railway.",
+        "ઉદાહરણ: High-Speed Rail; Maglev અને Hyperloop જેવી તકનીકો માટે ભવિષ્યમાં લવચીક માળખું.",
+        "PPP projectsને પણ ખાસ સૂચિત નિયમો હેઠળ આવરી શકાય છે.",
+        "PIB Backgrounderની તારીખ: 1 જાન્યુઆરી 2027."
+      ],
+      "sources": [
+        {
+          "title": "PIB — Railways (Amendment) Act, 2026: Frequently Asked Questions",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358034&lang=2&reg=48",
+          "published_at": "2027-01-01"
+        },
+        {
+          "title": "PIB Backgrounder — Railways (Amendment) Act, 2026",
+          "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2027/jan/doc_10908_20270101_12035301.pdf",
+          "published_at": "2027-01-01"
+        }
+      ],
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358034&lang=2&reg=48",
+      "image_url": null,
+      "image_caption": null,
+      "image_credit": null,
+      "event_date": "2027-01-01",
+      "published_at": "2027-01-01",
+      "id": "2027-01-02-daily-13"
     },
     {
       "date": "26-01-2026",
@@ -129,6 +495,31 @@
       "in_depth": "FTAનો અર્થ Free Trade Agreement—ભાગીદાર દેશો/બ્લોક વચ્ચે માલ અને સેવાઓના વેપારમાં tariff અને અન્ય વેપાર અવરોધ ઘટાડવા માટેનું કરાર માળખું. 2024-25માં ભારત-EU merchandise trade આશરે USD 136.54 billion હતું; તેમાં ભારતની EU તરફની નિકાસ USD 75.85 billion હતી. Services trade 2024માં USD 83.10 billion નોંધાયો. ભારતે સંવેદનશીલ કૃષિ ઉત્પાદનો અને dairy ક્ષેત્ર માટે market access ન આપીને policy safeguards જાળવી હોવાનું PIBએ જણાવ્યું. પરીક્ષામાં 'negotiations concluded' અને 'agreement in force' વચ્ચેનો તફાવત યાદ રાખવો: 27 જાન્યુઆરીની જાહેરાત વાટાઘાટો પૂર્ણ થવાની હતી; તે દિવસે તરત અમલમાં આવ્યો એવું કહેવું ખોટું છે.",
       "why_it_matters": "Group-B Mainsના International Events, Economy, trade policy, MSME અને globalisation વિભાગ સાથે સીધો સંબંધ; Prelims માટે 16th Summit, USD 24 trillion, 2 billion people, 99% exports અને sensitive dairy/agriculture safeguards.",
       "static_link": "Free Trade Agreement · Tariffs · European Union · Merchandise Trade · Services Trade · MSME",
+      "exam_focus": "",
+      "prelims_traps": "",
+      "mains_angle": "",
+      "key_facts": [
+        "તારીખ: 27 જાન્યુઆરી 2026; 16મો India–EU Summit.",
+        "જાહેરાત: India–EU FTA માટેની વાટાઘાટો પૂર્ણ થઈ.",
+        "સંયુક્ત બજાર: USD 24 trillionથી વધુ; આશરે 2 અબજ લોકો.",
+        "ભારતના export trade valueના 99%થી વધુને market accessનો ઉલ્લેખ.",
+        "2024-25 merchandise trade: USD 136.54 billion; ભારતની નિકાસ: USD 75.85 billion.",
+        "2024 services trade: USD 83.10 billion.",
+        "ભારતે sensitive agriculture products અને dairy sectorને market accessમાંથી સુરક્ષિત રાખ્યા.",
+        "Negotiations concludedનો અર્થ તરત અમલમાં આવવું નથી; formal signing/ratification/implementation આગળની પ્રક્રિયા છે."
+      ],
+      "sources": [
+        {
+          "title": "PIB — India and European Union Trade Agreement factsheet",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219146&lang=1&reg=3",
+          "published_at": "2026-01-27"
+        },
+        {
+          "title": "PIB — India–EU Free Trade Agreement Concluded",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219065&lang=1&reg=3&v=3",
+          "published_at": "2026-01-27"
+        }
+      ],
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219146&lang=1&reg=3",
       "image_url": null,
       "image_caption": null,
@@ -146,6 +537,25 @@
       "in_depth": "આ નિયમો Gujarat subordinate servicesની Class III Group-A અને Group-B ભરતી માટે common preliminary examination અને અલગ main examinationનું માળખું નક્કી કરે છે. Gazetteમાં Article 309 હેઠળ રાજ્યપાલ દ્વારા નિયમો બનાવ્યાનો ઉલ્લેખ છે. Prelims 150 ગુણ/2 કલાકનું objective MCQ paper છે; GA & Current Affairs માટે 30 ગુણ છે. Group-B mains 200 ગુણ/2 કલાકનું objective paper છે, જેમાં Current Affairs અને Government Schemes માટે અલગ-અલગ 30 ગુણ છે. Group-A mainsમાં Gujarati 100, English 100 અને General Studies 150—ત્રણેય descriptive papers 3 કલાકના છે. Prelims અને Group-Bમાં દરેક ખોટા જવાબે 0.25 negative marking છે; Gazetteમાં 'Not attempted' વિકલ્પ પસંદ કરવાથી negative mark ન લાગવાનો પણ નિયમ છે.",
       "why_it_matters": "આ સીધો CCE-specific current affairs અને exam awareness મુદ્દો છે. ઉમેદવારે prelims GA/CAના 30 ગુણ અને Group-B mainsના CA 30 + schemes 30 ગુણને આધારે study priority નક્કી કરવી.",
       "static_link": "Article 309 · Gujarat Government Gazette · GSSSB · Prelims · Group-A Mains · Group-B Mains",
+      "exam_focus": "",
+      "prelims_traps": "",
+      "mains_angle": "",
+      "key_facts": [
+        "Gazette પ્રકાશન તારીખ: 22 જાન્યુઆરી 2026.",
+        "Notification No.: GS/2026/01/0125/K.",
+        "નિયમોનું નામ: Gujarat Subordinate Services, Class III (Group-A and Group-B) (CCE) Rules, 2026.",
+        "નવા નિયમો દ્વારા 2023ના અગાઉના નિયમો supersede/repeal થયા.",
+        "Common Prelims: 150 ગુણ, 120 મિનિટ; GA & Current Affairs: 30 ગુણ.",
+        "Group-B Mains: 200 ગુણ, 120 મિનિટ; Current Affairs: 30 અને Government Schemes: 30 ગુણ.",
+        "Group-A Mains: 350 ગુણ—Gujarati 100, English 100, General Studies 150; દરેક paper 3 કલાક, descriptive."
+      ],
+      "sources": [
+        {
+          "title": "Gujarat Government Gazette — CCE Rules 2026, Appendix F/G/H",
+          "url": "https://examconnect.in/wp-content/uploads/2026/01/gsssb-cce-syllabus-2026-and-rules.pdf",
+          "published_at": "2026-01-22"
+        }
+      ],
       "url": "https://examconnect.in/wp-content/uploads/2026/01/gsssb-cce-syllabus-2026-and-rules.pdf",
       "image_url": null,
       "image_caption": null,
@@ -163,6 +573,24 @@
       "in_depth": "આ weightageથી સ્પષ્ટ થાય છે કે માત્ર headline યાદ રાખવી પૂરતી નથી. Group-B માટે ઘટના, સ્થળ, સંસ્થા/મંત્રાલય, યોજના, નીતિનો હેતુ, લાભાર્થી, અમલીકરણ સંસ્થા અને Gujarat-specific static link પણ તૈયાર કરવો જોઈએ. Group-A માટે current affairsને General Studiesના analytical/descriptive answersમાં વાપરી શકાય તેવી રીતે—background, impact, challenges અને way forward—સમજવું. આ study recommendation છે, Gazetteમાં દર્શાવેલી અલગ syllabus line નથી.",
       "why_it_matters": "અભ્યાસ સમય ફાળવવા માટે સીધો official reference: Prelimsમાં 30 marks; Group-B mainsમાં Current Affairs + Schemes મળીને 60 marks.",
       "static_link": "GSSSB CCE 2026 Rules · Appendix-F (Prelims) · Appendix-G (Mains)",
+      "exam_focus": "",
+      "prelims_traps": "",
+      "mains_angle": "",
+      "key_facts": [
+        "Prelims total: 150 ગુણ; 2 કલાક; MCQ.",
+        "Prelims General Awareness & Current Affairs: 30 ગુણ.",
+        "Group-B Mains: 200 ગુણ; 2 કલાક; objective type.",
+        "Group-B Current Affairs: 30 ગુણ; Government Schemes: 30 ગુણ.",
+        "Group-Bમાં Gujarat History & Geography 20, Cultural Heritage 10, Economy/NITI Aayog 20, Public Administration & Governance 20 અને Science/Environment/IT 20 ગુણ.",
+        "Group-A Mains descriptive: Gujarati 100, English 100, General Studies 150."
+      ],
+      "sources": [
+        {
+          "title": "Gujarat Government Gazette — Appendix F and G",
+          "url": "https://examconnect.in/wp-content/uploads/2026/01/gsssb-cce-syllabus-2026-and-rules.pdf",
+          "published_at": "2026-01-22"
+        }
+      ],
       "url": "https://examconnect.in/wp-content/uploads/2026/01/gsssb-cce-syllabus-2026-and-rules.pdf",
       "image_url": null,
       "image_caption": null,
@@ -180,6 +608,30 @@
       "in_depth": "ભારત-જર્મની વ્યૂહાત્મક ભાગીદારીના 25 વર્ષ 2025માં પૂર્ણ થયા અને 2026માં રાજદ્વારી સંબંધોના 75 વર્ષ મનાવવામાં આવ્યા. સંયુક્ત નિવેદનમાં સંરક્ષણ ઔદ્યોગિક સહકાર માટે roadmap, co-development/co-production, maritime cooperation, terrorism સામે સહકાર, trade & investment, semiconductors, critical minerals, digitalisation અને research જેવા ક્ષેત્રોનો સમાવેશ થાય છે. 2024માં goods and servicesનો દ્વિપક્ષીય વેપાર USD 50 billionથી વધુ હતો. CCE માટે યાદ રાખવું: Merz જર્મન Federal Chancellor હતા; ભારત-જર્મની મુલાકાત અમદાવાદમાં bilateral talks અને Sabarmati Ashram/Kite Festival સાથે જોડાઈ હતી.",
       "why_it_matters": "Group-B Mainsમાં International Events, foreign policy, trade, defence cooperation અને science/technology; Prelimsમાં દેશ-નેતા, મુલાકાતની તારીખો અને સંબંધોના વર્ષ.",
       "static_link": "Germany · European Union · Indo-Pacific · Strategic Partnership · Semiconductor ecosystem · Critical minerals",
+      "exam_focus": "",
+      "prelims_traps": "",
+      "mains_angle": "",
+      "key_facts": [
+        "મુલાકાત: 12–13 જાન્યુઆરી 2026.",
+        "મુલાકાત લેનાર: Germanyના Federal Chancellor Friedrich Merz.",
+        "ચાન્સેલર બન્યા પછી ભારતની પ્રથમ સત્તાવાર અને એશિયાની પ્રથમ મુલાકાત.",
+        "પ્રતિનિધિમંડળમાં 23 જર્મન CEOs/ઉદ્યોગ નેતાઓ હતા.",
+        "ભારત-જર્મની Strategic Partnershipના 25 વર્ષ 2025માં; રાજદ્વારી સંબંધોના 75 વર્ષ 2026માં.",
+        "2024માં goods & services trade USD 50 billionથી વધુ.",
+        "સહકારના ક્ષેત્રો: defence, semiconductors, critical minerals, technology, investment, research અને skilling."
+      ],
+      "sources": [
+        {
+          "title": "PIB — India–Germany Joint Statement",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2213744&lang=1&reg=1",
+          "published_at": "2026-01-12"
+        },
+        {
+          "title": "PIB — PM to meet German Chancellor Merz in Ahmedabad",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2212753&lang=1&reg=1",
+          "published_at": "2026-01-09"
+        }
+      ],
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2213744&lang=1&reg=1",
       "image_url": "https://www.newsarenaindia.com/_next/image?q=75&url=https%3A%2F%2Fimages.newsarenaindia.com%2Fmodi-and-germanjpg_1768201981124.jpg&w=1920",
       "image_caption": "અમદાવાદ આંતરરાષ્ટ્રીય પતંગ મહોત્સવમાં ભારત અને જર્મનીના નેતાઓ.",
@@ -197,6 +649,29 @@
       "in_depth": "સોમનાથ પ્રભાસ પાટણ, વેરાવળ નજીક સૌરાષ્ટ્રમાં આવેલું છે અને દ્વાદશ જ્યોતિર્લિંગ પરંપરામાં પ્રથમ સ્થાન સાથે જોડાય છે. પર્વનું કેન્દ્ર માત્ર ઐતિહાસિક ઘટનાની યાદ નહીં, પરંતુ મંદિરના પુનર્નિર્માણ, સંસ્કૃતિક સતતતા અને સામૂહિક પુનરુત્થાનનું સ્મરણ હતું. PIBએ 72 કલાકના અખંડ ઓમકાર જાપ, ભક્તિ સંગીત અને ધાર્મિક-સાંસ્કૃતિક કાર્યક્રમોનો ઉલ્લેખ કર્યો. PIB backgrounderમાં મંદિર તરફ વાર્ષિક 92–97 લાખ ભક્તો આવવાનો અંદાજ પણ આપ્યો છે. આ આંકડાને સત્તાવાર backgrounderનો અંદાજ તરીકે જ વાંચવો.",
       "why_it_matters": "GSSSB માટે ગુજરાતનો ઇતિહાસ, ધાર્મિક-સાંસ્કૃતિક વારસો, પ્રભાસ પાટણનું સ્થાન અને વારસો-પર્યટન સાથે જોડાયેલો ઉચ્ચ પ્રાથમિકતાનો મુદ્દો.",
       "static_link": "ગુજરાતનો દરિયાકાંઠો · પ્રભાસ પાટણ · દ્વાદશ જ્યોતિર્લિંગ · સરદાર પટેલ અને સોમનાથ પુનઃસ્થાપન",
+      "exam_focus": "",
+      "prelims_traps": "",
+      "mains_angle": "",
+      "key_facts": [
+        "પર્વની તારીખ: 8–11 જાન્યુઆરી 2026.",
+        "સ્થળ: સોમનાથ, પ્રભાસ પાટણ, વેરાવળ નજીક, ગુજરાત.",
+        "1026ના પ્રથમ નોંધાયેલા આક્રમણના 1,000 વર્ષનું સ્મરણ.",
+        "વર્તમાન પુનઃસ્થાપિત મંદિર 11 મે 1951એ ભક્તો માટે ફરી ખુલ્યું; 2026માં 75 વર્ષ.",
+        "72 કલાકનો અખંડ ઓમકાર જાપ કાર્યક્રમનો મુખ્ય ભાગ હતો.",
+        "PIB backgrounder મુજબ વાર્ષિક અંદાજિત દર્શનાર્થીઓ: 92–97 લાખ."
+      ],
+      "sources": [
+        {
+          "title": "PIB — Somnath Swabhiman Parv backgrounder",
+          "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=156890&lang=1&reg=3",
+          "published_at": "2026-01-10"
+        },
+        {
+          "title": "PIB — Somnath Swabhiman Parv programme note",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2213388&lang=1&reg=1",
+          "published_at": "2026-01-10"
+        }
+      ],
       "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=156890&lang=1&reg=3",
       "image_url": "https://wd-image.webdunia.com/processimg/720x/webp/_media/hi/img/article/2026-01/10/full/1768068195-8686.jpg",
       "image_caption": "સોમનાથ સ્વાભિમાન પર્વ દરમિયાન પ્રકાશિત સોમનાથ મંદિરની તસવીર.",
@@ -214,6 +689,29 @@
       "in_depth": "Regional Conferenceનો અભિગમ રાજ્યવ્યાપી summitથી આગળ જઈને પ્રદેશની સ્થાનિક ઔદ્યોગિક શક્તિ, રોકાણ અને રોજગારને કેન્દ્રિત કરવાનો છે. કચ્છ-સૌરાષ્ટ્ર માટે ceramics, engineering, ports & logistics, fisheries, petrochemicals, agro-food processing, minerals, green energy, skill development, startups, MSMEs અને tourism/culture મુખ્ય focus sectors હતા. Japan, South Korea, Rwanda અને Ukraine partner countries હતાં. PIBએ અગાઉ ઉત્તર ગુજરાતની conference મહેસાણામાં 9–10 ઑક્ટોબર 2025માં થઈ હતી અને દક્ષિણ/મધ્ય ગુજરાતની અનુગામી conferences સુરત અને વડોદરામાં એપ્રિલ/જૂન 2026 માટે દર્શાવી હતી.",
       "why_it_matters": "GSSSB CCEમાં ગુજરાતનું અર્થતંત્ર, GIDC, MSME, પ્રાદેશિક અસમાનતા ઘટાડવી, ports-logistics, renewable energy અને રોકાણ-રોજગાર નીતિ સાથે સીધું જોડાણ.",
       "static_link": "GIDC · MSME · Gujarat industrial corridors · Kutch ports · Fisheries · Green Energy",
+      "exam_focus": "",
+      "prelims_traps": "",
+      "mains_angle": "",
+      "key_facts": [
+        "પરિષદ: 11–12 જાન્યુઆરી 2026; સ્થળ: Marwadi University, રાજકોટ.",
+        "કવરેજ: કચ્છ અને સૌરાષ્ટ્રના 12 જિલ્લાઓ.",
+        "14 greenfield smart GIDC estates વિકસાવવાની જાહેરાત.",
+        "રાજકોટમાં GIDC Medical Device Parkનું ઉદ્ઘાટન.",
+        "Partner countries: Japan, South Korea, Rwanda અને Ukraine.",
+        "Focus sectorsમાં ceramics, engineering, ports-logistics, fisheries, petrochemicals, agro-food processing, minerals અને green energyનો સમાવેશ."
+      ],
+      "sources": [
+        {
+          "title": "PIB — PM to visit Rajkot; conference preview",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2212755&lang=1&reg=1",
+          "published_at": "2026-01-09"
+        },
+        {
+          "title": "PIB — PM inaugurates Kutch & Saurashtra Regional Conference",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2213431&lang=1&reg=1",
+          "published_at": "2026-01-11"
+        }
+      ],
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2212755&lang=1&reg=1",
       "image_url": "https://images.moneycontrol.com/static-mcnews/2026/01/20260112114257_modivivrantgujarat.png?height=431&impolicy=website&width=770",
       "image_caption": "રાજકોટમાં કચ્છ-સૌરાષ્ટ્ર Vibrant Gujarat Regional Conferenceનું દૃશ્ય.",
@@ -231,6 +729,22 @@
       "in_depth": "આ corridor અમદાવાદ અને ગાંધીનગર વચ્ચેની જાહેર પરિવહન કડીને મજબૂત કરે છે. પરીક્ષામાં project location અને endpoints પૂછાઈ શકે છે. મહત્વનો ભેદ: સમાચારનો ચોક્કસ મુદ્દો ફેઝ-2નો 'remaining stretch' હતો; આને સમગ્ર અમદાવાદ મેટ્રો નેટવર્ક અથવા પ્રથમ વખત Phase-2 શરૂ થયું તેમ લખવું યોગ્ય નથી.",
       "why_it_matters": "ગુજરાતનું શહેરીકરણ, પરિવહન માળખું, Ahmedabad-Gandhinagar twin-city connectivity અને જાહેર પરિવહન.",
       "static_link": "Ahmedabad · Gandhinagar · Urban transport · Gujarat Metro Rail",
+      "exam_focus": "",
+      "prelims_traps": "",
+      "mains_angle": "",
+      "key_facts": [
+        "ઉદ્ઘાટન તારીખ: 11 જાન્યુઆરી 2026.",
+        "પ્રોજેક્ટ: Ahmedabad Metro Phase-2નો બાકીનો stretch.",
+        "રૂટ endpoints: Sector 10A થી Mahatma Mandir.",
+        "PIB મુજબ અમદાવાદ અને ગાંધીનગરના રહેવાસીઓની connectivity/ease of livingમાં સુધારો હેતુ."
+      ],
+      "sources": [
+        {
+          "title": "PIB — PM shares glimpses of Ahmedabad Metro Phase 2 inauguration",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2213509&lang=1&reg=3",
+          "published_at": "2026-01-11"
+        }
+      ],
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2213509&lang=1&reg=3",
       "image_url": "https://i0.wp.com/www.socialnews.xyz/wp-content/uploads/2026/01/11/20260111416F.jpg?fit=1600%2C1233&quality=80&ssl=1%3Fv%3D1768145493&zoom=1",
       "image_caption": "Ahmedabad Metro Phase-2ના બાકી stretchના ઉદ્ઘાટનનું દૃશ્ય.",
@@ -248,6 +762,29 @@
       "in_depth": "આ સમાચારનો મુખ્ય પરીક્ષાલક્ષી ભાગ સંરક્ષણ ક્ષેત્રમાં સ્વદેશીકરણ અને R&Dથી ઉત્પાદન સુધીની સાંકળ છે. AoN એટલે જરૂરીયાત સ્વીકારવાની મંજૂરી—તે પોતે અંતિમ ખરીદી કરાર કે સિસ્ટમની delivery નથી. PIBના આંકડામાં 22 AoN અને 11 signed contracts અલગ બાબતો છે; MCQમાં બંનેને ગૂંચવવા નહીં. DRDOએ 2026 માટે cyber security, space અને artificial intelligence જેવી next-generation technologies પર ધ્યાન આપવાનું કહ્યું.",
       "why_it_matters": "GSSSB CCE Prelimsના General Awareness અને Group-B Mainsના National Events, Defence, Science & Technology તથા Atmanirbhar Bharat સાથે સીધું જોડાણ.",
       "static_link": "Ministry of Defence · DRDO · Defence Acquisition Council · Atmanirbhar Bharat",
+      "exam_focus": "",
+      "prelims_traps": "",
+      "mains_angle": "",
+      "key_facts": [
+        "સ્થાપના દિવસ: 1 જાન્યુઆરી; 2026માં 68મો દિવસ.",
+        "સંસ્થા: Defence Research and Development Organisation (DRDO), Ministry of Defence.",
+        "2025માં DRDO systems માટે 22 Acceptance of Necessity (AoN).",
+        "AoN હેઠળ દર્શાવેલી સિસ્ટમ્સનું અંદાજિત મૂલ્ય: ₹1.30 લાખ કરોડ.",
+        "DRDO production partners સાથે 11 acquisition contracts; મૂલ્ય ₹26,000 કરોડ.",
+        "2026 માટે જણાવેલ next-generation focus: Cyber Security, Space અને AI."
+      ],
+      "sources": [
+        {
+          "title": "PIB — DRDO celebrates 68th Foundation Day",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210663&lang=1&reg=3",
+          "published_at": "2026-01-01"
+        },
+        {
+          "title": "DRDO — February 2026 Newsletter, Foundation Day report",
+          "url": "https://drdo.gov.in/drdo/sites/default/files/publication-document/NL_Feb2026.pdf",
+          "published_at": "2026-02"
+        }
+      ],
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210663&lang=1&reg=3",
       "image_url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Jan/I20260102200283.JPG",
       "image_caption": "DRDOના 68મા સ્થાપના દિવસના કાર્યક્રમમાં Chairman DRDOનું સંબોધન.",
