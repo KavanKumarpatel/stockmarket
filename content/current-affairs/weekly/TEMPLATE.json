@@ -1,0 +1,59 @@
+{
+  "date": "2026-01-05",
+  "period_type": "weekly",
+  "week_id": "2026-W02",
+  "period_start": "2026-01-05",
+  "period_end": "2026-01-11",
+  "language": "gu",
+  "status": "draft",
+  "title": "સાપ્તાહિક વર્તમાન પ્રવાહ",
+  "sections": [
+    {
+      "category": "Gujarat",
+      "priority": "VERY HIGH",
+      "title": "વિષયનું શીર્ષક",
+      "summary": "સરળ ગુજરાતી સારાંશ.",
+      "in_depth": "ઘટનાનો સંદર્ભ, પૃષ્ઠભૂમિ અને વિશ્લેષણ.",
+      "why_it_matters": "GSSSB CCE ના સંબંધિત વિષય સાથે જોડાણ.",
+      "static_link": "સ્થિર વિષય સાથે કડી.",
+      "key_facts": [
+        "તથ્ય 1",
+        "તથ્ય 2"
+      ],
+      "event_date": "2026-01-08",
+      "image_url": null,
+      "image_caption": null,
+      "image_credit": null,
+      "visual_stats": [
+        {
+          "value": "મુખ્ય આંકડો",
+          "label": "તે શું દર્શાવે છે"
+        }
+      ],
+      "sources": [
+        {
+          "title": "મૂળ સ્રોત",
+          "url": "https://example.gov.in",
+          "published_at": "2026-01-08"
+        }
+      ]
+    }
+  ],
+  "mcqs": [
+    {
+      "event_date": "2026-01-08",
+      "topic": "ગુજરાત · સંસ્કૃતિ",
+      "question": "પ્રશ્ન લખો",
+      "options": {
+        "A": "વિકલ્પ A",
+        "B": "વિકલ્પ B",
+        "C": "વિકલ્પ C",
+        "D": "વિકલ્પ D"
+      },
+      "answer": "A",
+      "explanation": "સાચા જવાબનું કારણ અને સંબંધિત તથ્ય.",
+      "source_url": "https://example.gov.in",
+      "source_label": "મૂળ સ્રોત"
+    }
+  ]
+}

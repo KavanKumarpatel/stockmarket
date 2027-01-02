@@ -74,14 +74,74 @@
   }
 
   async function initPdfs() {
-    const data = await loadJson("pdf-index.json", { daily: [], weekly: [] });
-    const daily = Array.isArray(data.daily) ? data.daily.map(item => ({ ...item, edition: "DAILY" })) : [];
-    const weekly = Array.isArray(data.weekly) ? data.weekly.map(item => ({ ...item, edition: "WEEKLY" })) : [];
-    const files = [...daily, ...weekly];
-    const grid = $("#weekly-grid");
-    if (!files.length) return;
-    grid.innerHTML = files.map(file => `
-      <article class="weekly-card"><span class="pdf-icon">${file.edition === "DAILY" ? "DAY" : "7D"}</span><div><b>${safeText(file.title || (file.edition === "DAILY" ? "દૈનિક વર્તમાન પ્રવાહ" : "સાપ્તાહિક રિવિઝન"))}</b><small>${safeText(file.period || "")} · ${safeText(file.topic_count || 0)} વિષય · ${safeText(file.mcq_count || 0)} MCQs · ${safeText(file.slide_count || 0)} Slides</small><a href="${safeText(file.url)}" download type="application/pdf">PDF સીધું ડાઉનલોડ કરો ↓</a></div></article>`).join("");
+    const [data, calendar] = await Promise.all([
+      loadJson("pdf-index.json", { daily: [], weekly: [], monthly: [] }),
+      loadJson("archive-2026-calendar.json", { months: [], weeks: [] })
+    ]);
+    const daily = Array.isArray(data.daily) ? data.daily : [];
+    const weekly = Array.isArray(data.weekly) ? data.weekly : [];
+    const monthly = Array.isArray(data.monthly) ? data.monthly : [];
+
+    const dailyGrid = $("#daily-pdf-grid");
+    if (dailyGrid) {
+      dailyGrid.innerHTML = daily.length ? daily.slice(0, 14).map(file => `
+        <article class="archive-pdf-card">
+          <span class="pdf-icon">DAY</span>
+          <div><b>${safeText(file.title || "દૈનિક વર્તમાન પ્રવાહ")}</b>
+          <small>${safeText(file.period || "")} · ${safeText(file.topic_count || 0)} વિષય · ${safeText(file.mcq_count || 0)} MCQs · ${safeText(file.slide_count || 0)} Slides</small>
+          <a href="${safeText(file.url)}" download type="application/pdf">PDF સીધું ડાઉનલોડ કરો ↓</a></div>
+        </article>`).join("") : '<div class="archive-pending">હજુ સુધી કોઈ approved daily PDF ઉપલબ્ધ નથી.</div>';
+    }
+
+    const weeklyById = new Map(weekly.map(file => [file.week_id, file]));
+    const weeklyGrid = $("#weekly-grid");
+    if (weeklyGrid) {
+      weeklyGrid.innerHTML = (calendar.months || []).map(month => {
+        const entries = (month.week_ids || []).map(weekId => {
+          const week = (calendar.weeks || []).find(item => item.id === weekId);
+          const file = weeklyById.get(weekId);
+          const period = week ? `${week.period_start} થી ${week.period_end}` : "";
+          if (file) return `
+            <article class="archive-pdf-card">
+              <span class="pdf-icon">WEEK</span>
+              <div><b>${safeText(weekId)} · ${safeText(file.title || "સાપ્તાહિક રિવિઝન")}</b>
+              <small>${safeText(period || file.period || "")} · ${safeText(file.topic_count || 0)} વિષય · ${safeText(file.mcq_count || 0)} MCQs · ${safeText(file.slide_count || 0)} Slides</small>
+              <a href="${safeText(file.url)}" download type="application/pdf">Weekly PDF ડાઉનલોડ કરો ↓</a></div>
+            </article>`;
+          return `
+            <article class="archive-pending-card">
+              <b>${safeText(weekId)} · ${safeText(period)}</b>
+              <small>સ્રોત-ચકાસેલી નોંધ તૈયાર થયા પછી PDF ઉપલબ્ધ થશે.</small>
+            </article>`;
+        }).join("");
+        return `
+          <section class="archive-month-block">
+            <div class="archive-month-heading"><h3>${safeText(month.label)} 2026</h3><span>${(month.week_ids || []).filter(id => weeklyById.has(id)).length} / ${(month.week_ids || []).length} weekly PDFs</span></div>
+            <div class="archive-week-list">${entries}</div>
+          </section>`;
+      }).join("");
+    }
+
+    const monthlyById = new Map(monthly.map(file => [file.month_id, file]));
+    const monthlyGrid = $("#monthly-grid");
+    if (monthlyGrid) {
+      monthlyGrid.innerHTML = (calendar.months || []).map(month => {
+        const file = monthlyById.get(month.id);
+        return file ? `
+          <article class="monthly-card">
+            <span class="monthly-icon">PDF</span>
+            <b>${safeText(month.label)} 2026</b>
+            <small>${safeText(file.topic_count || 0)} વિષય · ${safeText(file.mcq_count || 0)} MCQs · ${safeText(file.slide_count || 0)} Slides</small>
+            <a href="${safeText(file.url)}" download type="application/pdf">માસિક PDF ડાઉનલોડ કરો ↓</a>
+          </article>` : `
+          <article class="monthly-card pending">
+            <span class="monthly-icon">2026</span>
+            <b>${safeText(month.label)} 2026</b>
+            <small>સંપૂર્ણ મહિના માટે verified weekly notesનું compilation બાકી છે.</small>
+            <span class="archive-status">Research / verification ચાલુ</span>
+          </article>`;
+      }).join("");
+    }
   }
 
   let quizItems = [];

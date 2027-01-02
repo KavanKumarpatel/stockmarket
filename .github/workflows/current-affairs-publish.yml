@@ -43,7 +43,13 @@ jobs:
       - name: Collect official source candidates
         run: python scripts/collect_pib_sources.py
       - name: Build approved PDF editions and site indexes
-        run: python scripts/build_current_affairs_pdfs.py --edition auto
+        shell: bash
+        run: |
+          if [[ "${{ github.event_name }}" == "schedule" ]]; then
+            python scripts/build_current_affairs_pdfs.py --edition daily
+          else
+            python scripts/build_current_affairs_pdfs.py --edition all
+          fi
       - name: Commit generated source inbox and approved publications
         run: |
           git add -A

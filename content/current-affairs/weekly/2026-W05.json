@@ -1,0 +1,142 @@
+{
+  "date": "2026-01-26",
+  "period_type": "weekly",
+  "week_id": "2026-W05",
+  "period_start": "2026-01-26",
+  "period_end": "2026-02-01",
+  "language": "gu",
+  "status": "approved",
+  "title": "સાપ્તાહિક વર્તમાન પ્રવાહ — 26 જાન્યુઆરી થી 1 ફેબ્રુઆરી 2026",
+  "sections": [
+    {
+      "category": "International",
+      "priority": "VERY HIGH",
+      "title": "ભારત–યુરોપિયન યુનિયન FTA વાટાઘાટોનું સમાપન જાહેર",
+      "summary": "27 જાન્યુઆરી 2026ના 16મા India–EU Summit દરમિયાન ભારત અને યુરોપિયન યુનિયને Free Trade Agreement (FTA) માટેની વાટાઘાટો પૂર્ણ થયાની જાહેરાત કરી. PIB factsheet મુજબ ભારત અને EUનો સંયુક્ત બજાર USD 24 trillion અને આશરે 2 અબજ લોકોનું છે. ભારતના export trade valueના 99%થી વધુ ભાગને market access મળવાની વ્યવસ્થા આ કરારની મુખ્ય બાબતોમાં છે.",
+      "in_depth": "FTAનો અર્થ Free Trade Agreement—ભાગીદાર દેશો/બ્લોક વચ્ચે માલ અને સેવાઓના વેપારમાં tariff અને અન્ય વેપાર અવરોધ ઘટાડવા માટેનું કરાર માળખું. 2024-25માં ભારત-EU merchandise trade આશરે USD 136.54 billion હતું; તેમાં ભારતની EU તરફની નિકાસ USD 75.85 billion હતી. Services trade 2024માં USD 83.10 billion નોંધાયો. ભારતે સંવેદનશીલ કૃષિ ઉત્પાદનો અને dairy ક્ષેત્ર માટે market access ન આપીને policy safeguards જાળવી હોવાનું PIBએ જણાવ્યું. પરીક્ષામાં 'negotiations concluded' અને 'agreement in force' વચ્ચેનો તફાવત યાદ રાખવો: 27 જાન્યુઆરીની જાહેરાત વાટાઘાટો પૂર્ણ થવાની હતી; તે દિવસે તરત અમલમાં આવ્યો એવું કહેવું ખોટું છે.",
+      "why_it_matters": "Group-B Mainsના International Events, Economy, trade policy, MSME અને globalisation વિભાગ સાથે સીધો સંબંધ; Prelims માટે 16th Summit, USD 24 trillion, 2 billion people, 99% exports અને sensitive dairy/agriculture safeguards.",
+      "static_link": "Free Trade Agreement · Tariffs · European Union · Merchandise Trade · Services Trade · MSME",
+      "key_facts": [
+        "તારીખ: 27 જાન્યુઆરી 2026; 16મો India–EU Summit.",
+        "જાહેરાત: India–EU FTA માટેની વાટાઘાટો પૂર્ણ થઈ.",
+        "સંયુક્ત બજાર: USD 24 trillionથી વધુ; આશરે 2 અબજ લોકો.",
+        "ભારતના export trade valueના 99%થી વધુને market accessનો ઉલ્લેખ.",
+        "2024-25 merchandise trade: USD 136.54 billion; ભારતની નિકાસ: USD 75.85 billion.",
+        "2024 services trade: USD 83.10 billion.",
+        "ભારતે sensitive agriculture products અને dairy sectorને market accessમાંથી સુરક્ષિત રાખ્યા.",
+        "Negotiations concludedનો અર્થ તરત અમલમાં આવવું નથી; formal signing/ratification/implementation આગળની પ્રક્રિયા છે."
+      ],
+      "event_date": "2026-01-27",
+      "image_url": null,
+      "image_caption": null,
+      "image_credit": null,
+      "visual_stats": [
+        {
+          "value": "USD 24T+",
+          "label": "ભારત-EU સંયુક્ત બજાર"
+        },
+        {
+          "value": "2 અબજ",
+          "label": "સંયુક્ત વસ્તી"
+        },
+        {
+          "value": "99%+",
+          "label": "ભારતીય export trade value માટે access"
+        },
+        {
+          "value": "USD 136.54B",
+          "label": "2024-25 merchandise trade"
+        }
+      ],
+      "sources": [
+        {
+          "title": "PIB — India and European Union Trade Agreement factsheet",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219146&lang=1&reg=3",
+          "published_at": "2026-01-27"
+        },
+        {
+          "title": "PIB — India–EU Free Trade Agreement Concluded",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219065&lang=1&reg=3&v=3",
+          "published_at": "2026-01-27"
+        }
+      ]
+    }
+  ],
+  "mcqs": [
+    {
+      "topic": "International Economy · India-EU FTA",
+      "event_date": "2026-01-27",
+      "question": "India–EU FTAની વાટાઘાટો પૂર્ણ થયાની જાહેરાત કયા દિવસે કરવામાં આવી?",
+      "options": {
+        "A": "15 જાન્યુઆરી 2026",
+        "B": "22 જાન્યુઆરી 2026",
+        "C": "26 જાન્યુઆરી 2026",
+        "D": "27 જાન્યુઆરી 2026"
+      },
+      "answer": "D",
+      "explanation": "PIB factsheet મુજબ 27 જાન્યુઆરી 2026ના રોજ 16મા India–EU Summit સમયે જાહેરાત કરવામાં આવી.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219146&lang=1&reg=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત"
+    },
+    {
+      "topic": "International Economy · FTA",
+      "event_date": "2026-01-27",
+      "question": "ભારત-EU FTA માટે સંયુક્ત બજારનું PIB factsheetમાં અંદાજિત મૂલ્ય કેટલું દર્શાવ્યું?",
+      "options": {
+        "A": "USD 5 trillion",
+        "B": "USD 12 trillion",
+        "C": "USD 24 trillion",
+        "D": "USD 50 trillion"
+      },
+      "answer": "C",
+      "explanation": "PIB મુજબ ભારત અને EUનું સંયુક્ત બજાર USD 24 trillionથી વધુ અને આશરે 2 અબજ લોકોનું છે.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219146&lang=1&reg=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત"
+    },
+    {
+      "topic": "International Economy · Market Access",
+      "event_date": "2026-01-27",
+      "question": "India–EU FTA હેઠળ ભારતના export trade valueના કેટલા ટકાથી વધુ ભાગ માટે market accessની વાત PIBએ કરી?",
+      "options": {
+        "A": "70%",
+        "B": "85%",
+        "C": "95%",
+        "D": "99%"
+      },
+      "answer": "D",
+      "explanation": "PIB factsheetમાં ભારતના export trade valueના 99%થી વધુ ભાગ માટે market accessનો ઉલ્લેખ છે.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219146&lang=1&reg=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત"
+    },
+    {
+      "topic": "International Economy · Safeguards",
+      "event_date": "2026-01-27",
+      "question": "PIB factsheet મુજબ ભારતે કયા સંવેદનશીલ ક્ષેત્રને market accessમાંથી સુરક્ષિત રાખ્યું?",
+      "options": {
+        "A": "ટેક્સટાઇલ અને footwear",
+        "B": "કૃષિ અને dairy",
+        "C": "IT services",
+        "D": "રત્ન અને આભૂષણ"
+      },
+      "answer": "B",
+      "explanation": "જાહેરાતમાં sensitive agricultural products અને dairy sectorને market access ન આપવાનો ઉલ્લેખ છે.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219065&lang=1&reg=3&v=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત"
+    },
+    {
+      "topic": "International Economy · Trade Data",
+      "event_date": "2026-01-27",
+      "question": "2024-25માં ભારત-EU merchandise tradeનું અંદાજિત મૂલ્ય કેટલું હતું?",
+      "options": {
+        "A": "USD 50 billion",
+        "B": "USD 83.10 billion",
+        "C": "USD 136.54 billion",
+        "D": "USD 209 billion"
+      },
+      "answer": "C",
+      "explanation": "PIB factsheet મુજબ merchandise trade USD 136.54 billion હતું; services trade 2024માં USD 83.10 billion અલગ આંકડો છે.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219146&lang=1&reg=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત"
+    }
+  ]
+}

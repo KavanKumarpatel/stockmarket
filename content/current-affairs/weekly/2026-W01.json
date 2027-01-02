@@ -1,0 +1,127 @@
+{
+  "date": "2026-01-01",
+  "period_type": "weekly",
+  "week_id": "2026-W01",
+  "period_start": "2026-01-01",
+  "period_end": "2026-01-04",
+  "language": "gu",
+  "status": "approved",
+  "title": "સાપ્તાહિક વર્તમાન પ્રવાહ — 1 થી 4 જાન્યુઆરી 2026",
+  "editorial_note": "Primary PIB release cross-checked. Distinguish Acceptance of Necessity from a final purchase contract.",
+  "sections": [
+    {
+      "category": "Defence",
+      "priority": "VERY HIGH",
+      "title": "DRDOનો 68મો સ્થાપના દિવસ અને 2025ની સંરક્ષણ મંજૂરીઓ",
+      "summary": "Defence Research and Development Organisation (DRDO)એ 1 જાન્યુઆરી 2026ના રોજ 68મો સ્થાપના દિવસ ઉજવ્યો. PIB મુજબ 2025માં DRDO દ્વારા વિકસિત સિસ્ટમ્સના induction માટે Defence Acquisition Council (DAC) અને Services Procurement Board (SPB) તરફથી 22 Acceptance of Necessity (AoN) આપવામાં આવી; આ સિસ્ટમ્સનું અંદાજિત મૂલ્ય ₹1.30 લાખ કરોડ હતું. સાથે DRDOના production partners સાથે ₹26,000 કરોડના 11 acquisition contracts થયા.",
+      "in_depth": "આ સમાચારનો મુખ્ય પરીક્ષાલક્ષી ભાગ સંરક્ષણ ક્ષેત્રમાં સ્વદેશીકરણ અને R&Dથી ઉત્પાદન સુધીની સાંકળ છે. AoN એટલે જરૂરીયાત સ્વીકારવાની મંજૂરી—તે પોતે અંતિમ ખરીદી કરાર કે સિસ્ટમની delivery નથી. PIBના આંકડામાં 22 AoN અને 11 signed contracts અલગ બાબતો છે; MCQમાં બંનેને ગૂંચવવા નહીં. DRDOએ 2026 માટે cyber security, space અને artificial intelligence જેવી next-generation technologies પર ધ્યાન આપવાનું કહ્યું.",
+      "why_it_matters": "GSSSB CCE Prelimsના General Awareness અને Group-B Mainsના National Events, Defence, Science & Technology તથા Atmanirbhar Bharat સાથે સીધું જોડાણ.",
+      "static_link": "Ministry of Defence · DRDO · Defence Acquisition Council · Atmanirbhar Bharat",
+      "key_facts": [
+        "સ્થાપના દિવસ: 1 જાન્યુઆરી; 2026માં 68મો દિવસ.",
+        "સંસ્થા: Defence Research and Development Organisation (DRDO), Ministry of Defence.",
+        "2025માં DRDO systems માટે 22 Acceptance of Necessity (AoN).",
+        "AoN હેઠળ દર્શાવેલી સિસ્ટમ્સનું અંદાજિત મૂલ્ય: ₹1.30 લાખ કરોડ.",
+        "DRDO production partners સાથે 11 acquisition contracts; મૂલ્ય ₹26,000 કરોડ.",
+        "2026 માટે જણાવેલ next-generation focus: Cyber Security, Space અને AI."
+      ],
+      "event_date": "2026-01-01",
+      "image_url": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Jan/I20260102200283.JPG",
+      "image_caption": "DRDOના 68મા સ્થાપના દિવસના કાર્યક્રમમાં Chairman DRDOનું સંબોધન.",
+      "image_credit": "Press Information Bureau",
+      "image_fit": "cover",
+      "visual_stats": [
+        {
+          "value": "68મો",
+          "label": "DRDO Foundation Day"
+        },
+        {
+          "value": "22",
+          "label": "AoN મંજૂરીઓ"
+        },
+        {
+          "value": "₹1.30 લાખ કરોડ",
+          "label": "AoN હેઠળ સિસ્ટમ્સનું અંદાજિત મૂલ્ય"
+        },
+        {
+          "value": "11",
+          "label": "₹26,000 કરોડના કરાર"
+        }
+      ],
+      "sources": [
+        {
+          "title": "PIB — DRDO celebrates 68th Foundation Day",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210663&lang=1&reg=3",
+          "published_at": "2026-01-01"
+        },
+        {
+          "title": "DRDO — February 2026 Newsletter, Foundation Day report",
+          "url": "https://drdo.gov.in/drdo/sites/default/files/publication-document/NL_Feb2026.pdf",
+          "published_at": "2026-02"
+        }
+      ]
+    }
+  ],
+  "mcqs": [
+    {
+      "topic": "Defence · DRDO",
+      "event_date": "2026-01-01",
+      "question": "DRDOએ 1 જાન્યુઆરી 2026ના રોજ કેટલામો સ્થાપના દિવસ ઉજવ્યો?",
+      "options": {
+        "A": "66મો",
+        "B": "67મો",
+        "C": "68મો",
+        "D": "69મો"
+      },
+      "answer": "C",
+      "explanation": "PIBના 1 જાન્યુઆરી 2026ના પ્રકાશન મુજબ DRDOએ 68મો Foundation Day ઉજવ્યો.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210663&lang=1&reg=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત"
+    },
+    {
+      "topic": "Defence · Procurement",
+      "event_date": "2026-01-01",
+      "question": "2025માં DRDO દ્વારા વિકસિત સિસ્ટમ્સના induction માટે કેટલા AoN આપવામાં આવ્યા હતા?",
+      "options": {
+        "A": "11",
+        "B": "22",
+        "C": "68",
+        "D": "75"
+      },
+      "answer": "B",
+      "explanation": "Defence Acquisition Council અને Services Procurement Board દ્વારા કુલ 22 Acceptance of Necessity આપવામાં આવી હતી.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210663&lang=1&reg=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત"
+    },
+    {
+      "topic": "Defence · Procurement",
+      "event_date": "2026-01-01",
+      "question": "DRDO systems માટે 22 AoN હેઠળ કેટલું અંદાજિત મૂલ્ય દર્શાવવામાં આવ્યું?",
+      "options": {
+        "A": "₹26,000 કરોડ",
+        "B": "₹75,000 કરોડ",
+        "C": "₹1.10 લાખ કરોડ",
+        "D": "₹1.30 લાખ કરોડ"
+      },
+      "answer": "D",
+      "explanation": "PIB મુજબ અંદાજિત મૂલ્ય ₹1.30 લાખ કરોડ હતું. આ AoN હેઠળની સિસ્ટમ્સનું મૂલ્ય છે, કરારનું મૂલ્ય નહીં.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210663&lang=1&reg=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત"
+    },
+    {
+      "topic": "Defence · Terminology",
+      "event_date": "2026-01-01",
+      "question": "AoN (Acceptance of Necessity)નો યોગ્ય અર્થ કયો છે?",
+      "options": {
+        "A": "અંતિમ delivery certificate",
+        "B": "જરૂરીયાત સ્વીકારવાની procurement મંજૂરી",
+        "C": "ઉત્પાદન પર GST મુક્તિ",
+        "D": "સૈન્ય અભ્યાસની મંજૂરી"
+      },
+      "answer": "B",
+      "explanation": "AoN procurement પ્રક્રિયામાં જરૂરીયાત સ્વીકારવાનો નિર્ણય છે; તેને signed purchase contract કે delivery સમાન માનવું નહીં.",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210663&lang=1&reg=3",
+      "source_label": "મૂળ સત્તાવાર સ્રોત"
+    }
+  ]
+}
