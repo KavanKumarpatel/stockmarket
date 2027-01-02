@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T11:13:38.340057+00:00",
+  "updated_at": "2027-01-02T11:15:19.392574+00:00",
   "timezone": "Asia/Kolkata",
   "method": "Public YouTube RSS + public Telegram channel posts; metadata only",
   "notice": "Video thumbnails are previews, not screenshots of lecture slides. Original lecture videos and institute PDFs remain on their source platforms.",
@@ -178,7 +178,8 @@
         "videos": 16,
         "posts": 3,
         "pdf_links": 0
-      }
+      },
+      "daily_digest_pdf": "./downloads/dhyey-lecture-monitor-2027-01-02.pdf"
     },
     {
       "id": "websankul",
@@ -315,7 +316,8 @@
         "videos": 15,
         "posts": 0,
         "pdf_links": 0
-      }
+      },
+      "daily_digest_pdf": "./downloads/websankul-lecture-monitor-2027-01-02.pdf"
     },
     {
       "id": "ice",
@@ -411,7 +413,8 @@
         "videos": 2,
         "posts": 7,
         "pdf_links": 0
-      }
+      },
+      "daily_digest_pdf": "./downloads/ice-lecture-monitor-2027-01-02.pdf"
     }
   ]
-}\n
+}
