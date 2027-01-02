@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T11:15:19.392574+00:00",
+  "updated_at": "2027-01-02T11:36:34.255768+00:00",
   "timezone": "Asia/Kolkata",
   "method": "Public YouTube RSS + public Telegram channel posts; metadata only",
   "notice": "Video thumbnails are previews, not screenshots of lecture slides. Original lecture videos and institute PDFs remain on their source platforms.",
@@ -178,8 +178,7 @@
         "videos": 16,
         "posts": 3,
         "pdf_links": 0
-      },
-      "daily_digest_pdf": "./downloads/dhyey-lecture-monitor-2027-01-02.pdf"
+      }
     },
     {
       "id": "websankul",
@@ -316,8 +315,7 @@
         "videos": 15,
         "posts": 0,
         "pdf_links": 0
-      },
-      "daily_digest_pdf": "./downloads/websankul-lecture-monitor-2027-01-02.pdf"
+      }
     },
     {
       "id": "ice",
@@ -342,17 +340,17 @@
           "published_at": "2027-01-02T04:44:05+00:00",
           "thumbnail": "https://i.ytimg.com/vi/2IRg5drOCQ0/hqdefault.jpg",
           "kind": "youtube+telegram"
+        },
+        {
+          "title": "🔴 TET 1-2-3 શિક્ષણની યોજનાઓ ✅ એક જ લેક્ચરમાં | KHUNT SIR ⏩ LIVE LINK :- 👇 https://www.youtube.com/live/eMNQKpgpWok?si=XYXAI6Gv5yw7c7NN",
+          "video_id": "eMNQKpgpWok",
+          "video_url": "https://www.youtube.com/watch?v=eMNQKpgpWok",
+          "published_at": "2027-01-02T11:33:00+00:00",
+          "thumbnail": "https://i.ytimg.com/vi/eMNQKpgpWok/hqdefault.jpg",
+          "kind": "youtube+telegram"
         }
       ],
       "posts": [
-        {
-          "title": "🔴 GSSSB કેલેન્ડર 📰 કરંટ અફેર્સ ની ફ્રી અપડેટ WhatsApp ચેનલ પર : 👇 https://whatsapp.com/channel/0029Va4nl4G1dAw2P1Cu1930",
-          "published_at": "2027-01-01T13:53:38+00:00",
-          "telegram_post": "https://t.me/s/icerajkotofficial?limit=40",
-          "video_ids": [],
-          "pdf_urls": [],
-          "kind": "telegram"
-        },
         {
           "title": "🔴 હર્ષિત સર (કાકા) લાઈવ થઈ ગયા છે 🔥 ✅ પરીક્ષામાં કરંટ અફેર્સના રોકડા માર્કસ મેળવવા માટે ફટાફટ જોડાઈ જાવ. 👉 લેક્ચર Link : 👇 https://www.youtube.com/live/XJV2Gef9RmI?si=LrWesySGAyTQQeSu",
           "published_at": "2027-01-01T15:25:59+00:00",
@@ -406,15 +404,24 @@
           ],
           "pdf_urls": [],
           "kind": "telegram"
+        },
+        {
+          "title": "🔴 TET 1-2-3 શિક્ષણની યોજનાઓ ✅ એક જ લેક્ચરમાં | KHUNT SIR ⏩ LIVE LINK :- 👇 https://www.youtube.com/live/eMNQKpgpWok?si=XYXAI6Gv5yw7c7NN",
+          "published_at": "2027-01-02T11:33:00+00:00",
+          "telegram_post": "https://t.me/s/icerajkotofficial?limit=40",
+          "video_ids": [
+            "eMNQKpgpWok"
+          ],
+          "pdf_urls": [],
+          "kind": "telegram"
         }
       ],
       "status": "ok",
       "counts": {
-        "videos": 2,
+        "videos": 3,
         "posts": 7,
         "pdf_links": 0
-      },
-      "daily_digest_pdf": "./downloads/ice-lecture-monitor-2027-01-02.pdf"
+      }
     }
   ]
 }
